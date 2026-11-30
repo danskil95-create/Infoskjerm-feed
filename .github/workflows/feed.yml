@@ -1,0 +1,33 @@
+name: Oppdater feed
+
+on:
+  schedule:
+    # hver time, på minutt 17 (UTC). GitHub kan forsinke kjøringer med noen minutter.
+    - cron: "17 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Hent vær og nyheter
+        run: python3 fetch_feed.py
+
+      - name: Lagre feed.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.json
+          git diff --cached --quiet && { echo "ingen endring"; exit 0; }
+          git commit -m "Oppdater feed.json"
+          git push
