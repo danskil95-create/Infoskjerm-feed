@@ -26,12 +26,13 @@ PLACES = [
 
 # take = hvor mange saker fra hver kilde. optional = prøves, men det er greit om den feiler.
 FEEDS = [
-    {"cat": "Nyheter", "src": "NRK", "url": "https://www.nrk.no/toppsaker.rss", "take": 2},
+    {"cat": "Nyheter", "src": "NRK", "url": "https://www.nrk.no/toppsaker.rss", "take": 1},
+    {"cat": "Nyheter", "src": "VG", "url": "https://www.vg.no/rss/feed/", "take": 2, "optional": True},
     {"cat": "Vestland", "src": "NRK Vestland", "url": "https://www.nrk.no/vestland/toppsaker.rss", "take": 2},
     # Firda: adressen er ikke bekreftet. Gir den ikke RSS, hoppes den over.
     {"cat": "Sunnfjord", "src": "Firda", "url": "https://www.firda.no/rss", "take": 1, "optional": True},
 ]
-MAX_NEWS = 4
+MAX_NEWS = 5
 MAX_NEWS_AGE_H = 36
 
 
