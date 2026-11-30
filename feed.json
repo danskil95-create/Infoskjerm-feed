@@ -1,56 +1,56 @@
 {
- "updated": "2026-11-30T19:37:42Z",
+ "updated": "2026-11-30T21:04:09Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 7.8,
+    "temp": 7.4,
     "sym": "heavyrain",
-    "wind": 1.6,
-    "dir": 159.0,
-    "mm": 1.5
+    "wind": 1.3,
+    "dir": 172.0,
+    "mm": 1.4
    },
    "hours": [
     {
-     "t": "2026-11-30T21:00:00Z",
-     "temp": 8.0,
-     "sym": "heavyrain",
-     "mm": 1.4
-    },
-    {
      "t": "2026-11-30T22:00:00Z",
-     "temp": 8.0,
+     "temp": 7.4,
      "sym": "rain",
      "mm": 0.8
     },
     {
      "t": "2026-11-30T23:00:00Z",
-     "temp": 8.0,
+     "temp": 7.4,
      "sym": "rain",
      "mm": 0.7
     },
     {
      "t": "2026-12-01T00:00:00Z",
-     "temp": 8.0,
+     "temp": 7.4,
      "sym": "rain",
      "mm": 0.6
     },
     {
      "t": "2026-12-01T01:00:00Z",
-     "temp": 8.1,
+     "temp": 7.6,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-01T02:00:00Z",
-     "temp": 8.2,
+     "temp": 7.6,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-01T03:00:00Z",
-     "temp": 8.2,
+     "temp": 7.8,
+     "sym": "lightrain",
+     "mm": 0.3
+    },
+    {
+     "t": "2026-12-01T04:00:00Z",
+     "temp": 7.8,
      "sym": "lightrain",
      "mm": 0.3
     }
@@ -59,21 +59,21 @@
     {
      "date": "2026-12-01",
      "sym": "heavyrain",
-     "max": 11.6,
-     "min": 8.0,
+     "max": 11.5,
+     "min": 7.4,
      "mm": 30.7
     },
     {
      "date": "2026-12-02",
      "sym": "rain",
-     "max": 9.9,
-     "min": 4.3,
+     "max": 9.8,
+     "min": 4.0,
      "mm": 22.5
     },
     {
      "date": "2026-12-03",
      "sym": "rain",
-     "max": 7.0,
+     "max": 6.9,
      "min": 4.4,
      "mm": 13.2
     },
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 7.0,
+    "temp": 7.4,
     "sym": "heavyrain",
-    "wind": 5.3,
-    "dir": 173.0,
+    "wind": 4.1,
+    "dir": 182.0,
     "mm": 1.6
    },
    "hours": [
-    {
-     "t": "2026-11-30T21:00:00Z",
-     "temp": 7.3,
-     "sym": "heavyrain",
-     "mm": 1.6
-    },
     {
      "t": "2026-11-30T22:00:00Z",
      "temp": 7.6,
@@ -124,7 +118,7 @@
     },
     {
      "t": "2026-12-01T00:00:00Z",
-     "temp": 7.4,
+     "temp": 7.5,
      "sym": "rain",
      "mm": 0.8
     },
@@ -136,7 +130,7 @@
     },
     {
      "t": "2026-12-01T02:00:00Z",
-     "temp": 7.1,
+     "temp": 7.0,
      "sym": "rain",
      "mm": 0.9
     },
@@ -145,6 +139,12 @@
      "temp": 6.9,
      "sym": "rain",
      "mm": 0.6
+    },
+    {
+     "t": "2026-12-01T04:00:00Z",
+     "temp": 7.0,
+     "sym": "lightrain",
+     "mm": 0.4
     }
    ],
    "days": [
@@ -189,69 +189,69 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 5.3,
+    "temp": 5.7,
     "sym": "rain",
-    "wind": 7.1,
-    "dir": 183.0,
-    "mm": 0.5
+    "wind": 6.7,
+    "dir": 184.0,
+    "mm": 0.6
    },
    "hours": [
     {
-     "t": "2026-11-30T21:00:00Z",
-     "temp": 5.3,
-     "sym": "rain",
-     "mm": 0.6
-    },
-    {
      "t": "2026-11-30T22:00:00Z",
-     "temp": 5.3,
+     "temp": 5.7,
      "sym": "rain",
      "mm": 0.8
     },
     {
      "t": "2026-11-30T23:00:00Z",
-     "temp": 5.5,
+     "temp": 5.8,
      "sym": "heavyrain",
      "mm": 0.9
     },
     {
      "t": "2026-12-01T00:00:00Z",
-     "temp": 5.7,
+     "temp": 5.9,
      "sym": "rain",
      "mm": 0.6
     },
     {
      "t": "2026-12-01T01:00:00Z",
-     "temp": 5.8,
+     "temp": 6.1,
      "sym": "rain",
      "mm": 0.4
     },
     {
      "t": "2026-12-01T02:00:00Z",
-     "temp": 6.0,
+     "temp": 6.2,
      "sym": "rain",
      "mm": 0.3
     },
     {
      "t": "2026-12-01T03:00:00Z",
-     "temp": 6.3,
+     "temp": 6.4,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-01T04:00:00Z",
+     "temp": 6.6,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-01",
      "sym": "lightrain",
-     "max": 6.7,
-     "min": 5.5,
+     "max": 6.6,
+     "min": 5.8,
      "mm": 3.7
     },
     {
      "date": "2026-12-02",
      "sym": "fog",
-     "max": 6.4,
-     "min": 1.4,
+     "max": 6.5,
+     "min": 1.5,
      "mm": 6.0
     },
     {
@@ -281,54 +281,54 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 7.6,
-    "sym": "rain",
-    "wind": 0.8,
-    "dir": 39.0,
-    "mm": 0.8
+    "temp": 7.7,
+    "sym": "heavyrain",
+    "wind": 0.4,
+    "dir": 23.0,
+    "mm": 1.1
    },
    "hours": [
     {
-     "t": "2026-11-30T21:00:00Z",
-     "temp": 7.5,
-     "sym": "heavyrain",
-     "mm": 1.1
-    },
-    {
      "t": "2026-11-30T22:00:00Z",
-     "temp": 7.5,
+     "temp": 7.7,
      "sym": "heavyrain",
      "mm": 1.3
     },
     {
      "t": "2026-11-30T23:00:00Z",
-     "temp": 7.4,
+     "temp": 7.5,
      "sym": "heavyrain",
      "mm": 1.3
     },
     {
      "t": "2026-12-01T00:00:00Z",
-     "temp": 7.1,
+     "temp": 7.2,
      "sym": "heavyrain",
      "mm": 1.1
     },
     {
      "t": "2026-12-01T01:00:00Z",
-     "temp": 7.1,
+     "temp": 7.2,
      "sym": "rain",
      "mm": 0.8
     },
     {
      "t": "2026-12-01T02:00:00Z",
-     "temp": 7.0,
+     "temp": 7.1,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-01T03:00:00Z",
-     "temp": 7.0,
+     "temp": 7.2,
      "sym": "rain",
      "mm": 0.5
+    },
+    {
+     "t": "2026-12-01T04:00:00Z",
+     "temp": 7.2,
+     "sym": "rain",
+     "mm": 0.9
     }
    ],
    "days": [
@@ -336,7 +336,7 @@
      "date": "2026-12-01",
      "sym": "rain",
      "max": 11.0,
-     "min": 6.8,
+     "min": 7.0,
      "mm": 11.4
     },
     {
@@ -374,22 +374,22 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Tate-brødrene ber om løslatelse"
+   "text": "Ekspert meiner jobben står på spel: – Ville vore ein liten katastrofe"
   },
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Kuene gikk bæsjerk på kontoret"
+   "text": "To menn tiltalt for å dumpe olje og kjemikalier rett i fjorden"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Dette kan Norge lære av angrepene på Ukrainas energiforsyning"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Bergen Kino råka av dataangrep"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Plastbåt gjekk rundt i Ullensvang – to personar redda"
   }
  ]
 }
