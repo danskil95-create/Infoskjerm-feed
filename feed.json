@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-03T20:15:55Z",
+ "updated": "2026-12-03T22:09:00Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 6.2,
+    "temp": 6.1,
     "sym": "rain",
     "wind": 0.5,
-    "dir": 218.0,
-    "mm": 0.6
+    "dir": 224.0,
+    "mm": 0.4
    },
    "hours": [
     {
-     "t": "2026-12-03T21:00:00Z",
-     "temp": 6.0,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
-     "t": "2026-12-03T22:00:00Z",
-     "temp": 5.9,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-03T23:00:00Z",
-     "temp": 5.7,
+     "temp": 5.8,
      "sym": "lightrain",
-     "mm": 0.3
+     "mm": 0.4
     },
     {
      "t": "2026-12-04T00:00:00Z",
      "temp": 5.7,
      "sym": "lightrain",
-     "mm": 0.3
+     "mm": 0.4
     },
     {
      "t": "2026-12-04T01:00:00Z",
-     "temp": 5.3,
+     "temp": 5.7,
      "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
-     "t": "2026-12-04T02:00:00Z",
-     "temp": 5.4,
-     "sym": "cloudy",
      "mm": 0.1
     },
     {
-     "t": "2026-12-04T03:00:00Z",
+     "t": "2026-12-04T02:00:00Z",
      "temp": 5.2,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T03:00:00Z",
+     "temp": 4.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T04:00:00Z",
+     "temp": 4.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T05:00:00Z",
+     "temp": 4.3,
      "sym": "cloudy",
      "mm": 0
     }
@@ -59,37 +59,37 @@
     {
      "date": "2026-12-04",
      "sym": "cloudy",
-     "max": 5.7,
-     "min": 2.2,
-     "mm": 1.2
+     "max": 5.8,
+     "min": 2.1,
+     "mm": 0.9
     },
     {
      "date": "2026-12-05",
      "sym": "heavyrain",
-     "max": 8.4,
-     "min": 1.7,
-     "mm": 13.3
+     "max": 8.7,
+     "min": 2.4,
+     "mm": 14.5
     },
     {
      "date": "2026-12-06",
-     "sym": "cloudy",
-     "max": 7.1,
+     "sym": "lightrain",
+     "max": 7.2,
      "min": 3.7,
-     "mm": 3.5
+     "mm": 2.4
     },
     {
      "date": "2026-12-07",
      "sym": "rain",
      "max": 7.2,
-     "min": 6.6,
-     "mm": 12.3
+     "min": 6.4,
+     "mm": 8.7
     },
     {
      "date": "2026-12-08",
-     "sym": "cloudy",
-     "max": 6.1,
-     "min": 3.1,
-     "mm": 6.6
+     "sym": "partlycloudy_day",
+     "max": 3.7,
+     "min": 1.6,
+     "mm": 0.0
     }
    ]
   },
@@ -97,36 +97,24 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 5.4,
-    "sym": "rain",
-    "wind": 1.8,
-    "dir": 209.0,
-    "mm": 0.5
+    "temp": 5.6,
+    "sym": "lightrain",
+    "wind": 2.3,
+    "dir": 203.0,
+    "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-03T21:00:00Z",
-     "temp": 5.5,
-     "sym": "rain",
-     "mm": 0.4
-    },
-    {
-     "t": "2026-12-03T22:00:00Z",
-     "temp": 5.6,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-03T23:00:00Z",
      "temp": 5.7,
      "sym": "lightrain",
-     "mm": 0.2
+     "mm": 0.4
     },
     {
      "t": "2026-12-04T00:00:00Z",
-     "temp": 5.8,
-     "sym": "lightrain",
-     "mm": 0.3
+     "temp": 5.7,
+     "sym": "rain",
+     "mm": 0.4
     },
     {
      "t": "2026-12-04T01:00:00Z",
@@ -138,50 +126,62 @@
      "t": "2026-12-04T02:00:00Z",
      "temp": 5.4,
      "sym": "lightrain",
-     "mm": 0.2
+     "mm": 0.1
     },
     {
      "t": "2026-12-04T03:00:00Z",
-     "temp": 5.2,
-     "sym": "lightrain",
-     "mm": 0.1
+     "temp": 5.3,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T04:00:00Z",
+     "temp": 4.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T05:00:00Z",
+     "temp": 4.6,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-04",
      "sym": "partlycloudy_day",
-     "max": 5.8,
-     "min": 0.2,
-     "mm": 1.1
+     "max": 5.7,
+     "min": 0.1,
+     "mm": 1.0
     },
     {
      "date": "2026-12-05",
      "sym": "heavyrain",
-     "max": 7.1,
-     "min": 0.6,
-     "mm": 13.4
+     "max": 6.9,
+     "min": 0.3,
+     "mm": 14.7
     },
     {
      "date": "2026-12-06",
-     "sym": "cloudy",
-     "max": 5.9,
-     "min": 3.1,
-     "mm": 3.3
+     "sym": "lightrain",
+     "max": 5.7,
+     "min": 2.9,
+     "mm": 5.9
     },
     {
      "date": "2026-12-07",
      "sym": "rain",
-     "max": 6.1,
-     "min": 5.5,
-     "mm": 16.4
+     "max": 6.0,
+     "min": 5.2,
+     "mm": 14.7
     },
     {
      "date": "2026-12-08",
-     "sym": "rain",
-     "max": 4.3,
-     "min": 2.1,
-     "mm": 6.6
+     "sym": "cloudy",
+     "max": 2.8,
+     "min": 0.3,
+     "mm": 0.0
     }
    ]
   },
@@ -189,34 +189,22 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 3.5,
+    "temp": 2.8,
     "sym": "cloudy",
-    "wind": 0.9,
-    "dir": 87.0,
+    "wind": 0.6,
+    "dir": 98.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-03T21:00:00Z",
-     "temp": 3.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-03T22:00:00Z",
-     "temp": 3.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-03T23:00:00Z",
-     "temp": 3.1,
+     "temp": 2.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T00:00:00Z",
-     "temp": 3.2,
+     "temp": 3.0,
      "sym": "cloudy",
      "mm": 0
     },
@@ -228,13 +216,25 @@
     },
     {
      "t": "2026-12-04T02:00:00Z",
-     "temp": 3.0,
+     "temp": 3.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-04T03:00:00Z",
-     "temp": 2.1,
+     "temp": 2.4,
+     "sym": "fair_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T04:00:00Z",
+     "temp": 1.7,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T05:00:00Z",
+     "temp": 1.2,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -242,37 +242,37 @@
    "days": [
     {
      "date": "2026-12-04",
-     "sym": "fair_day",
-     "max": 3.7,
+     "sym": "clearsky_day",
+     "max": 3.6,
      "min": -1.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-05",
      "sym": "cloudy",
-     "max": 3.2,
-     "min": -1.6,
+     "max": 2.7,
+     "min": -1.2,
      "mm": 0.0
     },
     {
      "date": "2026-12-06",
-     "sym": "clearsky_day",
-     "max": 3.3,
-     "min": 0.9,
+     "sym": "fair_day",
+     "max": 2.6,
+     "min": 0.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-07",
-     "sym": "partlycloudy_day",
-     "max": 2.1,
-     "min": 0.1,
+     "sym": "cloudy",
+     "max": 1.4,
+     "min": -0.3,
      "mm": 0.0
     },
     {
      "date": "2026-12-08",
-     "sym": "fair_day",
-     "max": 2.0,
-     "min": -0.1,
+     "sym": "clearsky_day",
+     "max": 1.3,
+     "min": -0.4,
      "mm": 0.0
     }
    ]
@@ -281,53 +281,53 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 7.3,
+    "temp": 6.9,
     "sym": "lightrain",
-    "wind": 1.1,
-    "dir": 210.0,
+    "wind": 0.5,
+    "dir": 212.0,
     "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-03T21:00:00Z",
-     "temp": 7.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-03T22:00:00Z",
-     "temp": 7.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-03T23:00:00Z",
-     "temp": 7.5,
+     "temp": 6.9,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-04T00:00:00Z",
-     "temp": 7.6,
+     "temp": 7.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T01:00:00Z",
-     "temp": 7.6,
+     "temp": 7.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T02:00:00Z",
-     "temp": 7.5,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T03:00:00Z",
-     "temp": 7.1,
+     "temp": 6.6,
      "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T04:00:00Z",
+     "temp": 6.4,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T05:00:00Z",
+     "temp": 5.8,
+     "sym": "partlycloudy_night",
      "mm": 0
     }
    ],
@@ -335,36 +335,36 @@
     {
      "date": "2026-12-04",
      "sym": "partlycloudy_day",
-     "max": 7.6,
-     "min": 4.0,
+     "max": 7.0,
+     "min": 3.9,
      "mm": 0.0
     },
     {
      "date": "2026-12-05",
      "sym": "rain",
-     "max": 8.2,
-     "min": 2.8,
-     "mm": 7.1
+     "max": 7.9,
+     "min": 3.0,
+     "mm": 6.9
     },
     {
      "date": "2026-12-06",
-     "sym": "lightrain",
-     "max": 7.1,
-     "min": 6.1,
-     "mm": 2.9
+     "sym": "cloudy",
+     "max": 6.9,
+     "min": 5.0,
+     "mm": 0.0
     },
     {
      "date": "2026-12-07",
-     "sym": "lightrain",
-     "max": 7.0,
-     "min": 6.5,
-     "mm": 6.6
+     "sym": "rain",
+     "max": 6.8,
+     "min": 6.1,
+     "mm": 7.6
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 6.4,
-     "min": 3.0,
+     "max": 5.1,
+     "min": 0.6,
      "mm": 0.0
     }
    ]
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Kristin er ny biskop i Tunsberg"
+   "text": "Sønnen havnet i fengsel – mamma satt igjen på utsiden uten hjelp"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Tredoblet utrykningstid for rednings­helikoptre fra Tromsø"
+   "text": "Berge fortvilte etter bom og annullering – Fulham-seieren glapp i London-oppgjør"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "FHI om influensa: Smitte og innleggelser øker raskt"
+   "text": "Frustrert Woods i comebacket: – Ser han blir forbannet"
   },
   {
    "cat": "Vestland",
