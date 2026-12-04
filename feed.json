@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-04T04:36:08Z",
+ "updated": "2026-12-04T06:19:41Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 6.0,
+    "temp": 5.8,
     "sym": "cloudy",
-    "wind": 0.6,
-    "dir": 86.0,
+    "wind": 0.9,
+    "dir": 90.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-04T06:00:00Z",
-     "temp": 5.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-04T07:00:00Z",
      "temp": 5.4,
@@ -26,31 +20,37 @@
     },
     {
      "t": "2026-12-04T08:00:00Z",
-     "temp": 5.2,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T09:00:00Z",
-     "temp": 5.1,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T10:00:00Z",
-     "temp": 4.8,
+     "temp": 5.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T11:00:00Z",
-     "temp": 5.2,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T12:00:00Z",
-     "temp": 5.6,
+     "temp": 5.7,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T13:00:00Z",
+     "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     }
@@ -60,14 +60,14 @@
      "date": "2026-12-05",
      "sym": "heavyrain",
      "max": 8.6,
-     "min": 3.2,
+     "min": 3.3,
      "mm": 15.3
     },
     {
      "date": "2026-12-06",
      "sym": "lightrain",
      "max": 7.2,
-     "min": 3.9,
+     "min": 4.1,
      "mm": 3.8
     },
     {
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 5.5,
+    "temp": 5.3,
     "sym": "cloudy",
     "wind": 0.6,
-    "dir": 143.0,
+    "dir": 150.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-04T06:00:00Z",
-     "temp": 5.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-04T07:00:00Z",
-     "temp": 4.7,
+     "temp": 4.8,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -136,13 +130,19 @@
     },
     {
      "t": "2026-12-04T11:00:00Z",
-     "temp": 2.8,
+     "temp": 2.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T12:00:00Z",
-     "temp": 3.3,
+     "temp": 3.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T13:00:00Z",
+     "temp": 3.7,
      "sym": "cloudy",
      "mm": 0
     }
@@ -152,14 +152,14 @@
      "date": "2026-12-05",
      "sym": "heavyrain",
      "max": 7.1,
-     "min": 0.7,
+     "min": 0.8,
      "mm": 14.6
     },
     {
      "date": "2026-12-06",
      "sym": "lightrain",
      "max": 5.7,
-     "min": 3.3,
+     "min": 3.4,
      "mm": 6.8
     },
     {
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 1.0,
+    "temp": -0.1,
     "sym": "clearsky_night",
     "wind": 0.4,
-    "dir": 221.0,
+    "dir": 10.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-04T06:00:00Z",
-     "temp": 0.4,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-04T07:00:00Z",
-     "temp": 0.0,
+     "temp": -0.4,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-04T08:00:00Z",
-     "temp": 0.3,
+     "temp": -0.2,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T09:00:00Z",
-     "temp": 0.4,
+     "temp": 0.0,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T10:00:00Z",
-     "temp": 1.0,
+     "temp": 0.5,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T11:00:00Z",
-     "temp": 2.0,
+     "temp": 1.4,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T12:00:00Z",
-     "temp": 2.9,
+     "temp": 2.3,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T13:00:00Z",
+     "temp": 2.5,
      "sym": "clearsky_day",
      "mm": 0
     }
@@ -244,14 +244,14 @@
      "date": "2026-12-05",
      "sym": "cloudy",
      "max": 2.9,
-     "min": -0.9,
+     "min": -1.2,
      "mm": 0.0
     },
     {
      "date": "2026-12-06",
      "sym": "fair_day",
      "max": 2.8,
-     "min": -0.4,
+     "min": -0.8,
      "mm": 0.0
     },
     {
@@ -281,53 +281,53 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 4.4,
+    "temp": 4.9,
     "sym": "partlycloudy_night",
-    "wind": 0.8,
-    "dir": 2.0,
+    "wind": 0.9,
+    "dir": 18.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-04T06:00:00Z",
-     "temp": 4.7,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-04T07:00:00Z",
-     "temp": 4.5,
+     "temp": 4.8,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-04T08:00:00Z",
-     "temp": 4.2,
+     "temp": 4.4,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T09:00:00Z",
-     "temp": 3.7,
+     "temp": 3.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-04T10:00:00Z",
-     "temp": 4.1,
+     "temp": 4.2,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T11:00:00Z",
-     "temp": 4.9,
+     "temp": 5.0,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-04T12:00:00Z",
-     "temp": 5.4,
+     "temp": 5.5,
      "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-04T13:00:00Z",
+     "temp": 5.8,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -335,15 +335,15 @@
     {
      "date": "2026-12-05",
      "sym": "rain",
-     "max": 7.1,
-     "min": 2.1,
+     "max": 7.2,
+     "min": 2.3,
      "mm": 7.7
     },
     {
      "date": "2026-12-06",
      "sym": "cloudy",
      "max": 6.9,
-     "min": 3.7,
+     "min": 3.8,
      "mm": 0.0
     },
     {
@@ -374,27 +374,27 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Sønnen havnet i fengsel – mamma satt igjen på utsiden uten hjelp"
+   "text": "Advares mot å kjøre kroppen i senk: – Kan få problemer en god stund"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Eksen til partert Hongkong-kjendis kjent skyldig i drap"
+   "text": "Skrekktall for United-fansen: Her er de verst i ligaen"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Kona trygler om livstegn fra Meng Hongwei"
+   "text": "Bjørndalen-beskjed om Hedegart: – Ikke ferdig før han er verdens­mester"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "To tiltalte etter russevald"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Snakka saman i sju minutt: Dette skjedde før nesten-kollisjonen"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Krev over 17 år fengsel for Alver-drapet"
   }
  ]
 }
