@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-06T09:09:57Z",
+ "updated": "2026-12-06T10:11:01Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 3.8,
-    "sym": "cloudy",
-    "wind": 0.1,
-    "dir": 167.0,
-    "mm": 0
+    "temp": 4.0,
+    "sym": "lightrain",
+    "wind": 0.5,
+    "dir": 130.0,
+    "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-06T10:00:00Z",
-     "temp": 3.8,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T11:00:00Z",
-     "temp": 4.0,
+     "temp": 4.4,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T12:00:00Z",
-     "temp": 4.3,
+     "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T13:00:00Z",
-     "temp": 4.5,
+     "temp": 4.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T14:00:00Z",
-     "temp": 4.7,
+     "temp": 5.0,
      "sym": "lightrain",
-     "mm": 0.1
+     "mm": 0.2
     },
     {
      "t": "2026-12-06T15:00:00Z",
-     "temp": 4.1,
+     "temp": 4.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T16:00:00Z",
-     "temp": 3.5,
+     "temp": 3.7,
      "sym": "lightrain",
-     "mm": 0.1
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T17:00:00Z",
+     "temp": 4.0,
+     "sym": "rain",
+     "mm": 0.3
     }
    ],
    "days": [
     {
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
-     "max": 7.2,
-     "min": 1.8,
-     "mm": 9.6
+     "max": 7.0,
+     "min": 2.2,
+     "mm": 8.3
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 2.0,
-     "min": -2.2,
+     "max": 1.6,
+     "min": -1.6,
      "mm": 3.0
     },
     {
@@ -97,51 +97,51 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 3.6,
+    "temp": 3.7,
     "sym": "lightrain",
-    "wind": 0.4,
-    "dir": 71.0,
+    "wind": 0.3,
+    "dir": 118.0,
     "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-06T10:00:00Z",
-     "temp": 3.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T11:00:00Z",
-     "temp": 4.2,
+     "temp": 4.0,
      "sym": "lightrain",
-     "mm": 0.1
+     "mm": 0.2
     },
     {
      "t": "2026-12-06T12:00:00Z",
-     "temp": 4.3,
+     "temp": 4.4,
      "sym": "lightrain",
-     "mm": 0.1
+     "mm": 0.2
     },
     {
      "t": "2026-12-06T13:00:00Z",
      "temp": 4.5,
      "sym": "lightrain",
-     "mm": 0.1
+     "mm": 0.2
     },
     {
      "t": "2026-12-06T14:00:00Z",
-     "temp": 4.5,
+     "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T15:00:00Z",
-     "temp": 4.6,
+     "temp": 4.7,
      "sym": "lightrain",
-     "mm": 0.1
+     "mm": 0.2
     },
     {
      "t": "2026-12-06T16:00:00Z",
+     "temp": 4.7,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T17:00:00Z",
      "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.1
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-07",
      "sym": "rainshowers_day",
-     "max": 5.2,
+     "max": 4.9,
      "min": 1.9,
-     "mm": 11.8
+     "mm": 9.2
     },
     {
      "date": "2026-12-08",
-     "sym": "cloudy",
+     "sym": "partlycloudy_day",
      "max": 1.8,
-     "min": -1.1,
+     "min": -0.5,
      "mm": 1.9
     },
     {
@@ -189,52 +189,52 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 5.0,
+    "temp": 5.1,
     "sym": "cloudy",
-    "wind": 1.7,
-    "dir": 100.0,
+    "wind": 1.6,
+    "dir": 105.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T10:00:00Z",
-     "temp": 5.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T11:00:00Z",
-     "temp": 5.2,
+     "temp": 5.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T12:00:00Z",
-     "temp": 5.5,
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T13:00:00Z",
-     "temp": 5.5,
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T14:00:00Z",
-     "temp": 5.1,
-     "sym": "cloudy",
+     "temp": 5.6,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-06T15:00:00Z",
-     "temp": 5.0,
-     "sym": "partlycloudy_night",
+     "temp": 5.3,
+     "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T16:00:00Z",
-     "temp": 4.9,
+     "temp": 5.1,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T17:00:00Z",
+     "temp": 5.1,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -243,16 +243,16 @@
     {
      "date": "2026-12-07",
      "sym": "lightrain",
-     "max": 7.2,
-     "min": 2.4,
-     "mm": 4.5
+     "max": 7.0,
+     "min": 2.8,
+     "mm": 3.0
     },
     {
      "date": "2026-12-08",
-     "sym": "lightrain",
-     "max": 4.0,
-     "min": -0.5,
-     "mm": 5.8
+     "sym": "rain",
+     "max": 4.1,
+     "min": -0.2,
+     "mm": 6.5
     },
     {
      "date": "2026-12-09",
@@ -283,9 +283,9 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 8.8,
-   "dir": 260.0,
-   "gust": 11.1,
+   "wind": 8.7,
+   "dir": 259.0,
+   "gust": 11.0,
    "wave": 3.0,
    "wmax": 3.0
   },
@@ -293,19 +293,19 @@
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 7.5,
-   "dir": 280.0,
-   "gust": 9.9,
-   "wave": 2.4,
+   "wind": 7.2,
+   "dir": 276.0,
+   "gust": 9.8,
+   "wave": 2.3,
    "wmax": 2.5
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 4.5,
-   "dir": 289.0,
-   "gust": 5.9,
+   "wind": 4.8,
+   "dir": 275.0,
+   "gust": 6.0,
    "wave": 1.7,
    "wmax": 2.0
   },
@@ -313,9 +313,9 @@
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 4.6,
-   "dir": 293.0,
-   "gust": 5.8,
+   "wind": 4.5,
+   "dir": 286.0,
+   "gust": 5.9,
    "wave": 1.6,
    "wmax": 2.2
   },
@@ -323,9 +323,9 @@
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 4.5,
-   "dir": 298.0,
-   "gust": 7.1,
+   "wind": 4.3,
+   "dir": 306.0,
+   "gust": 5.5,
    "wave": 1.4,
    "wmax": 2.3
   },
@@ -333,49 +333,49 @@
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 4.3,
-   "dir": 15.0,
-   "gust": 6.2,
+   "wind": 4.4,
+   "dir": 11.0,
+   "gust": 6.4,
    "wave": 1.2,
-   "wmax": 1.5
+   "wmax": 1.6
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 5.0,
-   "dir": 338.0,
-   "gust": 8.0,
+   "wind": 5.4,
+   "dir": 334.0,
+   "gust": 8.4,
    "wave": 1.5,
-   "wmax": 1.8
+   "wmax": 2.0
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 15.4,
-   "dir": 266.0,
-   "gust": 20.6,
-   "wave": 5.2,
+   "wind": 14.9,
+   "dir": 271.0,
+   "gust": 20.2,
+   "wave": 5.3,
    "wmax": 6.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 16.1,
-   "dir": 273.0,
-   "gust": 21.2,
-   "wave": 5.0,
+   "wind": 15.3,
+   "dir": 276.0,
+   "gust": 21.4,
+   "wave": 5.1,
    "wmax": 6.3
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 9.4,
-   "dir": 254.0,
-   "gust": 12.1,
+   "wind": 10.0,
+   "dir": 264.0,
+   "gust": 13.1,
    "wave": 3.8,
    "wmax": 5.9
   },
@@ -384,8 +384,8 @@
    "lat": 71.8,
    "lon": 21.0,
    "wind": 12.4,
-   "dir": 294.0,
-   "gust": 16.5,
+   "dir": 293.0,
+   "gust": 16.1,
    "wave": 3.8,
    "wmax": 3.8
   },
@@ -394,7 +394,7 @@
    "lat": 60.9,
    "lon": -3.9,
    "wind": 8.2,
-   "dir": 244.5,
+   "dir": 241.2,
    "wave": 3.7,
    "wmax": 3.7
   }
@@ -409,26 +409,6 @@
    "cat": "Energi",
    "src": "E24",
    "text": "Strømprisen dobbelt så høy som i fjor"
-  },
-  {
-   "cat": "Energi",
-   "src": "E24",
-   "text": "Kampen om kraften er også en kamp om fakta"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Følg løpet: Emilie Voe Nereng i Valencia Maraton"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Sykdom stopper Knotten – må droppe stafett"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Valencia Marathon 2026"
   }
  ]
 }
