@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:16:59Z",
+ "updated": "2026-12-06T05:26:09Z",
  "places": [
   {
    "name": "Førde",
@@ -7,52 +7,52 @@
    "now": {
     "temp": 3.7,
     "sym": "lightrain",
-    "wind": 0.5,
-    "dir": 96.0,
-    "mm": 0.3
+    "wind": 0.1,
+    "dir": 137.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-06T05:00:00Z",
-     "temp": 4.1,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-06T06:00:00Z",
-     "temp": 4.2,
+     "temp": 4.0,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T07:00:00Z",
-     "temp": 4.3,
+     "temp": 4.1,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": 4.3,
+     "temp": 4.0,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-06T09:00:00Z",
-     "temp": 4.1,
+     "temp": 3.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T10:00:00Z",
-     "temp": 3.9,
+     "temp": 3.6,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-06T11:00:00Z",
-     "temp": 4.2,
+     "temp": 4.0,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-06T12:00:00Z",
+     "temp": 4.4,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
@@ -67,7 +67,7 @@
      "date": "2026-12-08",
      "sym": "cloudy",
      "max": 2.2,
-     "min": -1.6,
+     "min": -1.8,
      "mm": 3.8
     },
     {
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 3.9,
+    "temp": 3.8,
     "sym": "lightrain",
-    "wind": 0.4,
-    "dir": 193.0,
-    "mm": 0.2
+    "wind": 0.3,
+    "dir": 196.0,
+    "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-06T05:00:00Z",
-     "temp": 3.9,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
-    {
      "t": "2026-12-06T06:00:00Z",
-     "temp": 4.0,
+     "temp": 3.9,
      "sym": "lightrain",
      "mm": 0.1
     },
@@ -130,7 +124,7 @@
     },
     {
      "t": "2026-12-06T09:00:00Z",
-     "temp": 4.0,
+     "temp": 3.9,
      "sym": "lightrain",
      "mm": 0.2
     },
@@ -145,21 +139,27 @@
      "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-06T12:00:00Z",
+     "temp": 4.7,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
     {
      "date": "2026-12-07",
      "sym": "rainshowers_day",
-     "max": 5.2,
-     "min": 2.0,
+     "max": 5.0,
+     "min": 1.9,
      "mm": 11.4
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 2.0,
-     "min": -0.7,
+     "max": 1.9,
+     "min": -0.9,
      "mm": 2.4
     },
     {
@@ -191,50 +191,50 @@
    "now": {
     "temp": -0.7,
     "sym": "clearsky_night",
-    "wind": 1.1,
-    "dir": 41.0,
+    "wind": 1.4,
+    "dir": 37.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T05:00:00Z",
-     "temp": -0.9,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T06:00:00Z",
-     "temp": -0.7,
+     "temp": -0.5,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T07:00:00Z",
-     "temp": -0.7,
+     "temp": -0.5,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": -0.8,
-     "sym": "clearsky_day",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-06T09:00:00Z",
      "temp": -0.6,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
+     "t": "2026-12-06T09:00:00Z",
+     "temp": -0.5,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
      "t": "2026-12-06T10:00:00Z",
-     "temp": 0.2,
+     "temp": 0.3,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-06T11:00:00Z",
-     "temp": 1.0,
+     "temp": 1.1,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T12:00:00Z",
+     "temp": 1.5,
      "sym": "clearsky_day",
      "mm": 0
     }
@@ -250,7 +250,7 @@
     {
      "date": "2026-12-08",
      "sym": "fair_day",
-     "max": -0.1,
+     "max": 0.0,
      "min": -3.3,
      "mm": 0.0
     },
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 5.7,
+    "temp": 6.9,
     "sym": "cloudy",
-    "wind": 0.5,
-    "dir": 216.0,
+    "wind": 0.7,
+    "dir": 219.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T05:00:00Z",
-     "temp": 6.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T06:00:00Z",
-     "temp": 6.2,
+     "temp": 7.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T07:00:00Z",
-     "temp": 6.2,
+     "temp": 6.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": 5.8,
+     "temp": 6.3,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-06T09:00:00Z",
-     "temp": 5.4,
+     "temp": 5.8,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-06T10:00:00Z",
-     "temp": 5.5,
+     "temp": 5.8,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-06T11:00:00Z",
-     "temp": 5.7,
+     "temp": 6.0,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T12:00:00Z",
+     "temp": 6.2,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,14 +335,14 @@
     {
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
-     "max": 8.2,
-     "min": 5.7,
+     "max": 8.3,
+     "min": 5.8,
      "mm": 3.7
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 5.7,
+     "max": 5.8,
      "min": -0.9,
      "mm": 0.0
     },
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "To personer beskutt i Oslo"
+   "text": "To hardt skadd etter utforkjøring i Telemark"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Amerikansk admiral: – Kina har testet våpen i verdensrommet"
+   "text": "Ektemannen om Johaugs løpesatsing: – Helt absurd"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Politiet: Det er avfyrt skudd mot personer i Oslo"
+   "text": "Telemark: To hardt skadet etter utforkjøring"
   },
   {
    "cat": "Vestland",
