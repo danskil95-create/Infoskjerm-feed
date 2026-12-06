@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-06T17:04:13Z",
+ "updated": "2026-12-06T17:59:12Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.1,
+    "temp": 5.4,
     "sym": "rain",
-    "wind": 0.7,
-    "dir": 124.0,
-    "mm": 0.6
+    "wind": 0.8,
+    "dir": 176.0,
+    "mm": 0.8
    },
    "hours": [
-    {
-     "t": "2026-12-06T18:00:00Z",
-     "temp": 5.5,
-     "sym": "rain",
-     "mm": 0.8
-    },
     {
      "t": "2026-12-06T19:00:00Z",
      "temp": 5.9,
@@ -26,7 +20,7 @@
     },
     {
      "t": "2026-12-06T20:00:00Z",
-     "temp": 6.0,
+     "temp": 5.9,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -53,6 +47,12 @@
      "temp": 6.1,
      "sym": "lightrain",
      "mm": 0.2
+    },
+    {
+     "t": "2026-12-07T01:00:00Z",
+     "temp": 6.0,
+     "sym": "rain",
+     "mm": 0.6
     }
    ],
    "days": [
@@ -60,7 +60,7 @@
      "date": "2026-12-07",
      "sym": "rainshowers_day",
      "max": 6.7,
-     "min": 2.3,
+     "min": 2.2,
      "mm": 8.0
     },
     {
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 4.5,
-    "sym": "lightrain",
-    "wind": 0.4,
-    "dir": 161.0,
-    "mm": 0.2
+    "temp": 4.6,
+    "sym": "rain",
+    "wind": 0.8,
+    "dir": 152.0,
+    "mm": 0.4
    },
    "hours": [
-    {
-     "t": "2026-12-06T18:00:00Z",
-     "temp": 4.5,
-     "sym": "rain",
-     "mm": 0.4
-    },
     {
      "t": "2026-12-06T19:00:00Z",
      "temp": 4.4,
@@ -118,7 +112,7 @@
     },
     {
      "t": "2026-12-06T20:00:00Z",
-     "temp": 4.4,
+     "temp": 4.5,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -130,18 +124,24 @@
     },
     {
      "t": "2026-12-06T22:00:00Z",
-     "temp": 4.5,
+     "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T23:00:00Z",
-     "temp": 4.5,
+     "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-07T00:00:00Z",
+     "temp": 4.7,
+     "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-07T01:00:00Z",
      "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.2
@@ -152,14 +152,14 @@
      "date": "2026-12-07",
      "sym": "rain",
      "max": 4.8,
-     "min": 1.8,
+     "min": 1.7,
      "mm": 9.6
     },
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
      "max": 2.5,
-     "min": -0.3,
+     "min": -0.2,
      "mm": 0.6
     },
     {
@@ -191,50 +191,50 @@
    "now": {
     "temp": -1.8,
     "sym": "clearsky_night",
-    "wind": 0.6,
-    "dir": 111.0,
+    "wind": 0.8,
+    "dir": 23.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T18:00:00Z",
-     "temp": -2.0,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T19:00:00Z",
-     "temp": -1.8,
+     "temp": -1.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T20:00:00Z",
-     "temp": -1.6,
+     "temp": -1.4,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T21:00:00Z",
-     "temp": -2.3,
+     "temp": -2.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T22:00:00Z",
-     "temp": -2.4,
+     "temp": -2.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T23:00:00Z",
-     "temp": -2.0,
+     "temp": -1.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T00:00:00Z",
-     "temp": -1.6,
+     "temp": -1.5,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T01:00:00Z",
+     "temp": -1.3,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -244,21 +244,21 @@
      "date": "2026-12-07",
      "sym": "clearsky_day",
      "max": 1.8,
-     "min": -2.0,
+     "min": -1.9,
      "mm": 0.0
     },
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
-     "max": -0.1,
-     "min": -3.2,
+     "max": 0.1,
+     "min": -3.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-09",
      "sym": "cloudy",
      "max": 0.6,
-     "min": -2.5,
+     "min": -2.6,
      "mm": 4.8
     },
     {
@@ -281,22 +281,16 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 6.3,
+    "temp": 6.0,
     "sym": "cloudy",
-    "wind": 1.0,
-    "dir": 223.0,
+    "wind": 0.8,
+    "dir": 215.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T18:00:00Z",
-     "temp": 6.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T19:00:00Z",
-     "temp": 5.5,
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     },
@@ -314,19 +308,25 @@
     },
     {
      "t": "2026-12-06T22:00:00Z",
-     "temp": 5.7,
+     "temp": 5.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T23:00:00Z",
-     "temp": 6.0,
+     "temp": 6.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-07T00:00:00Z",
      "temp": 6.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T01:00:00Z",
+     "temp": 6.7,
      "sym": "cloudy",
      "mm": 0
     }
@@ -336,20 +336,20 @@
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
      "max": 8.5,
-     "min": 6.0,
+     "min": 6.1,
      "mm": 3.2
     },
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
      "max": 5.7,
-     "min": 2.6,
+     "min": 3.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-09",
      "sym": "rain",
-     "max": 5.4,
+     "max": 5.5,
      "min": 1.4,
      "mm": 6.2
     },
@@ -373,28 +373,13 @@
  "news": [
   {
    "cat": "Nyheter",
-   "src": "NRK",
-   "text": "Følg EM-trekningen her – hvem kan bli Norges motstandere?"
+   "src": "VG",
+   "text": "Kongsvinger videre i eliteseriekvalifiseringen – opprykkshåpet ute for Stabæk"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Funn av død person i Farsund – knyttes til savnetsak"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Frisørsalonger rammet av data­angrep: – Vi taper penger"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Opptøyer, tåregass og bluss-kaos i Sarpsborg: To behandlet for brannskader"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Svært glatt veg og mange utforkøyringar"
+   "text": "Kristiansund knuste Lillestrøm - Start og Aalesund rykker ned"
   }
  ]
 }
