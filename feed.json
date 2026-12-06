@@ -1,38 +1,32 @@
 {
- "updated": "2026-12-06T16:01:53Z",
+ "updated": "2026-12-06T17:04:13Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 4.8,
-    "sym": "lightrain",
-    "wind": 0.3,
-    "dir": 67.0,
-    "mm": 0.2
+    "temp": 5.1,
+    "sym": "rain",
+    "wind": 0.7,
+    "dir": 124.0,
+    "mm": 0.6
    },
    "hours": [
     {
-     "t": "2026-12-06T17:00:00Z",
-     "temp": 4.9,
-     "sym": "rain",
-     "mm": 0.6
-    },
-    {
      "t": "2026-12-06T18:00:00Z",
-     "temp": 5.4,
+     "temp": 5.5,
      "sym": "rain",
      "mm": 0.8
     },
     {
      "t": "2026-12-06T19:00:00Z",
-     "temp": 5.8,
+     "temp": 5.9,
      "sym": "lightrain",
      "mm": 0.4
     },
     {
      "t": "2026-12-06T20:00:00Z",
-     "temp": 5.9,
+     "temp": 6.0,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -44,15 +38,21 @@
     },
     {
      "t": "2026-12-06T22:00:00Z",
-     "temp": 6.0,
+     "temp": 6.1,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-06T23:00:00Z",
-     "temp": 6.0,
+     "temp": 6.1,
      "sym": "lightrain",
      "mm": 0.3
+    },
+    {
+     "t": "2026-12-07T00:00:00Z",
+     "temp": 6.1,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
@@ -60,7 +60,7 @@
      "date": "2026-12-07",
      "sym": "rainshowers_day",
      "max": 6.7,
-     "min": 2.2,
+     "min": 2.3,
      "mm": 8.0
     },
     {
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 4.6,
+    "temp": 4.5,
     "sym": "lightrain",
-    "wind": 0.6,
-    "dir": 185.0,
-    "mm": 0.1
+    "wind": 0.4,
+    "dir": 161.0,
+    "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-06T17:00:00Z",
-     "temp": 4.5,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-06T18:00:00Z",
      "temp": 4.5,
@@ -142,6 +136,12 @@
     },
     {
      "t": "2026-12-06T23:00:00Z",
+     "temp": 4.5,
+     "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-07T00:00:00Z",
      "temp": 4.6,
      "sym": "lightrain",
      "mm": 0.2
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -1.0,
+    "temp": -1.8,
     "sym": "clearsky_night",
-    "wind": 0.9,
-    "dir": 187.0,
+    "wind": 0.6,
+    "dir": 111.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T17:00:00Z",
-     "temp": -1.6,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T18:00:00Z",
-     "temp": -1.8,
+     "temp": -2.0,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T19:00:00Z",
-     "temp": -1.6,
+     "temp": -1.8,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T20:00:00Z",
-     "temp": -1.5,
+     "temp": -1.6,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T21:00:00Z",
-     "temp": -2.1,
+     "temp": -2.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T22:00:00Z",
-     "temp": -2.2,
+     "temp": -2.4,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T23:00:00Z",
-     "temp": -1.8,
+     "temp": -2.0,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T00:00:00Z",
+     "temp": -1.6,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -244,21 +244,21 @@
      "date": "2026-12-07",
      "sym": "clearsky_day",
      "max": 1.8,
-     "min": -1.8,
+     "min": -2.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
-     "max": 0.1,
-     "min": -3.1,
+     "max": -0.1,
+     "min": -3.2,
      "mm": 0.0
     },
     {
      "date": "2026-12-09",
      "sym": "cloudy",
      "max": 0.6,
-     "min": -2.4,
+     "min": -2.5,
      "mm": 4.8
     },
     {
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 6.7,
+    "temp": 6.3,
     "sym": "cloudy",
-    "wind": 1.1,
-    "dir": 235.0,
+    "wind": 1.0,
+    "dir": 223.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T17:00:00Z",
-     "temp": 6.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T18:00:00Z",
-     "temp": 6.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-06T19:00:00Z",
-     "temp": 5.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-06T20:00:00Z",
-     "temp": 5.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-06T21:00:00Z",
      "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-06T19:00:00Z",
+     "temp": 5.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T20:00:00Z",
+     "temp": 5.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T21:00:00Z",
+     "temp": 5.6,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-06T22:00:00Z",
-     "temp": 6.1,
+     "temp": 5.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T23:00:00Z",
-     "temp": 6.3,
+     "temp": 6.0,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T00:00:00Z",
+     "temp": 6.4,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,21 +335,21 @@
     {
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
-     "max": 8.7,
-     "min": 6.3,
+     "max": 8.5,
+     "min": 6.0,
      "mm": 3.2
     },
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
-     "max": 5.9,
-     "min": 2.4,
+     "max": 5.7,
+     "min": 2.6,
      "mm": 0.0
     },
     {
      "date": "2026-12-09",
      "sym": "rain",
-     "max": 5.5,
+     "max": 5.4,
      "min": 1.4,
      "mm": 6.2
     },
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Meiner nordmenn bør håpe på tap mot England: – Kan vere full krise"
+   "text": "Følg EM-trekningen her – hvem kan bli Norges motstandere?"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Mia dytter pappa ut: – Ingen sympati"
+   "text": "Funn av død person i Farsund – knyttes til savnetsak"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Som en moderne Hannah Montana"
+   "text": "Frisørsalonger rammet av data­angrep: – Vi taper penger"
   },
   {
    "cat": "Vestland",
