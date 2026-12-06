@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-06T12:03:52Z",
+ "updated": "2026-12-06T13:21:27Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 4.6,
-    "sym": "lightrain",
-    "wind": 0.3,
-    "dir": 130.0,
+    "temp": 4.9,
+    "sym": "lightrainshowers_day",
+    "wind": 0.1,
+    "dir": 189.0,
     "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-06T13:00:00Z",
-     "temp": 4.9,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-06T14:00:00Z",
      "temp": 5.0,
@@ -26,33 +20,39 @@
     },
     {
      "t": "2026-12-06T15:00:00Z",
-     "temp": 4.5,
-     "sym": "cloudy",
-     "mm": 0
+     "temp": 4.8,
+     "sym": "lightrainshowers_night",
+     "mm": 0.1
     },
     {
      "t": "2026-12-06T16:00:00Z",
-     "temp": 3.7,
+     "temp": 4.4,
      "sym": "lightrain",
-     "mm": 0
+     "mm": 0.2
     },
     {
      "t": "2026-12-06T17:00:00Z",
-     "temp": 4.1,
+     "temp": 4.7,
      "sym": "rain",
-     "mm": 0.3
+     "mm": 0.7
     },
     {
      "t": "2026-12-06T18:00:00Z",
-     "temp": 4.8,
+     "temp": 5.3,
      "sym": "rain",
-     "mm": 0.3
+     "mm": 0.7
     },
     {
      "t": "2026-12-06T19:00:00Z",
-     "temp": 5.3,
+     "temp": 5.5,
      "sym": "rain",
      "mm": 0.5
+    },
+    {
+     "t": "2026-12-06T20:00:00Z",
+     "temp": 5.1,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
@@ -60,13 +60,13 @@
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
      "max": 6.9,
-     "min": 2.2,
-     "mm": 8.3
+     "min": 2.3,
+     "mm": 8.9
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 1.6,
+     "max": 1.7,
      "min": -1.6,
      "mm": 3.0
     },
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 4.2,
+    "temp": 4.5,
     "sym": "lightrain",
-    "wind": 0.3,
-    "dir": 149.0,
+    "wind": 0.2,
+    "dir": 192.0,
     "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-06T13:00:00Z",
-     "temp": 4.4,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-06T14:00:00Z",
      "temp": 4.6,
@@ -118,33 +112,39 @@
     },
     {
      "t": "2026-12-06T15:00:00Z",
-     "temp": 4.6,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
-     "t": "2026-12-06T16:00:00Z",
-     "temp": 4.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-06T17:00:00Z",
-     "temp": 4.5,
+     "temp": 4.7,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
-     "t": "2026-12-06T18:00:00Z",
-     "temp": 4.2,
+     "t": "2026-12-06T16:00:00Z",
+     "temp": 4.6,
+     "sym": "lightrain",
+     "mm": 0.1
+    },
+    {
+     "t": "2026-12-06T17:00:00Z",
+     "temp": 4.4,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
-     "t": "2026-12-06T19:00:00Z",
+     "t": "2026-12-06T18:00:00Z",
      "temp": 4.2,
+     "sym": "rain",
+     "mm": 0.5
+    },
+    {
+     "t": "2026-12-06T19:00:00Z",
+     "temp": 4.3,
      "sym": "lightrain",
      "mm": 0.4
+    },
+    {
+     "t": "2026-12-06T20:00:00Z",
+     "temp": 4.2,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
@@ -152,14 +152,14 @@
      "date": "2026-12-07",
      "sym": "rainshowers_day",
      "max": 4.7,
-     "min": 1.8,
-     "mm": 9.2
+     "min": 1.9,
+     "mm": 10.0
     },
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
-     "max": 1.8,
-     "min": -0.6,
+     "max": 1.7,
+     "min": -0.5,
      "mm": 1.9
     },
     {
@@ -189,28 +189,22 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 5.7,
-    "sym": "partlycloudy_day",
+    "temp": 6.3,
+    "sym": "cloudy",
     "wind": 2.0,
-    "dir": 113.0,
+    "dir": 122.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T13:00:00Z",
-     "temp": 5.9,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T14:00:00Z",
-     "temp": 5.9,
-     "sym": "partlycloudy_day",
+     "temp": 6.4,
+     "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T15:00:00Z",
-     "temp": 5.6,
+     "temp": 6.2,
      "sym": "cloudy",
      "mm": 0
     },
@@ -228,13 +222,19 @@
     },
     {
      "t": "2026-12-06T18:00:00Z",
-     "temp": 5.4,
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T19:00:00Z",
-     "temp": 5.5,
+     "temp": 5.8,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T20:00:00Z",
+     "temp": 5.9,
      "sym": "cloudy",
      "mm": 0
     }
@@ -242,17 +242,17 @@
    "days": [
     {
      "date": "2026-12-07",
-     "sym": "lightrain",
-     "max": 7.0,
-     "min": 3.2,
-     "mm": 3.0
+     "sym": "cloudy",
+     "max": 7.2,
+     "min": 3.0,
+     "mm": 3.5
     },
     {
      "date": "2026-12-08",
-     "sym": "rain",
-     "max": 4.1,
+     "sym": "lightrain",
+     "max": 4.0,
      "min": 0.1,
-     "mm": 6.5
+     "mm": 4.4
     },
     {
      "date": "2026-12-09",
@@ -283,39 +283,39 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 7.9,
-   "dir": 264.0,
-   "gust": 10.5,
-   "wave": 3.0,
+   "wind": 7.4,
+   "dir": 250.0,
+   "gust": 10.6,
+   "wave": 2.9,
    "wmax": 3.0
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 6.2,
-   "dir": 248.0,
-   "gust": 8.2,
+   "wind": 6.9,
+   "dir": 240.0,
+   "gust": 8.6,
    "wave": 2.3,
-   "wmax": 2.5
+   "wmax": 2.4
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 4.5,
-   "dir": 258.0,
-   "gust": 5.8,
+   "wind": 5.2,
+   "dir": 249.0,
+   "gust": 6.5,
    "wave": 1.7,
-   "wmax": 2.0
+   "wmax": 2.1
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 3.8,
-   "dir": 269.0,
-   "gust": 5.0,
+   "wind": 4.0,
+   "dir": 259.0,
+   "gust": 5.5,
    "wave": 1.6,
    "wmax": 2.2
   },
@@ -323,69 +323,69 @@
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 2.0,
-   "dir": 262.0,
-   "gust": 3.9,
+   "wind": 3.3,
+   "dir": 260.0,
+   "gust": 4.4,
    "wave": 1.4,
-   "wmax": 2.3
+   "wmax": 2.4
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 3.2,
-   "dir": 9.0,
-   "gust": 5.9,
+   "wind": 2.0,
+   "dir": 336.0,
+   "gust": 3.6,
    "wave": 1.1,
-   "wmax": 1.8
+   "wmax": 1.9
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 3.9,
-   "dir": 327.0,
-   "gust": 5.1,
+   "wind": 4.3,
+   "dir": 329.0,
+   "gust": 5.5,
    "wave": 1.4,
-   "wmax": 2.1
+   "wmax": 2.2
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 14.0,
-   "dir": 269.0,
-   "gust": 18.3,
-   "wave": 5.3,
-   "wmax": 6.1
+   "wind": 14.1,
+   "dir": 260.0,
+   "gust": 18.2,
+   "wave": 5.2,
+   "wmax": 6.3
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 13.7,
-   "dir": 269.0,
-   "gust": 18.5,
-   "wave": 5.2,
-   "wmax": 6.3
+   "wind": 14.2,
+   "dir": 261.0,
+   "gust": 18.0,
+   "wave": 5.1,
+   "wmax": 6.4
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 11.1,
-   "dir": 268.0,
-   "gust": 16.1,
-   "wave": 4.2,
-   "wmax": 5.9
+   "wind": 12.2,
+   "dir": 259.0,
+   "gust": 15.5,
+   "wave": 4.3,
+   "wmax": 6.0
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 11.6,
-   "dir": 290.0,
-   "gust": 15.9,
+   "wind": 11.1,
+   "dir": 283.0,
+   "gust": 14.8,
    "wave": 3.7,
    "wmax": 3.7
   },
@@ -394,7 +394,7 @@
    "lat": 60.9,
    "lon": -3.9,
    "wind": 8.1,
-   "dir": 233.4,
+   "dir": 234.3,
    "wave": 3.6,
    "wmax": 3.6
   }
@@ -406,9 +406,19 @@
    "text": "Strømsjokket: – Situasjonen er utrolig utfordrende"
   },
   {
-   "cat": "Energi",
-   "src": "E24",
-   "text": "Strømprisen dobbelt så høy som i fjor"
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Weng sikret Norges første pallplass i vinter: – Har fått litt pepper"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Kjemper om eliteserieplass: Bruker utestengt trener"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Milliard­sykehuset i pengekrise – legene frykter for pasient­sikkerheten"
   },
   {
    "cat": "Nyheter",
@@ -419,16 +429,6 @@
    "cat": "Nyheter",
    "src": "VG",
    "text": "Klæbo tidenes mestvinnende i verdenscupen: – Ekstremt"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Johaug-smell i Valencia: - Helt forferdelig"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Sportsulykke i Innlandet – fraktes med luft­ambulanse til sykehus"
   }
  ]
 }
