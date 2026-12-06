@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-06T01:32:00Z",
+ "updated": "2026-12-06T03:08:25Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 4.0,
+    "temp": 3.5,
     "sym": "cloudy",
-    "wind": 0.3,
-    "dir": 110.0,
+    "wind": 0.2,
+    "dir": 100.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T03:00:00Z",
-     "temp": 4.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T04:00:00Z",
-     "temp": 4.4,
+     "temp": 3.7,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T05:00:00Z",
-     "temp": 4.5,
+     "temp": 3.8,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-06T06:00:00Z",
-     "temp": 4.6,
+     "temp": 3.9,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-06T07:00:00Z",
-     "temp": 4.6,
+     "temp": 4.0,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": 4.7,
+     "temp": 4.1,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T09:00:00Z",
-     "temp": 4.5,
+     "temp": 4.0,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-06T10:00:00Z",
+     "temp": 4.2,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
-     "max": 7.0,
-     "min": 1.6,
+     "max": 7.1,
+     "min": 1.4,
      "mm": 9.0
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
      "max": 2.2,
-     "min": -1.2,
+     "min": -1.4,
      "mm": 3.8
     },
     {
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 3.3,
-    "sym": "cloudy",
+    "temp": 3.6,
+    "sym": "lightrain",
     "wind": 0.3,
-    "dir": 208.0,
-    "mm": 0
+    "dir": 158.0,
+    "mm": 0.1
    },
    "hours": [
-    {
-     "t": "2026-12-06T03:00:00Z",
-     "temp": 3.6,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
     {
      "t": "2026-12-06T04:00:00Z",
      "temp": 3.9,
@@ -124,7 +118,7 @@
     },
     {
      "t": "2026-12-06T06:00:00Z",
-     "temp": 4.3,
+     "temp": 4.2,
      "sym": "lightrain",
      "mm": 0.1
     },
@@ -136,13 +130,19 @@
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": 4.8,
+     "temp": 4.7,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-06T09:00:00Z",
      "temp": 4.6,
+     "sym": "lightrain",
+     "mm": 0.1
+    },
+    {
+     "t": "2026-12-06T10:00:00Z",
+     "temp": 4.8,
      "sym": "lightrain",
      "mm": 0.1
     }
@@ -152,13 +152,13 @@
      "date": "2026-12-07",
      "sym": "rainshowers_day",
      "max": 5.2,
-     "min": 2.1,
+     "min": 2.0,
      "mm": 11.2
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 1.8,
+     "max": 1.7,
      "min": -0.1,
      "mm": 2.4
     },
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 1.2,
+    "temp": -0.2,
     "sym": "clearsky_night",
-    "wind": 0.9,
-    "dir": 108.0,
+    "wind": 1.2,
+    "dir": 137.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T03:00:00Z",
-     "temp": 0.7,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T04:00:00Z",
-     "temp": 0.2,
+     "temp": -0.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T05:00:00Z",
-     "temp": -0.2,
+     "temp": -0.8,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T06:00:00Z",
-     "temp": -0.2,
+     "temp": -0.7,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T07:00:00Z",
-     "temp": -0.3,
+     "temp": -0.8,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": -0.5,
+     "temp": -0.9,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-06T09:00:00Z",
-     "temp": -0.2,
+     "temp": -0.6,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-06T10:00:00Z",
+     "temp": 0.3,
      "sym": "clearsky_day",
      "mm": 0
     }
@@ -243,15 +243,15 @@
     {
      "date": "2026-12-07",
      "sym": "clearsky_day",
-     "max": 2.1,
-     "min": -0.5,
+     "max": 2.0,
+     "min": -0.6,
      "mm": 0.0
     },
     {
      "date": "2026-12-08",
      "sym": "fair_day",
      "max": 0.0,
-     "min": -3.2,
+     "min": -3.3,
      "mm": 0.0
     },
     {
@@ -283,44 +283,38 @@
    "now": {
     "temp": 4.8,
     "sym": "partlycloudy_night",
-    "wind": 0.3,
-    "dir": 237.0,
+    "wind": 0.6,
+    "dir": 221.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-06T03:00:00Z",
-     "temp": 5.2,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-06T04:00:00Z",
-     "temp": 5.8,
+     "temp": 5.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T05:00:00Z",
-     "temp": 6.0,
+     "temp": 5.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-06T06:00:00Z",
-     "temp": 6.3,
+     "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T07:00:00Z",
-     "temp": 6.5,
+     "temp": 6.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-06T08:00:00Z",
-     "temp": 6.3,
+     "temp": 6.2,
      "sym": "cloudy",
      "mm": 0
     },
@@ -329,20 +323,26 @@
      "temp": 5.9,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-06T10:00:00Z",
+     "temp": 5.7,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-07",
      "sym": "lightrainshowers_day",
-     "max": 8.5,
-     "min": 5.7,
+     "max": 8.3,
+     "min": 5.6,
      "mm": 3.6
     },
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 5.9,
+     "max": 5.7,
      "min": -0.9,
      "mm": 0.0
     },
@@ -375,6 +375,16 @@
    "cat": "Nyheter",
    "src": "NRK",
    "text": "Sunniva (29) var gründer: Straffet seg på CV-en"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Charlie Sheen har vært singel i ni år"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Ble brutalt angrepet av tenåringer på T-banestasjon – døde"
   },
   {
    "cat": "Vestland",
