@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-07T19:50:01Z",
+ "updated": "2026-12-07T21:16:36Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 4.1,
+    "temp": 4.0,
     "sym": "partlycloudy_night",
-    "wind": 2.0,
-    "dir": 280.0,
+    "wind": 1.9,
+    "dir": 276.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-07T21:00:00Z",
-     "temp": 3.8,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-07T22:00:00Z",
-     "temp": 2.7,
+     "temp": 2.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T23:00:00Z",
-     "temp": 2.0,
+     "temp": 2.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T00:00:00Z",
-     "temp": 1.4,
+     "temp": 1.6,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T01:00:00Z",
-     "temp": 0.8,
+     "temp": 1.0,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T02:00:00Z",
-     "temp": 0.4,
+     "temp": 0.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T03:00:00Z",
-     "temp": 0.0,
+     "temp": 0.1,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T04:00:00Z",
+     "temp": -0.4,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -59,8 +59,8 @@
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 2.8,
-     "min": -1.2,
+     "max": 2.9,
+     "min": -1.1,
      "mm": 6.4
     },
     {
@@ -99,44 +99,38 @@
    "now": {
     "temp": 2.1,
     "sym": "lightsleet",
-    "wind": 1.7,
-    "dir": 342.0,
-    "mm": 0.3
+    "wind": 3.6,
+    "dir": 334.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-07T21:00:00Z",
-     "temp": 2.2,
-     "sym": "lightsleet",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-07T22:00:00Z",
-     "temp": 2.0,
+     "temp": 1.9,
      "sym": "lightsleetshowers_night",
      "mm": 0.1
     },
     {
      "t": "2026-12-07T23:00:00Z",
-     "temp": 1.3,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-08T00:00:00Z",
      "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
+     "t": "2026-12-08T00:00:00Z",
+     "temp": 1.1,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
      "t": "2026-12-08T01:00:00Z",
-     "temp": 1.3,
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T02:00:00Z",
-     "temp": 1.4,
+     "temp": 1.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -145,20 +139,26 @@
      "temp": 1.1,
      "sym": "partlycloudy_night",
      "mm": 0
+    },
+    {
+     "t": "2026-12-08T04:00:00Z",
+     "temp": 0.7,
+     "sym": "partlycloudy_night",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 3.3,
-     "min": -0.9,
+     "max": 3.2,
+     "min": -1.0,
      "mm": 3.3
     },
     {
      "date": "2026-12-09",
      "sym": "sleetshowers_day",
-     "max": 3.9,
+     "max": 3.8,
      "min": 1.5,
      "mm": 11.4
     },
@@ -189,53 +189,53 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 5.3,
-    "sym": "cloudy",
+    "temp": 4.2,
+    "sym": "partlycloudy_night",
     "wind": 5.5,
     "dir": 343.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-07T21:00:00Z",
-     "temp": 4.6,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-07T22:00:00Z",
-     "temp": 3.8,
+     "temp": 3.3,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T23:00:00Z",
-     "temp": 2.6,
+     "temp": 2.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T00:00:00Z",
-     "temp": 1.9,
+     "temp": 1.4,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T01:00:00Z",
-     "temp": 1.0,
+     "temp": 0.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T02:00:00Z",
-     "temp": 0.9,
+     "temp": 0.5,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T03:00:00Z",
-     "temp": 0.9,
+     "temp": 0.5,
      "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T04:00:00Z",
+     "temp": 0.2,
+     "sym": "fair_night",
      "mm": 0
     }
    ],
@@ -243,22 +243,22 @@
     {
      "date": "2026-12-08",
      "sym": "lightrain",
-     "max": 4.2,
-     "min": 0.0,
+     "max": 4.3,
+     "min": -0.6,
      "mm": 10.1
     },
     {
      "date": "2026-12-09",
      "sym": "lightrainshowers_day",
      "max": 6.4,
-     "min": 3.0,
+     "min": 2.9,
      "mm": 6.4
     },
     {
      "date": "2026-12-10",
      "sym": "rain",
      "max": 3.9,
-     "min": 2.6,
+     "min": 2.5,
      "mm": 7.9
     },
     {
@@ -283,9 +283,9 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 9.6,
-   "dir": 346.0,
-   "gust": 13.7,
+   "wind": 8.5,
+   "dir": 349.0,
+   "gust": 12.7,
    "wave": 2.6,
    "wmax": 3.0
   },
@@ -293,9 +293,9 @@
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 10.6,
-   "dir": 343.0,
-   "gust": 13.9,
+   "wind": 9.8,
+   "dir": 345.0,
+   "gust": 14.0,
    "wave": 2.4,
    "wmax": 2.8
   },
@@ -303,9 +303,9 @@
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 6.7,
-   "dir": 326.0,
-   "gust": 8.7,
+   "wind": 7.7,
+   "dir": 346.0,
+   "gust": 9.7,
    "wave": 1.5,
    "wmax": 2.2
   },
@@ -313,9 +313,9 @@
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 4.8,
-   "dir": 310.0,
-   "gust": 6.2,
+   "wind": 5.9,
+   "dir": 336.0,
+   "gust": 7.4,
    "wave": 1.6,
    "wmax": 2.1
   },
@@ -323,69 +323,69 @@
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 3.0,
+   "wind": 3.4,
    "dir": 333.0,
-   "gust": 4.6,
+   "gust": 4.5,
    "wave": 1.3,
-   "wmax": 1.8
+   "wmax": 2.0
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
    "wind": 6.3,
-   "dir": 290.0,
-   "gust": 8.8,
-   "wave": 1.4,
-   "wmax": 1.4
+   "dir": 288.0,
+   "gust": 7.7,
+   "wave": 1.3,
+   "wmax": 1.6
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 7.4,
+   "wind": 8.2,
    "dir": 315.0,
-   "gust": 9.5,
-   "wave": 1.8,
+   "gust": 10.2,
+   "wave": 1.7,
    "wmax": 1.8
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 15.9,
-   "dir": 323.0,
-   "gust": 21.4,
-   "wave": 5.6,
-   "wmax": 5.6
+   "wind": 14.5,
+   "dir": 328.0,
+   "gust": 21.1,
+   "wave": 5.5,
+   "wmax": 5.5
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 14.4,
-   "dir": 333.0,
-   "gust": 19.3,
-   "wave": 5.3,
-   "wmax": 5.3
+   "wind": 14.3,
+   "dir": 335.0,
+   "gust": 19.1,
+   "wave": 5.2,
+   "wmax": 5.2
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 14.6,
-   "dir": 338.0,
-   "gust": 20.0,
-   "wave": 5.0,
+   "wind": 16.0,
+   "dir": 334.0,
+   "gust": 22.1,
+   "wave": 5.1,
    "wmax": 5.1
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 10.1,
-   "dir": 2.0,
-   "gust": 13.8,
+   "wind": 10.0,
+   "dir": 358.0,
+   "gust": 13.2,
    "wave": 3.2,
    "wmax": 3.7
   },
@@ -393,42 +393,22 @@
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 7.2,
-   "dir": 83.4,
-   "wave": 2.1,
-   "wmax": 3.7
+   "wind": 7.3,
+   "dir": 93.8,
+   "wave": 2.0,
+   "wmax": 3.8
   }
  ],
  "news": [
   {
    "cat": "Energi",
    "src": "E24",
+   "text": "«Jeg er usikker på om jeg klarer å betale lønn»"
+  },
+  {
+   "cat": "Energi",
+   "src": "E24",
    "text": "Vurderer å trekke seg etter iskantgrep"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Cindy Crawford om sorgen: – Jeg føler meg knust"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Vitne ble fortalt at hun selv er mistenkt: – En skitten strategi"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Chelsea møter Manchester United i FA-cupens tredje runde"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "NASA slipper historiske bilder fra nytt teleskop: – Vil finne mange nye planeter"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Wenche Myhre: Vil gi dronning Sonja en klem"
   }
  ]
 }
