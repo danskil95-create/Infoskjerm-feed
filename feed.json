@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-07T15:26:03Z",
+ "updated": "2026-12-07T17:19:47Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.5,
-    "sym": "cloudy",
+    "temp": 5.0,
+    "sym": "partlycloudy_night",
     "wind": 0.9,
-    "dir": 267.0,
+    "dir": 282.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-07T16:00:00Z",
-     "temp": 4.3,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-07T17:00:00Z",
-     "temp": 3.2,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-07T18:00:00Z",
-     "temp": 3.0,
+     "temp": 5.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T19:00:00Z",
-     "temp": 3.5,
+     "temp": 5.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T20:00:00Z",
-     "temp": 3.6,
+     "temp": 4.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T21:00:00Z",
-     "temp": 3.1,
+     "temp": 3.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T22:00:00Z",
-     "temp": 2.5,
+     "temp": 3.3,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T23:00:00Z",
+     "temp": 2.4,
+     "sym": "fair_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T00:00:00Z",
+     "temp": 1.5,
+     "sym": "fair_night",
      "mm": 0
     }
    ],
@@ -59,22 +59,22 @@
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 2.7,
-     "min": -1.7,
-     "mm": 6.4
+     "max": 3.1,
+     "min": -1.2,
+     "mm": 6.9
     },
     {
      "date": "2026-12-09",
      "sym": "lightrainshowers_day",
-     "max": 4.5,
-     "min": 2.3,
-     "mm": 11.1
+     "max": 4.9,
+     "min": 2.8,
+     "mm": 10.2
     },
     {
      "date": "2026-12-10",
      "sym": "rain",
-     "max": 2.8,
-     "min": 1.6,
+     "max": 3.2,
+     "min": 2.2,
      "mm": 11.9
     },
     {
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 4.1,
-    "sym": "cloudy",
-    "wind": 0.7,
-    "dir": 100.0,
-    "mm": 0
+    "temp": 2.7,
+    "sym": "lightsleetshowers_night",
+    "wind": 0.8,
+    "dir": 233.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-07T16:00:00Z",
-     "temp": 3.7,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-07T17:00:00Z",
-     "temp": 3.0,
-     "sym": "lightrainshowers_night",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-07T18:00:00Z",
-     "temp": 2.9,
+     "temp": 2.8,
      "sym": "lightsleet",
-     "mm": 0.2
+     "mm": 0.3
     },
     {
      "t": "2026-12-07T19:00:00Z",
-     "temp": 2.8,
-     "sym": "lightsleetshowers_night",
-     "mm": 0.1
+     "temp": 2.6,
+     "sym": "lightsleet",
+     "mm": 0.2
     },
     {
      "t": "2026-12-07T20:00:00Z",
-     "temp": 2.4,
-     "sym": "lightsleet",
-     "mm": 0.3
+     "temp": 2.3,
+     "sym": "lightsleetshowers_night",
+     "mm": 0.4
     },
     {
      "t": "2026-12-07T21:00:00Z",
      "temp": 2.2,
      "sym": "lightsleet",
-     "mm": 0.3
+     "mm": 0.2
     },
     {
      "t": "2026-12-07T22:00:00Z",
-     "temp": 2.3,
+     "temp": 2.2,
+     "sym": "lightsleetshowers_night",
+     "mm": 0.1
+    },
+    {
+     "t": "2026-12-07T23:00:00Z",
+     "temp": 1.6,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T00:00:00Z",
+     "temp": 1.3,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -151,22 +151,22 @@
     {
      "date": "2026-12-08",
      "sym": "cloudy",
-     "max": 3.5,
-     "min": -1.0,
-     "mm": 3.2
+     "max": 3.4,
+     "min": -1.1,
+     "mm": 3.6
     },
     {
      "date": "2026-12-09",
-     "sym": "sleet",
-     "max": 3.9,
-     "min": 1.2,
+     "sym": "sleetshowers_day",
+     "max": 4.0,
+     "min": 1.4,
      "mm": 11.9
     },
     {
      "date": "2026-12-10",
      "sym": "sleet",
      "max": 1.7,
-     "min": 0.7,
+     "min": 0.9,
      "mm": 18.4
     },
     {
@@ -189,25 +189,13 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -1.2,
+    "temp": -2.2,
     "sym": "clearsky_night",
-    "wind": 1.1,
-    "dir": 66.0,
+    "wind": 0.9,
+    "dir": 74.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-07T16:00:00Z",
-     "temp": -1.7,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-07T17:00:00Z",
-     "temp": -2.2,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
     {
      "t": "2026-12-07T18:00:00Z",
      "temp": -2.7,
@@ -217,24 +205,36 @@
     {
      "t": "2026-12-07T19:00:00Z",
      "temp": -2.6,
-     "sym": "clearsky_night",
+     "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T20:00:00Z",
-     "temp": -2.6,
-     "sym": "clearsky_night",
+     "temp": -2.0,
+     "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T21:00:00Z",
-     "temp": -2.7,
+     "temp": -2.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T22:00:00Z",
-     "temp": -2.6,
+     "temp": -2.7,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T23:00:00Z",
+     "temp": -2.8,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T00:00:00Z",
+     "temp": -3.1,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -243,21 +243,21 @@
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
-     "max": -0.6,
-     "min": -4.3,
+     "max": -1.2,
+     "min": -4.2,
      "mm": 0.0
     },
     {
      "date": "2026-12-09",
      "sym": "cloudy",
-     "max": 1.4,
-     "min": -3.2,
-     "mm": 2.0
+     "max": 1.1,
+     "min": -2.8,
+     "mm": 3.6
     },
     {
      "date": "2026-12-10",
      "sym": "partlycloudy_day",
-     "max": -0.4,
+     "max": -1.0,
      "min": -2.5,
      "mm": 0.0
     },
@@ -282,52 +282,52 @@
    "role": "",
    "now": {
     "temp": 8.1,
-    "sym": "lightrain",
-    "wind": 2.2,
-    "dir": 232.0,
-    "mm": 0.2
+    "sym": "partlycloudy_night",
+    "wind": 3.1,
+    "dir": 251.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-07T16:00:00Z",
-     "temp": 8.8,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-07T17:00:00Z",
-     "temp": 8.5,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-07T18:00:00Z",
-     "temp": 7.9,
+     "temp": 7.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T19:00:00Z",
-     "temp": 7.6,
+     "temp": 7.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T20:00:00Z",
-     "temp": 7.7,
+     "temp": 7.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T21:00:00Z",
-     "temp": 7.6,
+     "temp": 6.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-07T22:00:00Z",
-     "temp": 6.9,
+     "temp": 6.8,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-07T23:00:00Z",
+     "temp": 5.5,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T00:00:00Z",
+     "temp": 4.9,
+     "sym": "fair_night",
      "mm": 0
     }
    ],
@@ -335,22 +335,22 @@
     {
      "date": "2026-12-08",
      "sym": "partlycloudy_day",
-     "max": 6.2,
-     "min": 2.5,
-     "mm": 0.0
+     "max": 5.5,
+     "min": 2.1,
+     "mm": 0.8
     },
     {
      "date": "2026-12-09",
-     "sym": "rainshowers_day",
-     "max": 7.6,
-     "min": 5.0,
-     "mm": 6.7
+     "sym": "lightrainshowers_day",
+     "max": 7.5,
+     "min": 4.6,
+     "mm": 3.8
     },
     {
      "date": "2026-12-10",
      "sym": "cloudy",
-     "max": 1.6,
-     "min": 0.3,
+     "max": 5.0,
+     "min": 0.8,
      "mm": 7.8
     },
     {
@@ -374,27 +374,27 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
+   "text": "Etterlyste kan ha kommet inn i Norge uten kontroll: – Bekymringsfullt og oppsiktsvekkende"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Nusa om overgangsryktene: – Det er jo slik tiden vi lever i er"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Porsche tilbakekaller biler i Norge – airbag kan utløses av seg selv"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
    "text": "Pensjonerte prestar reiser land og strand for å få bukt med preste­mangelen"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Adidas-toppsjefen avslører årelang Ødegaard-jakt – men har gitt opp Haaland"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Opplysninger til VG: Liland skrev til Støre at de var ved veis ende"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Jon Fosse vil endre Grunnlova"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Fortvilar over innstilt ferje: – Det drep oss"
   }
  ]
 }
