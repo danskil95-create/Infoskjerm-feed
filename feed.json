@@ -1,26 +1,20 @@
 {
- "updated": "2026-12-08T01:37:57Z",
+ "updated": "2026-12-08T03:18:45Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 1.1,
+    "temp": 0.6,
     "sym": "clearsky_night",
-    "wind": 0.3,
-    "dir": 164.0,
+    "wind": 0.4,
+    "dir": 170.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-08T03:00:00Z",
-     "temp": 0.7,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-08T04:00:00Z",
-     "temp": 0.5,
+     "temp": 0.4,
      "sym": "clearsky_night",
      "mm": 0
     },
@@ -38,7 +32,7 @@
     },
     {
      "t": "2026-12-08T07:00:00Z",
-     "temp": -0.2,
+     "temp": -0.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -53,6 +47,12 @@
      "temp": -0.6,
      "sym": "partlycloudy_day",
      "mm": 0
+    },
+    {
+     "t": "2026-12-08T10:00:00Z",
+     "temp": -0.3,
+     "sym": "partlycloudy_day",
+     "mm": 0
     }
    ],
    "days": [
@@ -60,7 +60,7 @@
      "date": "2026-12-09",
      "sym": "lightrainshowers_day",
      "max": 5.2,
-     "min": 2.7,
+     "min": 2.6,
      "mm": 9.9
     },
     {
@@ -97,51 +97,51 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 1.2,
+    "temp": 1.0,
     "sym": "partlycloudy_night",
     "wind": 0.5,
-    "dir": 24.0,
+    "dir": 2.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-08T03:00:00Z",
-     "temp": 1.4,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-08T04:00:00Z",
-     "temp": 1.4,
+     "temp": 1.0,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T05:00:00Z",
-     "temp": 0.7,
+     "temp": 0.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T06:00:00Z",
-     "temp": 0.1,
+     "temp": -0.4,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T07:00:00Z",
-     "temp": -0.4,
+     "temp": -0.8,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T08:00:00Z",
-     "temp": -0.7,
+     "temp": -1.0,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T09:00:00Z",
+     "temp": -1.2,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T10:00:00Z",
      "temp": -0.9,
      "sym": "partlycloudy_day",
      "mm": 0
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-09",
      "sym": "sleet",
-     "max": 4.1,
-     "min": 1.2,
+     "max": 3.8,
+     "min": 1.0,
      "mm": 12.8
     },
     {
      "date": "2026-12-10",
      "sym": "sleet",
      "max": 1.7,
-     "min": 0.8,
+     "min": 0.6,
      "mm": 15.5
     },
     {
@@ -189,53 +189,53 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -2.1,
+    "temp": -1.0,
     "sym": "clearsky_night",
-    "wind": 1.8,
-    "dir": 128.0,
+    "wind": 2.9,
+    "dir": 323.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-08T03:00:00Z",
-     "temp": -0.5,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-08T04:00:00Z",
-     "temp": 0.0,
+     "temp": -0.4,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T05:00:00Z",
-     "temp": -0.7,
+     "temp": -1.2,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T06:00:00Z",
-     "temp": -1.6,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-08T07:00:00Z",
      "temp": -2.0,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
+     "t": "2026-12-08T07:00:00Z",
+     "temp": -2.5,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
      "t": "2026-12-08T08:00:00Z",
-     "temp": -2.3,
+     "temp": -2.8,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-08T09:00:00Z",
-     "temp": -2.3,
+     "temp": -2.7,
      "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-08T10:00:00Z",
+     "temp": -2.0,
+     "sym": "fair_day",
      "mm": 0
     }
    ],
@@ -243,15 +243,15 @@
     {
      "date": "2026-12-09",
      "sym": "cloudy",
-     "max": 1.0,
+     "max": 0.9,
      "min": -2.4,
      "mm": 3.6
     },
     {
      "date": "2026-12-10",
      "sym": "fair_day",
-     "max": 0.7,
-     "min": -2.8,
+     "max": 0.5,
+     "min": -3.4,
      "mm": 0.0
     },
     {
@@ -281,22 +281,16 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 4.2,
-    "sym": "fair_night",
-    "wind": 0.7,
-    "dir": 185.0,
+    "temp": 4.3,
+    "sym": "clearsky_night",
+    "wind": 1.0,
+    "dir": 152.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-08T03:00:00Z",
-     "temp": 4.5,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-08T04:00:00Z",
-     "temp": 4.0,
+     "temp": 3.8,
      "sym": "clearsky_night",
      "mm": 0
     },
@@ -308,13 +302,13 @@
     },
     {
      "t": "2026-12-08T06:00:00Z",
-     "temp": 3.4,
+     "temp": 3.3,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-08T07:00:00Z",
-     "temp": 2.9,
+     "temp": 2.8,
      "sym": "clearsky_night",
      "mm": 0
     },
@@ -329,6 +323,12 @@
      "temp": 2.4,
      "sym": "clearsky_day",
      "mm": 0
+    },
+    {
+     "t": "2026-12-08T10:00:00Z",
+     "temp": 3.0,
+     "sym": "clearsky_day",
+     "mm": 0
     }
    ],
    "days": [
@@ -336,13 +336,13 @@
      "date": "2026-12-09",
      "sym": "rain",
      "max": 7.5,
-     "min": 4.6,
+     "min": 4.8,
      "mm": 4.8
     },
     {
      "date": "2026-12-10",
      "sym": "sleet",
-     "max": 4.6,
+     "max": 5.0,
      "min": 1.3,
      "mm": 7.7
     },
@@ -375,6 +375,16 @@
    "cat": "Nyheter",
    "src": "NRK",
    "text": "Norske kvinner skal få betre og likare abort­tilbod: – Spent på kva som skjer"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "WSJ: Hegseth forbereder stans i Ukraina-støtten"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Spesialsoldat skal ha veddet på hemmelig Maduro-aksjon"
   },
   {
    "cat": "Vestland",
