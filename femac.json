@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-09T08:12:38Z",
+ "updated": "2026-12-09T10:10:52Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 2.1,
+    "temp": 2.2,
     "sym": "rain",
-    "wind": 0.7,
+    "wind": 1.0,
     "dir": 158.0,
-    "mm": 0.4
+    "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-09T09:00:00Z",
-     "temp": 2.1,
-     "sym": "rain",
-     "mm": 0.6
-    },
-    {
-     "t": "2026-12-09T10:00:00Z",
-     "temp": 2.4,
-     "sym": "rain",
-     "mm": 0.4
-    },
-    {
      "t": "2026-12-09T11:00:00Z",
-     "temp": 2.3,
-     "sym": "rain",
-     "mm": 0.4
-    },
-    {
-     "t": "2026-12-09T12:00:00Z",
-     "temp": 2.8,
-     "sym": "rain",
-     "mm": 0.9
-    },
-    {
-     "t": "2026-12-09T13:00:00Z",
-     "temp": 3.4,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
-     "t": "2026-12-09T14:00:00Z",
-     "temp": 4.1,
+     "temp": 2.2,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
+     "t": "2026-12-09T12:00:00Z",
+     "temp": 2.5,
+     "sym": "heavyrain",
+     "mm": 1.3
+    },
+    {
+     "t": "2026-12-09T13:00:00Z",
+     "temp": 3.0,
+     "sym": "lightrain",
+     "mm": 0.4
+    },
+    {
+     "t": "2026-12-09T14:00:00Z",
+     "temp": 4.0,
+     "sym": "lightrain",
+     "mm": 0.3
+    },
+    {
      "t": "2026-12-09T15:00:00Z",
      "temp": 3.1,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-09T16:00:00Z",
+     "temp": 2.0,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-09T17:00:00Z",
+     "temp": 1.0,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -60,36 +60,36 @@
      "date": "2026-12-10",
      "sym": "heavyrain",
      "max": 3.6,
-     "min": 1.4,
-     "mm": 19.2
+     "min": 0.9,
+     "mm": 20.1
     },
     {
      "date": "2026-12-11",
-     "sym": "partlycloudy_day",
-     "max": 3.2,
-     "min": -1.6,
-     "mm": 0.6
+     "sym": "clearsky_day",
+     "max": 3.1,
+     "min": -3.3,
+     "mm": 0.0
     },
     {
      "date": "2026-12-12",
      "sym": "partlycloudy_day",
-     "max": -2.3,
-     "min": -5.7,
+     "max": -1.7,
+     "min": -4.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-13",
      "sym": "partlycloudy_day",
-     "max": -2.7,
-     "min": -6.2,
+     "max": -1.3,
+     "min": -4.6,
      "mm": 0.0
     },
     {
      "date": "2026-12-14",
-     "sym": "cloudy",
-     "max": 0.2,
-     "min": -4.1,
-     "mm": 0.0
+     "sym": "lightsleetshowers_day",
+     "max": 0.8,
+     "min": 0.0,
+     "mm": 4.0
     }
    ]
   },
@@ -97,91 +97,91 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 2.0,
-    "sym": "lightrain",
+    "temp": 2.1,
+    "sym": "rain",
     "wind": 0.4,
     "dir": 41.0,
-    "mm": 0.3
+    "mm": 0.4
    },
    "hours": [
     {
-     "t": "2026-12-09T09:00:00Z",
-     "temp": 2.1,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
-     "t": "2026-12-09T10:00:00Z",
-     "temp": 2.2,
-     "sym": "rain",
-     "mm": 0.5
-    },
-    {
      "t": "2026-12-09T11:00:00Z",
-     "temp": 2.3,
+     "temp": 2.2,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-09T12:00:00Z",
-     "temp": 2.4,
+     "temp": 2.3,
      "sym": "heavyrain",
-     "mm": 1.1
+     "mm": 1.2
     },
     {
      "t": "2026-12-09T13:00:00Z",
-     "temp": 2.5,
-     "sym": "rain",
-     "mm": 0.9
+     "temp": 2.3,
+     "sym": "heavyrain",
+     "mm": 1.0
     },
     {
      "t": "2026-12-09T14:00:00Z",
-     "temp": 2.6,
+     "temp": 2.5,
      "sym": "rain",
-     "mm": 0.7
+     "mm": 0.8
     },
     {
      "t": "2026-12-09T15:00:00Z",
-     "temp": 1.6,
+     "temp": 1.7,
+     "sym": "lightrain",
+     "mm": 0.4
+    },
+    {
+     "t": "2026-12-09T16:00:00Z",
+     "temp": 1.1,
      "sym": "lightsleet",
      "mm": 0.3
+    },
+    {
+     "t": "2026-12-09T17:00:00Z",
+     "temp": 0.4,
+     "sym": "partlycloudy_night",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-10",
      "sym": "heavysnow",
-     "max": 2.0,
-     "min": 0.1,
-     "mm": 21.4
+     "max": 2.4,
+     "min": 0.0,
+     "mm": 26.6
     },
     {
      "date": "2026-12-11",
-     "sym": "cloudy",
+     "sym": "clearsky_day",
      "max": 2.1,
-     "min": -2.7,
-     "mm": 3.5
+     "min": -4.7,
+     "mm": 1.7
     },
     {
      "date": "2026-12-12",
-     "sym": "partlycloudy_day",
-     "max": -3.0,
-     "min": -5.9,
+     "sym": "fair_day",
+     "max": -1.9,
+     "min": -5.4,
      "mm": 0.0
     },
     {
      "date": "2026-12-13",
      "sym": "partlycloudy_day",
-     "max": -6.3,
-     "min": -7.8,
+     "max": -5.7,
+     "min": -6.8,
      "mm": 0.0
     },
     {
      "date": "2026-12-14",
-     "sym": "fair_day",
-     "max": -1.7,
-     "min": -6.5,
-     "mm": 0.0
+     "sym": "lightsnowshowers_day",
+     "max": -1.2,
+     "min": -5.1,
+     "mm": 3.2
     }
    ]
   },
@@ -190,52 +190,52 @@
    "role": "",
    "now": {
     "temp": 6.0,
-    "sym": "rain",
-    "wind": 3.4,
-    "dir": 138.0,
-    "mm": 0.6
+    "sym": "lightrain",
+    "wind": 2.9,
+    "dir": 145.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-09T09:00:00Z",
-     "temp": 6.2,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
-     "t": "2026-12-09T10:00:00Z",
-     "temp": 6.0,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-09T11:00:00Z",
-     "temp": 5.9,
-     "sym": "rain",
-     "mm": 0.5
+     "temp": 5.8,
+     "sym": "lightrain",
+     "mm": 0.4
     },
     {
      "t": "2026-12-09T12:00:00Z",
-     "temp": 6.3,
+     "temp": 6.1,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-09T13:00:00Z",
-     "temp": 6.9,
-     "sym": "lightrain",
-     "mm": 0.2
+     "temp": 6.3,
+     "sym": "rain",
+     "mm": 0.6
     },
     {
      "t": "2026-12-09T14:00:00Z",
-     "temp": 6.3,
+     "temp": 6.4,
      "sym": "lightrain",
-     "mm": 0.2
+     "mm": 0.1
     },
     {
      "t": "2026-12-09T15:00:00Z",
      "temp": 5.4,
      "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-09T16:00:00Z",
+     "temp": 5.1,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-09T17:00:00Z",
+     "temp": 4.6,
+     "sym": "partlycloudy_night",
      "mm": 0
     }
    ],
@@ -243,37 +243,37 @@
     {
      "date": "2026-12-10",
      "sym": "rain",
-     "max": 5.1,
-     "min": 1.4,
-     "mm": 5.9
+     "max": 4.6,
+     "min": 1.7,
+     "mm": 8.6
     },
     {
      "date": "2026-12-11",
      "sym": "clearsky_day",
-     "max": 4.9,
-     "min": 0.7,
+     "max": 4.7,
+     "min": 0.5,
      "mm": 0.0
     },
     {
      "date": "2026-12-12",
      "sym": "fair_day",
-     "max": 0.2,
-     "min": -0.8,
+     "max": 0.3,
+     "min": -0.3,
      "mm": 0.0
     },
     {
      "date": "2026-12-13",
      "sym": "cloudy",
-     "max": 2.0,
-     "min": 1.1,
+     "max": 2.2,
+     "min": 1.4,
      "mm": 0.0
     },
     {
      "date": "2026-12-14",
-     "sym": "cloudy",
-     "max": 2.7,
-     "min": 1.2,
-     "mm": 0.0
+     "sym": "lightrain",
+     "max": 3.6,
+     "min": 2.5,
+     "mm": 4.8
     }
    ]
   }
@@ -283,59 +283,59 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 12.4,
-   "dir": 329.0,
-   "gust": 15.7,
-   "wave": 3.0,
-   "wmax": 5.1
+   "wind": 13.5,
+   "dir": 346.0,
+   "gust": 18.2,
+   "wave": 3.3,
+   "wmax": 5.4
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 9.0,
-   "dir": 320.0,
-   "gust": 11.6,
-   "wave": 2.4,
-   "wmax": 4.4
+   "wind": 10.5,
+   "dir": 329.0,
+   "gust": 13.2,
+   "wave": 2.6,
+   "wmax": 4.9
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 10.0,
-   "dir": 315.0,
-   "gust": 14.6,
-   "wave": 3.1,
-   "wmax": 3.3
+   "wind": 10.3,
+   "dir": 326.0,
+   "gust": 12.8,
+   "wave": 3.0,
+   "wmax": 3.5
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 10.9,
-   "dir": 315.0,
-   "gust": 16.5,
-   "wave": 3.3,
-   "wmax": 3.3
+   "wind": 10.2,
+   "dir": 317.0,
+   "gust": 14.2,
+   "wave": 3.1,
+   "wmax": 3.2
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 13.6,
-   "dir": 316.0,
-   "gust": 17.2,
-   "wave": 3.6,
-   "wmax": 3.6
+   "wind": 12.6,
+   "dir": 320.0,
+   "gust": 16.2,
+   "wave": 3.4,
+   "wmax": 3.4
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 14.4,
-   "dir": 294.0,
-   "gust": 18.5,
+   "wind": 13.2,
+   "dir": 300.0,
+   "gust": 18.1,
    "wave": 3.1,
    "wmax": 3.3
   },
@@ -343,39 +343,39 @@
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 11.4,
-   "dir": 312.0,
-   "gust": 16.4,
-   "wave": 2.7,
+   "wind": 11.1,
+   "dir": 329.0,
+   "gust": 15.4,
+   "wave": 2.9,
    "wmax": 3.3
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 13.3,
-   "dir": 331.0,
-   "gust": 17.1,
-   "wave": 3.4,
+   "wind": 13.6,
+   "dir": 316.0,
+   "gust": 19.5,
+   "wave": 3.6,
    "wmax": 9.6
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 13.8,
-   "dir": 322.0,
-   "gust": 18.4,
-   "wave": 3.4,
+   "wind": 13.1,
+   "dir": 305.0,
+   "gust": 18.5,
+   "wave": 3.6,
    "wmax": 7.8
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 13.6,
-   "dir": 301.0,
-   "gust": 20.5,
+   "wind": 15.0,
+   "dir": 304.0,
+   "gust": 20.2,
    "wave": 3.9,
    "wmax": 6.9
   },
@@ -383,20 +383,20 @@
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 6.7,
-   "dir": 134.0,
-   "gust": 8.8,
-   "wave": 1.9,
+   "wind": 10.2,
+   "dir": 124.0,
+   "gust": 13.5,
+   "wave": 1.8,
    "wmax": 4.3
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 11.7,
-   "dir": 345.3,
-   "wave": 4.0,
-   "wmax": 4.0
+   "wind": 10.5,
+   "dir": 338.2,
+   "wave": 3.8,
+   "wmax": 4.2
   }
  ],
  "news": [
@@ -418,17 +418,17 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Jakob Ingebrigtsen vil slippe boplikten på gården: – Frykt for at det kan gå ut over karrieren"
+   "text": "Rasismeskandale ryster sjakk-VM: – Uakseptabelt"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Messi bekrefter mer spill i USA: – Jeg tenker ett år om gangen"
+   "text": "FN-sjefen i telefon til Støre: «En katastrofal situasjon»"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Glatte veier gir en rekke trafikkuhell over hele landet"
+   "text": "Fire innbragt og anmeldt av politiet etter Hurum-aksjon"
   }
  ]
 }
