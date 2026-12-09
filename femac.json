@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-09T19:27:13Z",
+ "updated": "2026-12-09T21:26:40Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 2.6,
-    "sym": "lightrain",
-    "wind": 0.2,
-    "dir": 189.0,
-    "mm": 0.3
+    "temp": 2.2,
+    "sym": "rain",
+    "wind": 1.3,
+    "dir": 270.0,
+    "mm": 0.4
    },
    "hours": [
     {
-     "t": "2026-12-09T20:00:00Z",
-     "temp": 3.7,
-     "sym": "lightrain",
-     "mm": 0.4
-    },
-    {
-     "t": "2026-12-09T21:00:00Z",
-     "temp": 3.4,
-     "sym": "rain",
-     "mm": 0.4
-    },
-    {
      "t": "2026-12-09T22:00:00Z",
-     "temp": 3.3,
+     "temp": 2.2,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-09T23:00:00Z",
-     "temp": 3.0,
+     "temp": 2.3,
      "sym": "cloudy",
      "mm": 0.1
     },
     {
      "t": "2026-12-10T00:00:00Z",
-     "temp": 2.6,
+     "temp": 1.8,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-10T01:00:00Z",
-     "temp": 1.9,
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-10T02:00:00Z",
-     "temp": 1.4,
+     "temp": 0.5,
      "sym": "partlycloudy_night",
      "mm": 0
+    },
+    {
+     "t": "2026-12-10T03:00:00Z",
+     "temp": 0.0,
+     "sym": "lightsnowshowers_night",
+     "mm": 0.3
+    },
+    {
+     "t": "2026-12-10T04:00:00Z",
+     "temp": 1.2,
+     "sym": "lightsnow",
+     "mm": 0.1
     }
    ],
    "days": [
     {
      "date": "2026-12-10",
      "sym": "heavyrain",
-     "max": 4.4,
-     "min": 1.1,
+     "max": 4.3,
+     "min": 0.0,
      "mm": 17.1
     },
     {
      "date": "2026-12-11",
      "sym": "clearsky_day",
-     "max": 4.1,
-     "min": -3.1,
+     "max": 3.7,
+     "min": -3.6,
      "mm": 0.0
     },
     {
@@ -97,34 +97,22 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 0.7,
-    "sym": "lightsnowshowers_night",
-    "wind": 0.6,
-    "dir": 159.0,
-    "mm": 0.2
+    "temp": 0.8,
+    "sym": "snowshowers_night",
+    "wind": 1.2,
+    "dir": 236.0,
+    "mm": 0.4
    },
    "hours": [
     {
-     "t": "2026-12-09T20:00:00Z",
-     "temp": 0.7,
-     "sym": "lightsnow",
-     "mm": 0.3
-    },
-    {
-     "t": "2026-12-09T21:00:00Z",
-     "temp": 0.7,
-     "sym": "snowshowers_night",
-     "mm": 0.4
-    },
-    {
      "t": "2026-12-09T22:00:00Z",
-     "temp": 0.8,
+     "temp": 0.9,
      "sym": "snow",
      "mm": 0.4
     },
     {
      "t": "2026-12-09T23:00:00Z",
-     "temp": 0.8,
+     "temp": 0.7,
      "sym": "lightsnow",
      "mm": 0.4
     },
@@ -136,13 +124,25 @@
     },
     {
      "t": "2026-12-10T01:00:00Z",
-     "temp": 0.5,
+     "temp": 0.4,
      "sym": "lightsnowshowers_night",
      "mm": 0.2
     },
     {
      "t": "2026-12-10T02:00:00Z",
-     "temp": 0.0,
+     "temp": -0.1,
+     "sym": "lightsnow",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-10T03:00:00Z",
+     "temp": -0.1,
+     "sym": "lightsnowshowers_night",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-10T04:00:00Z",
+     "temp": -0.2,
      "sym": "lightsnow",
      "mm": 0.2
     }
@@ -150,16 +150,16 @@
    "days": [
     {
      "date": "2026-12-10",
-     "sym": "heavysleet",
-     "max": 2.9,
-     "min": -0.3,
+     "sym": "heavysnow",
+     "max": 2.8,
+     "min": -0.5,
      "mm": 29.6
     },
     {
      "date": "2026-12-11",
      "sym": "clearsky_day",
      "max": 2.7,
-     "min": -4.8,
+     "min": -4.6,
      "mm": 1.3
     },
     {
@@ -189,25 +189,13 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 3.2,
-    "sym": "cloudy",
-    "wind": 4.6,
-    "dir": 349.0,
-    "mm": 0
+    "temp": 2.2,
+    "sym": "lightsleet",
+    "wind": 4.1,
+    "dir": 323.0,
+    "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-09T20:00:00Z",
-     "temp": 2.6,
-     "sym": "lightsleetshowers_night",
-     "mm": 0.2
-    },
-    {
-     "t": "2026-12-09T21:00:00Z",
-     "temp": 2.1,
-     "sym": "lightsleet",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-09T22:00:00Z",
      "temp": 1.9,
@@ -216,13 +204,13 @@
     },
     {
      "t": "2026-12-09T23:00:00Z",
-     "temp": 1.6,
+     "temp": 1.8,
      "sym": "sleet",
      "mm": 0.5
     },
     {
      "t": "2026-12-10T00:00:00Z",
-     "temp": 1.7,
+     "temp": 1.8,
      "sym": "sleet",
      "mm": 0.6
     },
@@ -234,7 +222,19 @@
     },
     {
      "t": "2026-12-10T02:00:00Z",
-     "temp": 1.9,
+     "temp": 2.0,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-10T03:00:00Z",
+     "temp": 1.5,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-10T04:00:00Z",
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -243,22 +243,22 @@
     {
      "date": "2026-12-10",
      "sym": "rain",
-     "max": 4.8,
+     "max": 4.9,
      "min": 1.2,
      "mm": 6.6
     },
     {
      "date": "2026-12-11",
      "sym": "clearsky_day",
-     "max": 4.9,
-     "min": -0.9,
+     "max": 5.0,
+     "min": -1.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-12",
      "sym": "fair_day",
      "max": 0.3,
-     "min": -1.2,
+     "min": -1.0,
      "mm": 0.0
     },
     {
@@ -283,9 +283,9 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 11.9,
+   "wind": 11.0,
    "dir": 323.0,
-   "gust": 16.4,
+   "gust": 16.5,
    "wave": 3.8,
    "wmax": 6.7
   },
@@ -293,110 +293,110 @@
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 12.6,
-   "dir": 327.0,
-   "gust": 16.8,
-   "wave": 3.3,
+   "wind": 11.9,
+   "dir": 321.0,
+   "gust": 16.5,
+   "wave": 3.4,
    "wmax": 6.6
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 10.9,
-   "dir": 328.0,
-   "gust": 16.0,
-   "wave": 3.1,
-   "wmax": 6.0
+   "wind": 9.4,
+   "dir": 329.0,
+   "gust": 14.5,
+   "wave": 3.0,
+   "wmax": 6.2
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 11.1,
-   "dir": 331.0,
-   "gust": 15.0,
-   "wave": 3.1,
-   "wmax": 5.5
+   "wind": 10.6,
+   "dir": 322.0,
+   "gust": 14.9,
+   "wave": 2.9,
+   "wmax": 5.9
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 10.2,
-   "dir": 330.0,
-   "gust": 14.4,
-   "wave": 2.9,
-   "wmax": 5.0
+   "wind": 9.5,
+   "dir": 321.0,
+   "gust": 13.3,
+   "wave": 2.8,
+   "wmax": 5.7
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 11.4,
-   "dir": 323.0,
-   "gust": 14.7,
-   "wave": 3.0,
-   "wmax": 3.7
+   "wind": 10.4,
+   "dir": 322.0,
+   "gust": 13.7,
+   "wave": 2.8,
+   "wmax": 4.2
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 13.1,
-   "dir": 327.0,
-   "gust": 17.5,
+   "wind": 12.9,
+   "dir": 323.0,
+   "gust": 16.9,
    "wave": 3.2,
-   "wmax": 4.4
+   "wmax": 5.1
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 14.6,
-   "dir": 279.0,
-   "gust": 21.4,
-   "wave": 4.7,
+   "wind": 16.0,
+   "dir": 268.0,
+   "gust": 21.8,
+   "wave": 5.2,
    "wmax": 9.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 14.1,
-   "dir": 272.0,
-   "gust": 20.6,
-   "wave": 4.7,
+   "wind": 17.3,
+   "dir": 242.0,
+   "gust": 22.9,
+   "wave": 5.6,
    "wmax": 8.6
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 16.8,
-   "dir": 233.0,
-   "gust": 24.2,
-   "wave": 5.8,
+   "wind": 10.2,
+   "dir": 323.0,
+   "gust": 22.1,
+   "wave": 6.3,
    "wmax": 7.1
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 16.6,
-   "dir": 115.0,
-   "gust": 22.0,
-   "wave": 4.0,
+   "wind": 15.6,
+   "dir": 114.0,
+   "gust": 21.0,
+   "wave": 4.2,
    "wmax": 4.4
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 7.1,
-   "dir": 341.1,
-   "wave": 3.4,
-   "wmax": 5.2
+   "wind": 6.0,
+   "dir": 344.8,
+   "wave": 3.3,
+   "wmax": 5.3
   }
  ],
  "news": [
@@ -418,17 +418,17 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Slottet: Dronning Sonja sykmeldes"
+   "text": "Colombias president sier helikopteret hans ble angrepet av en drone"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Genoa med ny Østigård-oppdatering"
+   "text": "TV-teksting: Feil på feil kan skyve ut norsk"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Championship-trener avslører kreftdiagnose: – Utrolig utfordrende"
+   "text": "Generasjonsskiftet rundt Klæbo: – Null respekt"
   }
  ]
 }
