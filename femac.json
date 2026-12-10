@@ -1,34 +1,22 @@
 {
- "updated": "2026-12-10T20:42:14Z",
+ "updated": "2026-12-10T22:34:58Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 1.8,
-    "sym": "heavysleetshowers_night",
-    "wind": 2.1,
-    "dir": 251.0,
-    "mm": 1.3
+    "temp": 2.2,
+    "sym": "sleetshowers_night",
+    "wind": 1.1,
+    "dir": 229.0,
+    "mm": 0.7
    },
    "hours": [
     {
-     "t": "2026-12-10T22:00:00Z",
-     "temp": 1.6,
-     "sym": "sleet",
-     "mm": 0.8
-    },
-    {
-     "t": "2026-12-10T23:00:00Z",
-     "temp": 1.9,
-     "sym": "sleet",
-     "mm": 0.7
-    },
-    {
      "t": "2026-12-11T00:00:00Z",
-     "temp": 1.6,
-     "sym": "lightsleet",
-     "mm": 0.4
+     "temp": 1.4,
+     "sym": "rainshowers_night",
+     "mm": 0.6
     },
     {
      "t": "2026-12-11T01:00:00Z",
@@ -38,19 +26,31 @@
     },
     {
      "t": "2026-12-11T02:00:00Z",
-     "temp": 2.0,
+     "temp": 2.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T03:00:00Z",
-     "temp": 2.0,
+     "temp": 1.5,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T04:00:00Z",
-     "temp": 1.3,
+     "temp": 0.7,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-11T05:00:00Z",
+     "temp": -0.3,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-11T06:00:00Z",
+     "temp": -0.8,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -58,38 +58,38 @@
    "days": [
     {
      "date": "2026-12-11",
-     "sym": "clearsky_day",
-     "max": 2.0,
-     "min": -4.3,
-     "mm": 0.7
+     "sym": "fair_day",
+     "max": 2.2,
+     "min": -3.9,
+     "mm": 1.0
     },
     {
      "date": "2026-12-12",
      "sym": "clearsky_day",
-     "max": -2.4,
-     "min": -5.5,
+     "max": -2.0,
+     "min": -5.3,
      "mm": 0.0
     },
     {
      "date": "2026-12-13",
-     "sym": "cloudy",
-     "max": -0.2,
-     "min": -6.1,
-     "mm": 0.0
+     "sym": "sleet",
+     "max": 0.9,
+     "min": -4.6,
+     "mm": 4.5
     },
     {
      "date": "2026-12-14",
-     "sym": "sleet",
-     "max": 2.6,
-     "min": 0.8,
-     "mm": 7.2
+     "sym": "rain",
+     "max": 4.3,
+     "min": 1.5,
+     "mm": 11.1
     },
     {
      "date": "2026-12-15",
-     "sym": "cloudy",
-     "max": 5.5,
-     "min": 3.6,
-     "mm": 17.2
+     "sym": "rain",
+     "max": 6.1,
+     "min": 5.6,
+     "mm": 22.0
     }
    ]
   },
@@ -97,76 +97,76 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 0.6,
+    "temp": 1.3,
     "sym": "heavysnow",
-    "wind": 0.4,
-    "dir": 173.0,
-    "mm": 2.9
+    "wind": 0.6,
+    "dir": 138.0,
+    "mm": 1.4
    },
    "hours": [
     {
-     "t": "2026-12-10T22:00:00Z",
-     "temp": 0.6,
-     "sym": "heavysnow",
-     "mm": 1.5
-    },
-    {
-     "t": "2026-12-10T23:00:00Z",
-     "temp": 1.3,
-     "sym": "heavysnow",
-     "mm": 1.3
-    },
-    {
      "t": "2026-12-11T00:00:00Z",
-     "temp": 1.0,
+     "temp": 1.7,
      "sym": "snow",
-     "mm": 0.9
+     "mm": 0.7
     },
     {
      "t": "2026-12-11T01:00:00Z",
-     "temp": 1.6,
-     "sym": "snow",
-     "mm": 0.4
+     "temp": 2.0,
+     "sym": "lightsleetshowers_night",
+     "mm": 0.1
     },
     {
      "t": "2026-12-11T02:00:00Z",
-     "temp": 1.5,
+     "temp": 1.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T03:00:00Z",
-     "temp": 1.1,
+     "temp": 1.5,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T04:00:00Z",
-     "temp": 0.1,
+     "temp": 0.8,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-11T05:00:00Z",
+     "temp": -0.6,
+     "sym": "fair_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-11T06:00:00Z",
+     "temp": -1.7,
+     "sym": "fair_night",
      "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-11",
-     "sym": "clearsky_day",
-     "max": 1.6,
-     "min": -5.0,
-     "mm": 1.4
+     "sym": "fair_day",
+     "max": 2.0,
+     "min": -4.0,
+     "mm": 1.0
     },
     {
      "date": "2026-12-12",
      "sym": "clearsky_day",
-     "max": -1.0,
-     "min": -5.7,
+     "max": -0.6,
+     "min": -5.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-13",
      "sym": "lightsnow",
      "max": -0.3,
-     "min": -5.9,
+     "min": -4.6,
      "mm": 3.9
     },
     {
@@ -189,53 +189,53 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 1.7,
-    "sym": "rainshowers_night",
-    "wind": 2.2,
-    "dir": 352.0,
-    "mm": 0.7
+    "temp": 2.4,
+    "sym": "partlycloudy_night",
+    "wind": 3.2,
+    "dir": 342.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-10T22:00:00Z",
-     "temp": 1.2,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-10T23:00:00Z",
-     "temp": 1.5,
-     "sym": "lightsleetshowers_night",
-     "mm": 0.1
-    },
-    {
      "t": "2026-12-11T00:00:00Z",
-     "temp": 1.9,
+     "temp": 2.4,
      "sym": "lightsleet",
      "mm": 0.1
     },
     {
      "t": "2026-12-11T01:00:00Z",
-     "temp": 3.0,
-     "sym": "cloudy",
+     "temp": 3.6,
+     "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T02:00:00Z",
-     "temp": 2.8,
+     "temp": 3.5,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T03:00:00Z",
-     "temp": 3.2,
+     "temp": 4.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-11T04:00:00Z",
-     "temp": 2.5,
-     "sym": "fair_night",
+     "temp": 3.8,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-11T05:00:00Z",
+     "temp": 3.3,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-11T06:00:00Z",
+     "temp": 2.9,
+     "sym": "clearsky_night",
      "mm": 0
     }
    ],
@@ -243,22 +243,22 @@
     {
      "date": "2026-12-11",
      "sym": "clearsky_day",
-     "max": 3.2,
-     "min": -1.7,
+     "max": 4.1,
+     "min": -0.4,
      "mm": 0.0
     },
     {
      "date": "2026-12-12",
      "sym": "clearsky_day",
-     "max": 0.1,
-     "min": -2.7,
+     "max": 1.7,
+     "min": -2.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-13",
      "sym": "rain",
-     "max": 2.8,
-     "min": 0.2,
+     "max": 2.9,
+     "min": 2.1,
      "mm": 5.6
     },
     {
@@ -283,99 +283,99 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 15.8,
-   "dir": 342.0,
-   "gust": 21.7,
-   "wave": 6.2,
-   "wmax": 6.2
+   "wind": 14.8,
+   "dir": 347.0,
+   "gust": 20.3,
+   "wave": 5.7,
+   "wmax": 5.7
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 15.7,
-   "dir": 347.0,
-   "gust": 22.2,
-   "wave": 6.4,
-   "wmax": 6.4
+   "wind": 14.0,
+   "dir": 354.0,
+   "gust": 23.1,
+   "wave": 6.2,
+   "wmax": 6.2
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 15.4,
-   "dir": 335.0,
-   "gust": 22.7,
-   "wave": 5.9,
+   "wind": 15.2,
+   "dir": 338.0,
+   "gust": 19.8,
+   "wave": 6.0,
    "wmax": 6.0
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 17.9,
-   "dir": 346.0,
-   "gust": 23.4,
-   "wave": 5.5,
+   "wind": 15.0,
+   "dir": 331.0,
+   "gust": 21.8,
+   "wave": 5.8,
    "wmax": 5.8
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 16.2,
-   "dir": 328.0,
-   "gust": 22.3,
-   "wave": 5.1,
+   "wind": 17.2,
+   "dir": 324.0,
+   "gust": 22.6,
+   "wave": 5.7,
    "wmax": 5.9
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 13.9,
-   "dir": 332.0,
-   "gust": 18.1,
-   "wave": 3.9,
+   "wind": 15.2,
+   "dir": 324.0,
+   "gust": 21.9,
+   "wave": 4.5,
    "wmax": 5.4
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 16.4,
-   "dir": 321.0,
-   "gust": 21.4,
-   "wave": 4.4,
+   "wind": 16.6,
+   "dir": 329.0,
+   "gust": 23.8,
+   "wave": 4.8,
    "wmax": 6.0
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 12.8,
-   "dir": 29.0,
-   "gust": 17.0,
-   "wave": 4.4,
-   "wmax": 4.4
+   "wind": 11.3,
+   "dir": 38.0,
+   "gust": 15.5,
+   "wave": 4.1,
+   "wmax": 4.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 10.3,
-   "dir": 40.0,
-   "gust": 13.5,
-   "wave": 3.6,
-   "wmax": 3.6
+   "wind": 8.2,
+   "dir": 42.0,
+   "gust": 12.8,
+   "wave": 3.3,
+   "wmax": 3.3
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 7.6,
-   "dir": 40.0,
-   "gust": 10.3,
+   "wind": 8.8,
+   "dir": 30.0,
+   "gust": 12.3,
    "wave": 3.4,
    "wmax": 3.4
   },
@@ -383,18 +383,18 @@
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 11.9,
-   "dir": 85.0,
-   "gust": 16.4,
-   "wave": 3.0,
-   "wmax": 3.0
+   "wind": 8.4,
+   "dir": 84.0,
+   "gust": 15.0,
+   "wave": 2.7,
+   "wmax": 2.7
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 14.1,
-   "dir": 341.3,
+   "wind": 12.9,
+   "dir": 345.3,
    "wave": 5.2,
    "wmax": 5.2
   }
@@ -408,27 +408,27 @@
   {
    "cat": "Nyheter",
    "src": "VG",
+   "text": "LSK mistet seieren på overtid i Bulgaria – håpet om avansement svinner hen"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Byåsen frykter de mister hjemmearenaen"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Vitner om brannen i Trondheim Spektrum: Hørte ikke brannalarmen"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "«American Pie»-artisten Don McLean er død"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
    "text": "Eisenkot ny statsminister i Israel: – Det må finnes en grense"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Kan gjøre historisk bragd: – Norge er kjempefavoritter"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Brann slo Braga 1-0 – videre i Conference League"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Kraftig brann i Trondheim Spektrum: – Det spruter flammer"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Israelsk flagg tatt ned ved Grand-balkongen"
   }
  ]
 }
