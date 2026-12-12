@@ -1,74 +1,74 @@
 {
- "updated": "2026-12-12T03:47:40Z",
+ "updated": "2026-12-12T05:50:31Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 0.2,
-    "sym": "cloudy",
-    "wind": 0.7,
-    "dir": 141.0,
+    "temp": -2.0,
+    "sym": "fair_night",
+    "wind": 0.8,
+    "dir": 147.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-12T05:00:00Z",
-     "temp": -0.3,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-12T06:00:00Z",
-     "temp": -1.0,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-12T07:00:00Z",
-     "temp": -1.4,
+     "temp": -2.4,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-12T08:00:00Z",
-     "temp": -1.7,
+     "temp": -2.6,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-12T09:00:00Z",
-     "temp": -2.1,
+     "temp": -2.7,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-12T10:00:00Z",
-     "temp": -2.2,
+     "temp": -2.4,
      "sym": "clearsky_day",
      "mm": 0
     },
     {
      "t": "2026-12-12T11:00:00Z",
-     "temp": -1.8,
+     "temp": -1.6,
      "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-12T12:00:00Z",
+     "temp": -1.1,
+     "sym": "fair_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-12T13:00:00Z",
+     "temp": -1.0,
+     "sym": "fair_day",
      "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-13",
-     "sym": "partlycloudy_day",
-     "max": -1.0,
-     "min": -4.7,
-     "mm": 0.0
+     "sym": "cloudy",
+     "max": 2.8,
+     "min": -4.4,
+     "mm": 2.4
     },
     {
      "date": "2026-12-14",
      "sym": "rain",
      "max": 4.5,
-     "min": -2.7,
-     "mm": 9.4
+     "min": 2.3,
+     "mm": 11.7
     },
     {
      "date": "2026-12-15",
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": -0.3,
+    "temp": -0.4,
     "sym": "partlycloudy_night",
-    "wind": 0.4,
-    "dir": 32.0,
+    "wind": 0.7,
+    "dir": 9.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-12T05:00:00Z",
-     "temp": -0.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-12T06:00:00Z",
-     "temp": -0.1,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-12T07:00:00Z",
-     "temp": -0.2,
+     "temp": -0.5,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-12T08:00:00Z",
-     "temp": -1.1,
+     "temp": -1.4,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-12T09:00:00Z",
-     "temp": -1.8,
+     "temp": -2.2,
      "sym": "fair_day",
      "mm": 0
     },
     {
      "t": "2026-12-12T10:00:00Z",
-     "temp": -2.0,
+     "temp": -2.4,
      "sym": "fair_day",
      "mm": 0
     },
     {
      "t": "2026-12-12T11:00:00Z",
+     "temp": -2.1,
+     "sym": "fair_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-12T12:00:00Z",
      "temp": -1.7,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-12T13:00:00Z",
+     "temp": -1.6,
      "sym": "fair_day",
      "mm": 0
     }
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-13",
      "sym": "cloudy",
-     "max": 2.3,
-     "min": -3.4,
+     "max": 2.2,
+     "min": -3.6,
      "mm": 0.6
     },
     {
      "date": "2026-12-14",
      "sym": "sleet",
      "max": 3.4,
-     "min": 1.1,
+     "min": 1.0,
      "mm": 10.8
     },
     {
@@ -189,34 +189,22 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": -0.3,
+    "temp": -0.8,
     "sym": "clearsky_night",
-    "wind": 0.7,
-    "dir": 53.0,
+    "wind": 1.6,
+    "dir": 76.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-12T05:00:00Z",
-     "temp": -0.4,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-12T06:00:00Z",
-     "temp": -0.6,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-12T07:00:00Z",
-     "temp": -0.7,
+     "temp": -0.8,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-12T08:00:00Z",
-     "temp": -0.7,
+     "temp": -0.8,
      "sym": "clearsky_night",
      "mm": 0
     },
@@ -234,7 +222,19 @@
     },
     {
      "t": "2026-12-12T11:00:00Z",
-     "temp": 0.7,
+     "temp": 0.8,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-12T12:00:00Z",
+     "temp": 1.3,
+     "sym": "clearsky_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-12T13:00:00Z",
+     "temp": 1.4,
      "sym": "clearsky_day",
      "mm": 0
     }
@@ -243,8 +243,8 @@
     {
      "date": "2026-12-13",
      "sym": "sleet",
-     "max": 3.3,
-     "min": 1.7,
+     "max": 3.2,
+     "min": 1.6,
      "mm": 8.8
     },
     {
@@ -283,119 +283,119 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 6.4,
-   "dir": 13.0,
-   "gust": 10.2,
-   "wave": 2.4,
-   "wmax": 2.7
+   "wind": 4.7,
+   "dir": 10.0,
+   "gust": 7.2,
+   "wave": 2.2,
+   "wmax": 3.5
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 6.2,
-   "dir": 357.0,
-   "gust": 8.9,
-   "wave": 2.2,
-   "wmax": 3.0
+   "wind": 3.0,
+   "dir": 19.0,
+   "gust": 9.7,
+   "wave": 2.1,
+   "wmax": 3.7
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 6.2,
-   "dir": 342.0,
-   "gust": 8.1,
-   "wave": 2.3,
-   "wmax": 3.3
+   "wind": 4.9,
+   "dir": 349.0,
+   "gust": 7.6,
+   "wave": 2.2,
+   "wmax": 4.3
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 7.2,
-   "dir": 323.0,
-   "gust": 10.2,
-   "wave": 2.3,
-   "wmax": 3.2
+   "wind": 5.1,
+   "dir": 328.0,
+   "gust": 7.7,
+   "wave": 2.2,
+   "wmax": 3.9
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 6.9,
-   "dir": 336.0,
-   "gust": 9.0,
-   "wave": 2.4,
+   "wind": 4.7,
+   "dir": 342.0,
+   "gust": 8.1,
+   "wave": 2.2,
    "wmax": 2.8
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 9.8,
-   "dir": 305.0,
-   "gust": 12.3,
-   "wave": 2.6,
-   "wmax": 2.6
+   "wind": 8.1,
+   "dir": 316.0,
+   "gust": 11.5,
+   "wave": 2.5,
+   "wmax": 2.5
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 7.5,
-   "dir": 349.0,
-   "gust": 12.2,
-   "wave": 2.3,
-   "wmax": 3.1
+   "wind": 6.7,
+   "dir": 342.0,
+   "gust": 9.1,
+   "wave": 2.2,
+   "wmax": 3.6
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 8.4,
-   "dir": 34.0,
-   "gust": 12.8,
-   "wave": 2.2,
-   "wmax": 2.2
+   "wind": 6.8,
+   "dir": 55.0,
+   "gust": 9.4,
+   "wave": 2.1,
+   "wmax": 2.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 6.5,
-   "dir": 35.0,
-   "gust": 9.0,
-   "wave": 2.1,
-   "wmax": 2.1
+   "wind": 5.5,
+   "dir": 139.0,
+   "gust": 9.7,
+   "wave": 2.0,
+   "wmax": 2.0
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 5.9,
-   "dir": 52.0,
-   "gust": 11.9,
-   "wave": 2.2,
-   "wmax": 2.2
+   "wind": 6.1,
+   "dir": 63.0,
+   "gust": 10.9,
+   "wave": 2.1,
+   "wmax": 2.1
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 4.1,
-   "dir": 194.0,
-   "gust": 6.9,
+   "wind": 4.2,
+   "dir": 193.0,
+   "gust": 6.2,
    "wave": 1.2,
-   "wmax": 1.6
+   "wmax": 1.7
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 7.0,
-   "dir": 161.2,
-   "wave": 2.6,
+   "wind": 9.1,
+   "dir": 159.1,
+   "wave": 2.5,
    "wmax": 3.0
   }
  ],
@@ -413,22 +413,22 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Avverget shutdown like før fristen"
+   "text": "Etter 80 år: Flytter flagget vekk fra hjertet"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Zelenskyj inviterer Trump til Ukraina"
+   "text": "Ebbas mor ber staten ta ansvar: – Kan aldri skje igjen"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "ChatGPT lovet skoleskytter å ikke varsle politiet"
+   "text": "Saksøker for hundre millioner: - Har ikke mottatt en eneste krone"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Verdens eldste er død, 117 år gammel"
+   "text": "Mann funnet død i brennende carport i Sverige – etterforskes som drap"
   }
  ]
 }
