@@ -1,26 +1,20 @@
 {
- "updated": "2026-12-16T19:51:11Z",
+ "updated": "2026-12-16T20:55:20Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 3.0,
+    "temp": 3.2,
     "sym": "lightrain",
-    "wind": 0.4,
-    "dir": 102.0,
-    "mm": 0.2
+    "wind": 0.6,
+    "dir": 47.0,
+    "mm": 0.3
    },
    "hours": [
     {
-     "t": "2026-12-16T21:00:00Z",
-     "temp": 3.2,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-16T22:00:00Z",
-     "temp": 3.3,
+     "temp": 3.4,
      "sym": "lightrainshowers_night",
      "mm": 0.2
     },
@@ -50,7 +44,13 @@
     },
     {
      "t": "2026-12-17T03:00:00Z",
-     "temp": 1.6,
+     "temp": 1.7,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T04:00:00Z",
+     "temp": 1.8,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 4.1,
-     "min": 1.6,
+     "max": 4.0,
+     "min": 1.7,
      "mm": 1.9
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 7.6,
-     "min": 4.1,
+     "min": 4.0,
      "mm": 1.9
     },
     {
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 2.3,
+    "temp": 2.5,
     "sym": "lightsleet",
-    "wind": 0.3,
-    "dir": 107.0,
+    "wind": 1.0,
+    "dir": 128.0,
     "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-16T21:00:00Z",
-     "temp": 2.5,
-     "sym": "lightsleet",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-16T22:00:00Z",
      "temp": 2.1,
@@ -124,7 +118,7 @@
     },
     {
      "t": "2026-12-17T00:00:00Z",
-     "temp": 2.0,
+     "temp": 1.9,
      "sym": "lightsleet",
      "mm": 0.1
     },
@@ -136,12 +130,18 @@
     },
     {
      "t": "2026-12-17T02:00:00Z",
-     "temp": 0.5,
+     "temp": 0.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-17T03:00:00Z",
+     "temp": 0.3,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T04:00:00Z",
      "temp": 0.3,
      "sym": "partlycloudy_night",
      "mm": 0
@@ -189,40 +189,34 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 1.5,
-    "sym": "lightrain",
-    "wind": 0.6,
-    "dir": 55.0,
-    "mm": 0.2
+    "temp": 1.6,
+    "sym": "cloudy",
+    "wind": 0.9,
+    "dir": 47.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T21:00:00Z",
-     "temp": 1.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-16T22:00:00Z",
-     "temp": 1.3,
+     "temp": 1.4,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-16T23:00:00Z",
-     "temp": 0.4,
+     "temp": 0.6,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-17T00:00:00Z",
-     "temp": -0.3,
+     "temp": -0.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-17T01:00:00Z",
-     "temp": -0.1,
+     "temp": 0.0,
      "sym": "fog",
      "mm": 0
     },
@@ -234,7 +228,13 @@
     },
     {
      "t": "2026-12-17T03:00:00Z",
-     "temp": -0.4,
+     "temp": -0.3,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T04:00:00Z",
+     "temp": -0.7,
      "sym": "fog",
      "mm": 0
     }
@@ -243,15 +243,15 @@
     {
      "date": "2026-12-17",
      "sym": "fair_day",
-     "max": 0.4,
-     "min": -3.0,
+     "max": 0.6,
+     "min": -3.1,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "lightsleet",
-     "max": 2.8,
-     "min": -1.7,
+     "max": 2.7,
+     "min": -1.8,
      "mm": 8.6
     },
     {
@@ -284,25 +284,19 @@
     "temp": 2.3,
     "sym": "rain",
     "wind": 0.3,
-    "dir": 250.0,
-    "mm": 0.8
+    "dir": 356.0,
+    "mm": 1.0
    },
    "hours": [
     {
-     "t": "2026-12-16T21:00:00Z",
-     "temp": 2.3,
-     "sym": "rain",
-     "mm": 1.0
-    },
-    {
      "t": "2026-12-16T22:00:00Z",
-     "temp": 2.2,
+     "temp": 2.3,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-16T23:00:00Z",
-     "temp": 2.3,
+     "temp": 2.5,
      "sym": "lightrain",
      "mm": 0.2
     },
@@ -314,19 +308,25 @@
     },
     {
      "t": "2026-12-17T01:00:00Z",
-     "temp": 2.0,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T02:00:00Z",
-     "temp": 2.1,
+     "temp": 2.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-17T03:00:00Z",
-     "temp": 2.0,
+     "temp": 2.2,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T04:00:00Z",
+     "temp": 1.8,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -335,7 +335,7 @@
     {
      "date": "2026-12-17",
      "sym": "cloudy",
-     "max": 2.3,
+     "max": 2.5,
      "min": -1.2,
      "mm": 0.0
     },
@@ -343,13 +343,13 @@
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 6.4,
-     "min": 0.8,
+     "min": 0.9,
      "mm": 1.4
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 6.4,
+     "max": 6.3,
      "min": 3.3,
      "mm": 2.4
     },
@@ -379,12 +379,12 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Leonardo DiCaprio hyller avdøde Raoni"
+   "text": "Ekspert etter lekkasjene: – Uhyre sjeldent"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Eisenkots første uke: Arabere angrepet og FN-personell drept"
+   "text": "Leonardo DiCaprio hyller avdøde Raoni"
   },
   {
    "cat": "Vestland",
