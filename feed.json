@@ -1,32 +1,26 @@
 {
- "updated": "2026-12-16T14:12:40Z",
+ "updated": "2026-12-16T15:03:00Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 3.3,
-    "sym": "rain",
-    "wind": 0.5,
-    "dir": 121.0,
-    "mm": 0.7
+    "temp": 3.6,
+    "sym": "heavyrain",
+    "wind": 0.3,
+    "dir": 86.0,
+    "mm": 1.8
    },
    "hours": [
     {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 3.5,
-     "sym": "heavyrain",
-     "mm": 1.8
-    },
-    {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 3.3,
+     "temp": 3.5,
      "sym": "heavyrain",
      "mm": 2.5
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 2.8,
+     "temp": 2.9,
      "sym": "rain",
      "mm": 0.9
     },
@@ -50,8 +44,14 @@
     },
     {
      "t": "2026-12-16T21:00:00Z",
-     "temp": 1.9,
+     "temp": 2.1,
      "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 1.9,
+     "sym": "lightrainshowers_night",
      "mm": 0.2
     }
    ],
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 4.0,
-     "min": 1.3,
+     "max": 4.2,
+     "min": 1.4,
      "mm": 3.3
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 7.1,
-     "min": 3.2,
+     "max": 7.2,
+     "min": 3.3,
      "mm": 0.0
     },
     {
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 2.6,
-    "sym": "rain",
-    "wind": 0.5,
-    "dir": 161.0,
-    "mm": 0.5
+    "temp": 2.1,
+    "sym": "lightrain",
+    "wind": 0.1,
+    "dir": 162.0,
+    "mm": 0.3
    },
    "hours": [
     {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 2.3,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.1,
+     "temp": 1.9,
      "sym": "heavysleet",
      "mm": 1.3
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 1.4,
+     "temp": 1.2,
      "sym": "heavysleet",
      "mm": 1.4
     },
     {
      "t": "2026-12-16T18:00:00Z",
-     "temp": 1.5,
+     "temp": 1.2,
      "sym": "sleet",
      "mm": 0.6
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 1.7,
+     "temp": 1.4,
      "sym": "heavysleet",
      "mm": 1.5
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 2.0,
+     "temp": 1.7,
      "sym": "sleet",
      "mm": 0.5
     },
     {
      "t": "2026-12-16T21:00:00Z",
-     "temp": 2.0,
+     "temp": 1.7,
+     "sym": "lightsleet",
+     "mm": 0.1
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 1.6,
      "sym": "lightsleet",
      "mm": 0.1
     }
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightsleet",
-     "max": 3.0,
-     "min": 0.1,
+     "max": 2.8,
+     "min": -0.4,
      "mm": 1.1
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 4.8,
-     "min": 2.8,
+     "max": 4.7,
+     "min": 2.7,
      "mm": 0.0
     },
     {
@@ -189,22 +189,16 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 2.0,
+    "temp": 2.1,
     "sym": "cloudy",
-    "wind": 0.9,
-    "dir": 42.0,
+    "wind": 0.7,
+    "dir": 39.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 2.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.0,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
@@ -228,7 +222,7 @@
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 2.1,
+     "temp": 2.0,
      "sym": "lightrain",
      "mm": 0.1
     },
@@ -237,6 +231,12 @@
      "temp": 1.9,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 1.7,
+     "sym": "partlycloudy_night",
+     "mm": 0
     }
    ],
    "days": [
@@ -244,14 +244,14 @@
      "date": "2026-12-17",
      "sym": "fog",
      "max": 0.9,
-     "min": -1.9,
+     "min": -1.8,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 2.7,
-     "min": -0.8,
+     "min": -0.7,
      "mm": 4.1
     },
     {
@@ -281,69 +281,69 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 3.2,
+    "temp": 3.1,
     "sym": "cloudy",
-    "wind": 0.4,
-    "dir": 39.0,
+    "wind": 0.7,
+    "dir": 56.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 2.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.7,
+     "temp": 2.9,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 2.4,
+     "temp": 2.9,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-16T18:00:00Z",
-     "temp": 2.0,
+     "temp": 2.3,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 2.1,
+     "temp": 2.4,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 1.8,
+     "temp": 2.1,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T21:00:00Z",
-     "temp": 2.0,
+     "temp": 2.2,
      "sym": "rain",
      "mm": 0.7
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 2.2,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
      "sym": "cloudy",
-     "max": 1.6,
-     "min": -0.9,
+     "max": 1.8,
+     "min": -1.0,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 4.2,
-     "min": 0.2,
+     "max": 4.4,
+     "min": 0.3,
      "mm": 2.3
     },
     {
@@ -384,7 +384,7 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Hull på vannledning i Oslo sentrum: Én skadet"
+   "text": "Dampdrama i Oslo sentrum: – Sprutet asfalt"
   },
   {
    "cat": "Vestland",
