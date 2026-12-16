@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-16T13:15:38Z",
+ "updated": "2026-12-16T14:12:40Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 4.2,
-    "sym": "lightrain",
-    "wind": 0.6,
-    "dir": 141.0,
-    "mm": 0.4
+    "temp": 3.3,
+    "sym": "rain",
+    "wind": 0.5,
+    "dir": 121.0,
+    "mm": 0.7
    },
    "hours": [
-    {
-     "t": "2026-12-16T14:00:00Z",
-     "temp": 3.3,
-     "sym": "rain",
-     "mm": 0.7
-    },
     {
      "t": "2026-12-16T15:00:00Z",
      "temp": 3.5,
@@ -26,25 +20,25 @@
     },
     {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 3.4,
+     "temp": 3.3,
      "sym": "heavyrain",
      "mm": 2.5
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 2.9,
+     "temp": 2.8,
      "sym": "rain",
      "mm": 0.9
     },
     {
      "t": "2026-12-16T18:00:00Z",
-     "temp": 2.7,
+     "temp": 2.6,
      "sym": "rain",
      "mm": 0.9
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 2.7,
+     "temp": 2.6,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -53,21 +47,27 @@
      "temp": 2.5,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-16T21:00:00Z",
+     "temp": 1.9,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 4.1,
-     "min": 1.4,
+     "max": 4.0,
+     "min": 1.3,
      "mm": 3.3
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 7.2,
-     "min": 3.1,
+     "max": 7.1,
+     "min": 3.2,
      "mm": 0.0
     },
     {
@@ -97,69 +97,69 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 3.0,
+    "temp": 2.6,
     "sym": "rain",
-    "wind": 0.9,
-    "dir": 260.0,
-    "mm": 0.4
+    "wind": 0.5,
+    "dir": 161.0,
+    "mm": 0.5
    },
    "hours": [
     {
-     "t": "2026-12-16T14:00:00Z",
-     "temp": 2.9,
-     "sym": "rain",
-     "mm": 0.5
-    },
-    {
      "t": "2026-12-16T15:00:00Z",
-     "temp": 2.7,
+     "temp": 2.3,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.5,
-     "sym": "heavyrain",
+     "temp": 2.1,
+     "sym": "heavysleet",
      "mm": 1.3
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 1.8,
-     "sym": "heavyrain",
+     "temp": 1.4,
+     "sym": "heavysleet",
      "mm": 1.4
     },
     {
      "t": "2026-12-16T18:00:00Z",
-     "temp": 1.9,
+     "temp": 1.5,
      "sym": "sleet",
      "mm": 0.6
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 2.0,
+     "temp": 1.7,
      "sym": "heavysleet",
      "mm": 1.5
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 2.3,
+     "temp": 2.0,
      "sym": "sleet",
      "mm": 0.5
+    },
+    {
+     "t": "2026-12-16T21:00:00Z",
+     "temp": 2.0,
+     "sym": "lightsleet",
+     "mm": 0.1
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
      "sym": "lightsleet",
-     "max": 3.2,
-     "min": 0.4,
+     "max": 3.0,
+     "min": 0.1,
      "mm": 1.1
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 5.1,
-     "min": 3.0,
+     "max": 4.8,
+     "min": 2.8,
      "mm": 0.0
     },
     {
@@ -189,19 +189,13 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 2.1,
-    "sym": "fog",
-    "wind": 1.1,
-    "dir": 43.0,
+    "temp": 2.0,
+    "sym": "cloudy",
+    "wind": 0.9,
+    "dir": 42.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-16T14:00:00Z",
-     "temp": 2.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-16T15:00:00Z",
      "temp": 2.0,
@@ -210,47 +204,53 @@
     },
     {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.1,
+     "temp": 2.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-16T18:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 2.3,
+     "temp": 2.1,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-16T21:00:00Z",
+     "temp": 1.9,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
      "sym": "fog",
-     "max": 1.0,
-     "min": -1.5,
+     "max": 0.9,
+     "min": -1.9,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 2.6,
+     "max": 2.7,
      "min": -0.8,
      "mm": 4.1
     },
@@ -281,28 +281,22 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 3.5,
+    "temp": 3.2,
     "sym": "cloudy",
-    "wind": 0.2,
-    "dir": 258.0,
+    "wind": 0.4,
+    "dir": 39.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T14:00:00Z",
-     "temp": 3.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-16T15:00:00Z",
-     "temp": 3.0,
+     "temp": 2.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.6,
+     "temp": 2.7,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -326,24 +320,30 @@
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 1.9,
+     "temp": 1.8,
      "sym": "lightrain",
      "mm": 0.3
+    },
+    {
+     "t": "2026-12-16T21:00:00Z",
+     "temp": 2.0,
+     "sym": "rain",
+     "mm": 0.7
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
      "sym": "cloudy",
-     "max": 1.7,
-     "min": -0.8,
+     "max": 1.6,
+     "min": -0.9,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 4.2,
-     "min": 0.3,
+     "min": 0.2,
      "mm": 2.3
     },
     {
@@ -379,22 +379,22 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Britisk ytre høyre-aktivist dømt til betinget fengsel for trakassering"
+   "text": "Reitan ble historisk – vant prestisjetung pris"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Norge står bak G20-uttalelse: Unnlot å nevne Ukraina-krigen"
+   "text": "Hull på vannledning i Oslo sentrum: Én skadet"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Vatnet i springen blir dyrare"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Barn gjorde viktig funn i drapssaka i Sveio"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Kyrkjekutt set Frp-flørten på prøve"
   }
  ]
 }
