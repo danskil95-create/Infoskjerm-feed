@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-16T21:55:00Z",
+ "updated": "2026-12-16T22:50:40Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 3.0,
-    "sym": "lightrain",
-    "wind": 0.6,
-    "dir": 75.0,
-    "mm": 0.3
+    "temp": 2.1,
+    "sym": "cloudy",
+    "wind": 0.7,
+    "dir": 99.0,
+    "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-16T23:00:00Z",
-     "temp": 2.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-17T00:00:00Z",
      "temp": 2.3,
@@ -50,8 +44,14 @@
     },
     {
      "t": "2026-12-17T05:00:00Z",
-     "temp": 1.9,
+     "temp": 2.0,
      "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T06:00:00Z",
+     "temp": 2.2,
+     "sym": "partlycloudy_night",
      "mm": 0
     }
    ],
@@ -60,7 +60,7 @@
      "date": "2026-12-17",
      "sym": "lightrain",
      "max": 4.8,
-     "min": 1.9,
+     "min": 2.0,
      "mm": 2.0
     },
     {
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 2.1,
+    "temp": 2.0,
     "sym": "lightsleet",
-    "wind": 0.2,
-    "dir": 314.0,
+    "wind": 0.1,
+    "dir": 97.0,
     "mm": 0.3
    },
    "hours": [
     {
-     "t": "2026-12-16T23:00:00Z",
-     "temp": 2.1,
-     "sym": "lightsleet",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-17T00:00:00Z",
-     "temp": 1.9,
+     "temp": 1.8,
      "sym": "cloudy",
      "mm": 0
     },
@@ -143,6 +137,12 @@
     {
      "t": "2026-12-17T05:00:00Z",
      "temp": 1.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T06:00:00Z",
+     "temp": 1.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -189,53 +189,53 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 5.2,
+    "temp": 5.0,
     "sym": "cloudy",
-    "wind": 3.1,
-    "dir": 146.0,
+    "wind": 3.5,
+    "dir": 147.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T23:00:00Z",
-     "temp": 5.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T00:00:00Z",
-     "temp": 5.3,
+     "temp": 5.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T01:00:00Z",
-     "temp": 5.4,
+     "temp": 5.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T02:00:00Z",
-     "temp": 5.6,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T03:00:00Z",
-     "temp": 5.6,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T04:00:00Z",
-     "temp": 5.5,
+     "temp": 5.2,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-17T05:00:00Z",
-     "temp": 5.5,
+     "temp": 5.2,
      "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-17T06:00:00Z",
+     "temp": 5.2,
+     "sym": "lightrainshowers_night",
      "mm": 0.2
     }
    ],
@@ -243,15 +243,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 6.9,
-     "min": 5.2,
+     "max": 6.8,
+     "min": 5.0,
      "mm": 3.3
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 8.3,
-     "min": 7.1,
+     "max": 8.2,
+     "min": 7.0,
      "mm": 0.7
     },
     {
@@ -283,120 +283,120 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 11.4,
-   "dir": 212.0,
-   "gust": 14.5,
-   "wave": 3.5,
-   "wmax": 4.1
+   "wind": 11.5,
+   "dir": 210.0,
+   "gust": 14.7,
+   "wave": 3.6,
+   "wmax": 4.3
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 9.8,
-   "dir": 212.0,
-   "gust": 12.4,
+   "wind": 10.2,
+   "dir": 208.0,
+   "gust": 13.0,
    "wave": 2.8,
-   "wmax": 3.7
+   "wmax": 3.9
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 8.5,
-   "dir": 225.0,
-   "gust": 10.7,
+   "wind": 8.8,
+   "dir": 221.0,
+   "gust": 11.1,
    "wave": 2.3,
-   "wmax": 3.6
+   "wmax": 3.9
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
    "wind": 8.8,
-   "dir": 226.0,
-   "gust": 11.0,
+   "dir": 225.0,
+   "gust": 11.1,
    "wave": 2.3,
-   "wmax": 3.7
+   "wmax": 3.8
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 10.1,
-   "dir": 232.0,
-   "gust": 12.7,
-   "wave": 2.2,
+   "wind": 10.2,
+   "dir": 233.0,
+   "gust": 13.0,
+   "wave": 2.3,
    "wmax": 3.7
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 8.2,
-   "dir": 238.0,
-   "gust": 10.3,
-   "wave": 2.1,
-   "wmax": 2.8
+   "wind": 8.7,
+   "dir": 240.0,
+   "gust": 10.8,
+   "wave": 2.0,
+   "wmax": 3.0
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
    "wind": 8.4,
-   "dir": 239.0,
-   "gust": 10.5,
+   "dir": 229.0,
+   "gust": 10.8,
    "wave": 2.3,
-   "wmax": 2.7
+   "wmax": 2.8
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 8.7,
-   "dir": 236.0,
-   "gust": 11.3,
-   "wave": 4.2,
+   "wind": 8.5,
+   "dir": 228.0,
+   "gust": 11.0,
+   "wave": 4.1,
    "wmax": 4.3
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 9.4,
-   "dir": 247.0,
-   "gust": 12.2,
-   "wave": 4.3,
-   "wmax": 4.3
+   "wind": 6.2,
+   "dir": 236.0,
+   "gust": 11.8,
+   "wave": 4.2,
+   "wmax": 4.2
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 9.0,
-   "dir": 242.0,
-   "gust": 12.4,
-   "wave": 4.3,
-   "wmax": 4.3
+   "wind": 9.7,
+   "dir": 236.0,
+   "gust": 12.3,
+   "wave": 4.2,
+   "wmax": 4.2
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 7.0,
-   "dir": 111.0,
+   "wind": 6.4,
+   "dir": 107.0,
    "gust": 9.0,
-   "wave": 4.0,
-   "wmax": 4.0
+   "wave": 3.9,
+   "wmax": 3.9
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 12.8,
-   "dir": 227.4,
-   "wave": 4.8,
-   "wmax": 4.8
+   "wind": 12.7,
+   "dir": 226.3,
+   "wave": 4.7,
+   "wmax": 4.7
   }
  ],
  "news": [
@@ -418,17 +418,17 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Nyhetsbyrå: Infantino fikk spørsmål om Balogun-saken på styremøte"
+   "text": "Vannmagasinene tømmes, uvanlig lave nivåer"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Endret seg før drapet: – Han ble en helt annen person"
+   "text": "Nordmenn involvert i ulykke i Sør-Afrika"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Finn (7) døde – lastebilsjåfør dømt"
+   "text": "Liverpool-juvel hylles etter kunstscoring: – For en spiller"
   }
  ]
 }
