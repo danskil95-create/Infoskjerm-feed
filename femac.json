@@ -1,32 +1,26 @@
 {
- "updated": "2026-12-16T14:10:16Z",
+ "updated": "2026-12-16T15:03:09Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 3.3,
-    "sym": "rain",
-    "wind": 0.5,
-    "dir": 121.0,
-    "mm": 0.7
+    "temp": 3.6,
+    "sym": "heavyrain",
+    "wind": 0.3,
+    "dir": 86.0,
+    "mm": 1.8
    },
    "hours": [
     {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 3.5,
-     "sym": "heavyrain",
-     "mm": 1.8
-    },
-    {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 3.3,
+     "temp": 3.5,
      "sym": "heavyrain",
      "mm": 2.5
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 2.8,
+     "temp": 2.9,
      "sym": "rain",
      "mm": 0.9
     },
@@ -50,8 +44,14 @@
     },
     {
      "t": "2026-12-16T21:00:00Z",
-     "temp": 1.9,
+     "temp": 2.1,
      "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 1.9,
+     "sym": "lightrainshowers_night",
      "mm": 0.2
     }
    ],
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 4.0,
-     "min": 1.3,
+     "max": 4.2,
+     "min": 1.4,
      "mm": 3.3
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 7.1,
-     "min": 3.2,
+     "max": 7.2,
+     "min": 3.3,
      "mm": 0.0
     },
     {
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 2.6,
-    "sym": "rain",
-    "wind": 0.5,
-    "dir": 161.0,
-    "mm": 0.5
+    "temp": 2.1,
+    "sym": "lightrain",
+    "wind": 0.1,
+    "dir": 162.0,
+    "mm": 0.3
    },
    "hours": [
     {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 2.3,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-16T16:00:00Z",
-     "temp": 2.1,
+     "temp": 1.9,
      "sym": "heavysleet",
      "mm": 1.3
     },
     {
      "t": "2026-12-16T17:00:00Z",
-     "temp": 1.4,
+     "temp": 1.2,
      "sym": "heavysleet",
      "mm": 1.4
     },
     {
      "t": "2026-12-16T18:00:00Z",
-     "temp": 1.5,
+     "temp": 1.2,
      "sym": "sleet",
      "mm": 0.6
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 1.7,
+     "temp": 1.4,
      "sym": "heavysleet",
      "mm": 1.5
     },
     {
      "t": "2026-12-16T20:00:00Z",
-     "temp": 2.0,
+     "temp": 1.7,
      "sym": "sleet",
      "mm": 0.5
     },
     {
      "t": "2026-12-16T21:00:00Z",
-     "temp": 2.0,
+     "temp": 1.7,
+     "sym": "lightsleet",
+     "mm": 0.1
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 1.6,
      "sym": "lightsleet",
      "mm": 0.1
     }
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightsleet",
-     "max": 3.0,
-     "min": 0.1,
+     "max": 2.8,
+     "min": -0.4,
      "mm": 1.1
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 4.8,
-     "min": 2.8,
+     "max": 4.7,
+     "min": 2.7,
      "mm": 0.0
     },
     {
@@ -190,18 +190,12 @@
    "role": "",
    "now": {
     "temp": 7.0,
-    "sym": "cloudy",
-    "wind": 4.0,
-    "dir": 187.0,
-    "mm": 0
+    "sym": "lightrain",
+    "wind": 4.2,
+    "dir": 194.0,
+    "mm": 0.1
    },
    "hours": [
-    {
-     "t": "2026-12-16T15:00:00Z",
-     "temp": 6.9,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
     {
      "t": "2026-12-16T16:00:00Z",
      "temp": 7.0,
@@ -222,7 +216,7 @@
     },
     {
      "t": "2026-12-16T19:00:00Z",
-     "temp": 6.2,
+     "temp": 6.1,
      "sym": "cloudy",
      "mm": 0
     },
@@ -234,7 +228,13 @@
     },
     {
      "t": "2026-12-16T21:00:00Z",
-     "temp": 6.2,
+     "temp": 6.1,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-16T22:00:00Z",
+     "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     }
@@ -243,15 +243,15 @@
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 6.9,
-     "min": 5.7,
+     "max": 6.8,
+     "min": 5.8,
      "mm": 4.9
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 8.2,
-     "min": 6.7,
+     "max": 8.0,
+     "min": 6.6,
      "mm": 2.8
     },
     {
@@ -283,29 +283,29 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 11.7,
-   "dir": 235.0,
-   "gust": 15.2,
-   "wave": 4.0,
-   "wmax": 4.0
+   "wind": 11.4,
+   "dir": 237.0,
+   "gust": 15.1,
+   "wave": 3.9,
+   "wmax": 3.9
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 10.3,
-   "dir": 225.0,
-   "gust": 13.2,
-   "wave": 3.1,
+   "wind": 10.2,
+   "dir": 228.0,
+   "gust": 13.0,
+   "wave": 3.0,
    "wmax": 3.2
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 7.4,
-   "dir": 229.0,
-   "gust": 9.6,
+   "wind": 8.0,
+   "dir": 232.0,
+   "gust": 10.0,
    "wave": 2.6,
    "wmax": 3.0
   },
@@ -313,19 +313,19 @@
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 7.1,
-   "dir": 230.0,
-   "gust": 8.8,
-   "wave": 2.6,
+   "wind": 7.4,
+   "dir": 231.0,
+   "gust": 9.3,
+   "wave": 2.5,
    "wmax": 2.9
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 8.1,
-   "dir": 234.0,
-   "gust": 10.2,
+   "wind": 8.8,
+   "dir": 236.0,
+   "gust": 11.1,
    "wave": 2.2,
    "wmax": 2.7
   },
@@ -333,19 +333,19 @@
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 6.0,
-   "dir": 348.0,
-   "gust": 7.9,
-   "wave": 1.8,
-   "wmax": 2.1
+   "wind": 4.2,
+   "dir": 341.0,
+   "gust": 7.7,
+   "wave": 2.1,
+   "wmax": 2.2
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 3.5,
-   "dir": 192.0,
-   "gust": 6.5,
+   "wind": 3.7,
+   "dir": 181.0,
+   "gust": 4.8,
    "wave": 2.1,
    "wmax": 2.4
   },
@@ -353,50 +353,50 @@
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 14.6,
-   "dir": 258.0,
-   "gust": 20.4,
-   "wave": 5.4,
-   "wmax": 5.4
+   "wind": 13.7,
+   "dir": 254.0,
+   "gust": 18.7,
+   "wave": 5.3,
+   "wmax": 5.3
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 12.5,
-   "dir": 259.0,
-   "gust": 16.7,
-   "wave": 5.1,
-   "wmax": 5.1
+   "wind": 13.4,
+   "dir": 257.0,
+   "gust": 17.5,
+   "wave": 5.0,
+   "wmax": 5.0
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 10.0,
-   "dir": 204.0,
-   "gust": 12.8,
-   "wave": 4.8,
-   "wmax": 4.8
+   "wind": 10.2,
+   "dir": 250.0,
+   "gust": 13.6,
+   "wave": 4.7,
+   "wmax": 4.7
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 8.5,
-   "dir": 163.0,
-   "gust": 11.3,
-   "wave": 3.4,
+   "wind": 7.7,
+   "dir": 164.0,
+   "gust": 10.7,
+   "wave": 3.6,
    "wmax": 4.0
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 14.7,
-   "dir": 219.0,
-   "wave": 5.0,
-   "wmax": 5.0
+   "wind": 13.8,
+   "dir": 222.8,
+   "wave": 4.9,
+   "wmax": 4.9
   }
  ],
  "news": [
@@ -423,7 +423,7 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Hull på vannledning i Oslo sentrum: Én skadet"
+   "text": "Dampdrama i Oslo sentrum: – Sprutet asfalt"
   },
   {
    "cat": "Nyheter",
