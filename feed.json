@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-16T05:54:40Z",
+ "updated": "2026-12-16T07:18:20Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 4.1,
-    "sym": "rainshowers_night",
-    "wind": 2.9,
-    "dir": 217.0,
-    "mm": 0.7
+    "temp": 4.6,
+    "sym": "rain",
+    "wind": 1.3,
+    "dir": 255.0,
+    "mm": 0.5
    },
    "hours": [
     {
-     "t": "2026-12-16T07:00:00Z",
-     "temp": 3.8,
-     "sym": "rain",
-     "mm": 0.5
-    },
-    {
      "t": "2026-12-16T08:00:00Z",
-     "temp": 2.4,
+     "temp": 3.5,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T09:00:00Z",
-     "temp": 1.6,
+     "temp": 2.6,
      "sym": "lightrain",
-     "mm": 0.1
-    },
-    {
-     "t": "2026-12-16T10:00:00Z",
-     "temp": 1.4,
-     "sym": "sleet",
      "mm": 0.3
     },
     {
-     "t": "2026-12-16T11:00:00Z",
-     "temp": 2.1,
-     "sym": "lightsleet",
+     "t": "2026-12-16T10:00:00Z",
+     "temp": 2.2,
+     "sym": "rain",
      "mm": 0.2
     },
     {
-     "t": "2026-12-16T12:00:00Z",
+     "t": "2026-12-16T11:00:00Z",
      "temp": 2.3,
      "sym": "rain",
      "mm": 0.6
     },
     {
-     "t": "2026-12-16T13:00:00Z",
-     "temp": 1.7,
+     "t": "2026-12-16T12:00:00Z",
+     "temp": 2.7,
      "sym": "lightrain",
-     "mm": 0.6
+     "mm": 0.3
+    },
+    {
+     "t": "2026-12-16T13:00:00Z",
+     "temp": 2.3,
+     "sym": "rain",
+     "mm": 0.9
+    },
+    {
+     "t": "2026-12-16T14:00:00Z",
+     "temp": 2.4,
+     "sym": "rain",
+     "mm": 0.7
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
      "sym": "lightrain",
-     "max": 4.0,
-     "min": 1.4,
-     "mm": 2.5
+     "max": 3.5,
+     "min": 1.3,
+     "mm": 2.7
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 7.0,
-     "min": 3.9,
+     "max": 6.8,
+     "min": 3.5,
      "mm": 0.0
     },
     {
@@ -97,68 +97,68 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 3.3,
+    "temp": 3.6,
     "sym": "rain",
-    "wind": 1.0,
-    "dir": 179.0,
-    "mm": 0.8
+    "wind": 2.2,
+    "dir": 196.0,
+    "mm": 0.7
    },
    "hours": [
     {
-     "t": "2026-12-16T07:00:00Z",
-     "temp": 2.9,
-     "sym": "rain",
+     "t": "2026-12-16T08:00:00Z",
+     "temp": 3.2,
+     "sym": "lightrain",
      "mm": 0.4
     },
     {
-     "t": "2026-12-16T08:00:00Z",
-     "temp": 2.7,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-16T09:00:00Z",
-     "temp": 2.6,
-     "sym": "rain",
-     "mm": 0.6
+     "temp": 3.2,
+     "sym": "lightrain",
+     "mm": 0.2
     },
     {
      "t": "2026-12-16T10:00:00Z",
-     "temp": 2.6,
+     "temp": 3.1,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T11:00:00Z",
-     "temp": 2.7,
+     "temp": 3.2,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-16T12:00:00Z",
-     "temp": 3.0,
+     "temp": 3.7,
      "sym": "lightrain",
-     "mm": 0.2
+     "mm": 0.3
     },
     {
      "t": "2026-12-16T13:00:00Z",
+     "temp": 3.5,
+     "sym": "rain",
+     "mm": 0.4
+    },
+    {
+     "t": "2026-12-16T14:00:00Z",
      "temp": 3.0,
      "sym": "rain",
-     "mm": 0.5
+     "mm": 1.0
     }
    ],
    "days": [
     {
      "date": "2026-12-17",
-     "sym": "lightsleet",
-     "max": 3.6,
+     "sym": "cloudy",
+     "max": 3.4,
      "min": 0.8,
-     "mm": 2.2
+     "mm": 0.8
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 4.9,
+     "max": 5.2,
      "min": 2.4,
      "mm": 0.0
     },
@@ -189,53 +189,53 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 1.9,
+    "temp": 2.0,
     "sym": "cloudy",
-    "wind": 0.9,
-    "dir": 319.0,
+    "wind": 1.0,
+    "dir": 30.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T07:00:00Z",
-     "temp": 2.1,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
      "t": "2026-12-16T08:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-16T09:00:00Z",
      "temp": 2.3,
-     "sym": "fog",
+     "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-16T10:00:00Z",
-     "temp": 2.2,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-16T11:00:00Z",
      "temp": 2.0,
      "sym": "fog",
      "mm": 0
     },
     {
+     "t": "2026-12-16T11:00:00Z",
+     "temp": 1.8,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
      "t": "2026-12-16T12:00:00Z",
-     "temp": 2.1,
+     "temp": 2.0,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-16T13:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
      "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-16T14:00:00Z",
+     "temp": 2.2,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -243,16 +243,16 @@
     {
      "date": "2026-12-17",
      "sym": "partlycloudy_day",
-     "max": 0.5,
-     "min": -1.4,
+     "max": 0.6,
+     "min": -1.9,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 2.9,
-     "min": -0.4,
-     "mm": 3.5
+     "max": 2.8,
+     "min": -1.0,
+     "mm": 4.1
     },
     {
      "date": "2026-12-19",
@@ -281,22 +281,16 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 3.8,
-    "sym": "lightrain",
-    "wind": 1.1,
-    "dir": 218.0,
-    "mm": 0.1
+    "temp": 3.5,
+    "sym": "partlycloudy_night",
+    "wind": 2.2,
+    "dir": 216.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-16T07:00:00Z",
-     "temp": 3.9,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-16T08:00:00Z",
-     "temp": 3.2,
+     "temp": 3.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -308,25 +302,31 @@
     },
     {
      "t": "2026-12-16T10:00:00Z",
-     "temp": 2.9,
+     "temp": 2.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-16T11:00:00Z",
-     "temp": 2.7,
+     "temp": 2.4,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-16T12:00:00Z",
-     "temp": 2.6,
+     "temp": 2.4,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-16T13:00:00Z",
-     "temp": 2.6,
+     "temp": 2.5,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-16T14:00:00Z",
+     "temp": 2.3,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,15 +335,15 @@
     {
      "date": "2026-12-17",
      "sym": "cloudy",
-     "max": 3.7,
-     "min": -1.8,
+     "max": 2.8,
+     "min": -2.3,
      "mm": 0.0
     },
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 3.7,
-     "min": 1.5,
+     "max": 3.3,
+     "min": 0.0,
      "mm": 2.6
     },
     {
@@ -379,12 +379,12 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Onsdag 16. desember: Dette har skjedd i natt"
+   "text": "Jostein Gaarder gir 20 millioner kroner til Greenpeace"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Nå: Flere ruter kansellert"
+   "text": "Avslører hemmelighet om suksessfilm"
   },
   {
    "cat": "Vestland",
