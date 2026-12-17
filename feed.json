@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:57:14Z",
+ "updated": "2026-12-17T17:50:09Z",
  "places": [
   {
    "name": "Førde",
@@ -7,17 +7,11 @@
    "now": {
     "temp": 4.9,
     "sym": "cloudy",
-    "wind": 1.8,
-    "dir": 122.0,
+    "wind": 1.9,
+    "dir": 107.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-17T18:00:00Z",
-     "temp": 4.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-17T19:00:00Z",
      "temp": 4.8,
@@ -51,6 +45,12 @@
     {
      "t": "2026-12-18T00:00:00Z",
      "temp": 5.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T01:00:00Z",
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -97,51 +97,51 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 4.9,
+    "temp": 5.5,
     "sym": "cloudy",
-    "wind": 1.1,
-    "dir": 177.0,
+    "wind": 2.4,
+    "dir": 172.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T18:00:00Z",
-     "temp": 5.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 5.3,
+     "temp": 5.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": 5.4,
+     "temp": 5.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": 5.2,
+     "temp": 5.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T22:00:00Z",
-     "temp": 5.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-17T23:00:00Z",
      "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-17T23:00:00Z",
+     "temp": 5.7,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-18T00:00:00Z",
+     "temp": 6.2,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T01:00:00Z",
      "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
@@ -151,21 +151,21 @@
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 6.0,
-     "min": 5.2,
+     "max": 6.2,
+     "min": 5.3,
      "mm": 2.1
     },
     {
      "date": "2026-12-19",
      "sym": "partlycloudy_day",
-     "max": 6.9,
-     "min": 5.0,
+     "max": 7.0,
+     "min": 5.1,
      "mm": 1.9
     },
     {
      "date": "2026-12-20",
      "sym": "cloudy",
-     "max": 5.2,
+     "max": 5.1,
      "min": 2.5,
      "mm": 0.0
     },
@@ -189,34 +189,28 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -1.0,
-    "sym": "fog",
-    "wind": 0.5,
-    "dir": 273.0,
+    "temp": -1.1,
+    "sym": "partlycloudy_night",
+    "wind": 0.2,
+    "dir": 89.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T18:00:00Z",
-     "temp": -0.9,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T19:00:00Z",
-     "temp": -0.8,
+     "temp": -1.1,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": -0.7,
+     "temp": -1.0,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": -0.8,
+     "temp": -0.9,
      "sym": "fog",
      "mm": 0
     },
@@ -237,20 +231,26 @@
      "temp": -0.7,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-18T01:00:00Z",
+     "temp": -0.6,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 3.6,
+     "max": 3.5,
      "min": -0.8,
      "mm": 10.6
     },
     {
      "date": "2026-12-19",
      "sym": "lightrain",
-     "max": 4.5,
+     "max": 4.3,
      "min": 1.8,
      "mm": 13.2
     },
@@ -281,46 +281,40 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 2.0,
+    "temp": 2.3,
     "sym": "cloudy",
-    "wind": 0.6,
-    "dir": 104.0,
+    "wind": 0.3,
+    "dir": 94.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T18:00:00Z",
-     "temp": 2.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 2.3,
+     "temp": 2.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": 2.1,
+     "temp": 2.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": 2.0,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T22:00:00Z",
-     "temp": 1.8,
+     "temp": 1.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T23:00:00Z",
-     "temp": 2.2,
+     "temp": 2.3,
      "sym": "cloudy",
      "mm": 0
     },
@@ -329,13 +323,19 @@
      "temp": 2.7,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-18T01:00:00Z",
+     "temp": 2.5,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-18",
      "sym": "partlycloudy_day",
-     "max": 6.8,
+     "max": 6.7,
      "min": 2.2,
      "mm": 1.5
     },
@@ -343,13 +343,13 @@
      "date": "2026-12-19",
      "sym": "cloudy",
      "max": 7.9,
-     "min": 5.8,
+     "min": 5.6,
      "mm": 0.7
     },
     {
      "date": "2026-12-20",
      "sym": "cloudy",
-     "max": 5.4,
+     "max": 5.2,
      "min": 4.1,
      "mm": 0.0
     },
@@ -379,12 +379,12 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Tripletex utsatt for hackerangrep: – Svært alvorlig"
+   "text": "Nora Mørk tviler på nytt OL: – Jeg vet hva det krever"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Stjernesund om kjærestens skadedrama: – Jeg knakk totalt"
+   "text": "USA forbyr kinesiske biler"
   },
   {
    "cat": "Vestland",
