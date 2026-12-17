@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-17T07:19:49Z",
+ "updated": "2026-12-17T08:14:45Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
     "temp": 3.5,
-    "sym": "lightrain",
-    "wind": 0.9,
-    "dir": 104.0,
-    "mm": 0.3
+    "sym": "cloudy",
+    "wind": 1.1,
+    "dir": 96.0,
+    "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-17T08:00:00Z",
-     "temp": 3.5,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-17T09:00:00Z",
      "temp": 3.6,
@@ -26,7 +20,7 @@
     },
     {
      "t": "2026-12-17T10:00:00Z",
-     "temp": 3.9,
+     "temp": 3.8,
      "sym": "cloudy",
      "mm": 0
     },
@@ -38,7 +32,7 @@
     },
     {
      "t": "2026-12-17T12:00:00Z",
-     "temp": 4.2,
+     "temp": 4.1,
      "sym": "cloudy",
      "mm": 0
     },
@@ -53,6 +47,12 @@
      "temp": 4.1,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-17T15:00:00Z",
+     "temp": 4.0,
+     "sym": "lightrain",
+     "mm": 0.1
     }
    ],
    "days": [
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 2.4,
-    "sym": "lightsleet",
-    "wind": 0.5,
-    "dir": 188.0,
-    "mm": 0.1
+    "temp": 2.5,
+    "sym": "cloudy",
+    "wind": 0.9,
+    "dir": 186.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T08:00:00Z",
-     "temp": 2.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T09:00:00Z",
-     "temp": 2.6,
+     "temp": 2.5,
      "sym": "cloudy",
      "mm": 0
     },
@@ -145,6 +139,12 @@
      "temp": 2.7,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-17T15:00:00Z",
+     "temp": 2.0,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
@@ -158,7 +158,7 @@
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 5.4,
+     "max": 5.3,
      "min": 3.2,
      "mm": 2.7
     },
@@ -189,52 +189,52 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 6.1,
-    "sym": "lightrain",
-    "wind": 6.2,
-    "dir": 150.0,
-    "mm": 0.1
+    "temp": 5.9,
+    "sym": "cloudy",
+    "wind": 6.4,
+    "dir": 149.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T08:00:00Z",
-     "temp": 6.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T09:00:00Z",
-     "temp": 6.3,
+     "temp": 6.0,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-17T10:00:00Z",
-     "temp": 6.3,
+     "temp": 6.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T11:00:00Z",
-     "temp": 6.4,
+     "temp": 6.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T12:00:00Z",
-     "temp": 6.4,
+     "temp": 6.3,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-17T13:00:00Z",
-     "temp": 6.4,
+     "temp": 6.3,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-17T14:00:00Z",
-     "temp": 6.3,
+     "temp": 6.2,
+     "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-17T15:00:00Z",
+     "temp": 6.0,
      "sym": "lightrain",
      "mm": 0.2
     }
@@ -244,13 +244,13 @@
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 8.7,
-     "min": 7.0,
+     "min": 6.9,
      "mm": 1.9
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 8.4,
+     "max": 8.3,
      "min": 6.2,
      "mm": 3.0
     },
@@ -283,59 +283,59 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 12.8,
-   "dir": 208.0,
+   "wind": 12.9,
+   "dir": 206.0,
    "gust": 16.5,
    "wave": 3.8,
-   "wmax": 5.5
+   "wmax": 5.7
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 10.9,
-   "dir": 206.0,
+   "wind": 10.7,
+   "dir": 204.0,
    "gust": 13.8,
    "wave": 2.8,
-   "wmax": 5.1
+   "wmax": 5.3
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 9.9,
-   "dir": 214.0,
-   "gust": 12.4,
+   "wind": 10.5,
+   "dir": 211.0,
+   "gust": 13.2,
    "wave": 2.7,
-   "wmax": 5.1
+   "wmax": 5.4
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 10.1,
-   "dir": 217.0,
-   "gust": 12.6,
+   "wind": 10.5,
+   "dir": 214.0,
+   "gust": 13.2,
    "wave": 2.7,
-   "wmax": 5.0
+   "wmax": 5.2
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 10.6,
-   "dir": 222.0,
-   "gust": 13.5,
+   "wind": 11.0,
+   "dir": 215.0,
+   "gust": 14.0,
    "wave": 2.5,
-   "wmax": 5.0
+   "wmax": 5.2
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 9.2,
-   "dir": 233.0,
-   "gust": 11.7,
+   "wind": 9.6,
+   "dir": 223.0,
+   "gust": 12.0,
    "wave": 2.0,
    "wmax": 3.8
   },
@@ -343,48 +343,48 @@
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 8.5,
-   "dir": 226.0,
-   "gust": 10.8,
+   "wind": 8.8,
+   "dir": 224.0,
+   "gust": 11.1,
    "wave": 2.2,
-   "wmax": 4.1
+   "wmax": 4.2
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 13.5,
-   "dir": 208.0,
-   "gust": 17.2,
-   "wave": 3.9,
-   "wmax": 4.9
+   "wind": 13.9,
+   "dir": 205.0,
+   "gust": 18.6,
+   "wave": 4.1,
+   "wmax": 5.0
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 10.8,
-   "dir": 198.0,
-   "gust": 13.6,
+   "wind": 10.9,
+   "dir": 209.0,
+   "gust": 14.0,
    "wave": 3.5,
-   "wmax": 4.4
+   "wmax": 4.6
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 8.7,
-   "dir": 184.0,
-   "gust": 11.6,
-   "wave": 3.4,
+   "wind": 10.0,
+   "dir": 182.0,
+   "gust": 13.7,
+   "wave": 3.3,
    "wmax": 3.6
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 3.7,
-   "dir": 121.0,
+   "wind": 4.2,
+   "dir": 114.0,
    "gust": 5.7,
    "wave": 3.3,
    "wmax": 3.3
@@ -393,9 +393,9 @@
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 10.9,
-   "dir": 224.1,
-   "wave": 4.3,
+   "wind": 10.2,
+   "dir": 221.2,
+   "wave": 4.2,
    "wmax": 4.9
   }
  ],
@@ -418,17 +418,17 @@
   {
    "cat": "Nyheter",
    "src": "VG",
+   "text": "Norsk gutt etterforsket for grov voldtekt av jente over nettet – del av voldelig nettsamfunn"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Ekspert om Trumps Epstein-veto: – Folk kjøper det ikke"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
    "text": "Fjernvarmen tilbake i Oslo etter ledningsbrudd"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Khloé Kardashians selskap må betale 9 millioner dollar"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Tar grep etter keeperstjernens trøbbel: – Ikke aktuelt å ta den sjansen"
   }
  ]
 }
