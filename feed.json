@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-17T15:54:44Z",
+ "updated": "2026-12-17T16:57:14Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.1,
+    "temp": 4.9,
     "sym": "cloudy",
-    "wind": 1.5,
-    "dir": 120.0,
+    "wind": 1.8,
+    "dir": 122.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T17:00:00Z",
-     "temp": 5.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T18:00:00Z",
-     "temp": 5.3,
+     "temp": 4.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 5.2,
+     "temp": 4.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": 5.6,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": 6.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-17T22:00:00Z",
      "temp": 5.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-17T22:00:00Z",
+     "temp": 5.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-17T23:00:00Z",
-     "temp": 6.0,
+     "temp": 5.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T00:00:00Z",
+     "temp": 5.9,
      "sym": "cloudy",
      "mm": 0
     }
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 8.1,
-     "min": 5.6,
+     "max": 7.9,
+     "min": 5.5,
      "mm": 0.9
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 7.5,
-     "min": 4.3,
+     "max": 7.3,
+     "min": 4.1,
      "mm": 0.7
     },
     {
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 4.7,
+    "temp": 4.9,
     "sym": "cloudy",
-    "wind": 1.4,
-    "dir": 182.0,
+    "wind": 1.1,
+    "dir": 177.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T17:00:00Z",
-     "temp": 4.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T18:00:00Z",
-     "temp": 4.7,
+     "temp": 5.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 4.8,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": 4.9,
+     "temp": 5.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": 4.8,
+     "temp": 5.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T22:00:00Z",
-     "temp": 4.9,
+     "temp": 5.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T23:00:00Z",
-     "temp": 5.2,
+     "temp": 5.6,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T00:00:00Z",
+     "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     }
@@ -151,21 +151,21 @@
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 5.7,
-     "min": 5.0,
+     "max": 6.0,
+     "min": 5.2,
      "mm": 2.1
     },
     {
      "date": "2026-12-19",
      "sym": "partlycloudy_day",
-     "max": 6.7,
-     "min": 4.8,
+     "max": 6.9,
+     "min": 5.0,
      "mm": 1.9
     },
     {
      "date": "2026-12-20",
      "sym": "cloudy",
-     "max": 5.1,
+     "max": 5.2,
      "min": 2.5,
      "mm": 0.0
     },
@@ -189,19 +189,13 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -1.1,
+    "temp": -1.0,
     "sym": "fog",
     "wind": 0.5,
-    "dir": 224.0,
+    "dir": 273.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-17T17:00:00Z",
-     "temp": -1.0,
-     "sym": "fog",
-     "mm": 0
-    },
     {
      "t": "2026-12-17T18:00:00Z",
      "temp": -0.9,
@@ -210,31 +204,37 @@
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": -0.9,
+     "temp": -0.8,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": -1.0,
+     "temp": -0.7,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": -1.0,
+     "temp": -0.8,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T22:00:00Z",
-     "temp": -1.0,
+     "temp": -0.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T23:00:00Z",
-     "temp": -1.0,
+     "temp": -0.8,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T00:00:00Z",
+     "temp": -0.7,
      "sym": "cloudy",
      "mm": 0
     }
@@ -244,7 +244,7 @@
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 3.6,
-     "min": -1.0,
+     "min": -0.8,
      "mm": 10.6
     },
     {
@@ -281,19 +281,13 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 1.9,
+    "temp": 2.0,
     "sym": "cloudy",
-    "wind": 0.4,
-    "dir": 115.0,
+    "wind": 0.6,
+    "dir": 104.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-17T17:00:00Z",
-     "temp": 2.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-17T18:00:00Z",
      "temp": 2.4,
@@ -302,7 +296,7 @@
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 2.4,
+     "temp": 2.3,
      "sym": "cloudy",
      "mm": 0
     },
@@ -314,7 +308,7 @@
     },
     {
      "t": "2026-12-17T21:00:00Z",
-     "temp": 2.1,
+     "temp": 2.0,
      "sym": "cloudy",
      "mm": 0
     },
@@ -327,6 +321,12 @@
     {
      "t": "2026-12-17T23:00:00Z",
      "temp": 2.2,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T00:00:00Z",
+     "temp": 2.7,
      "sym": "cloudy",
      "mm": 0
     }
@@ -343,13 +343,13 @@
      "date": "2026-12-19",
      "sym": "cloudy",
      "max": 7.9,
-     "min": 5.7,
+     "min": 5.8,
      "mm": 0.7
     },
     {
      "date": "2026-12-20",
      "sym": "cloudy",
-     "max": 5.2,
+     "max": 5.4,
      "min": 4.1,
      "mm": 0.0
     },
@@ -379,12 +379,12 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Rødt støtter jaktforbud"
+   "text": "Tripletex utsatt for hackerangrep: – Svært alvorlig"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Reagerer på sponsor­debatten: – Feil å sutre"
+   "text": "Stjernesund om kjærestens skadedrama: – Jeg knakk totalt"
   },
   {
    "cat": "Vestland",
