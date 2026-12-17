@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-17T11:54:04Z",
+ "updated": "2026-12-17T13:17:34Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 4.4,
+    "temp": 5.4,
     "sym": "cloudy",
-    "wind": 1.1,
-    "dir": 115.0,
+    "wind": 1.9,
+    "dir": 96.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T13:00:00Z",
-     "temp": 5.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T14:00:00Z",
-     "temp": 5.0,
+     "temp": 5.3,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-17T15:00:00Z",
-     "temp": 4.6,
+     "temp": 4.9,
      "sym": "lightrain",
-     "mm": 0.2
+     "mm": 0.1
     },
     {
      "t": "2026-12-17T16:00:00Z",
-     "temp": 4.7,
+     "temp": 5.0,
      "sym": "lightrain",
      "mm": 0
     },
     {
      "t": "2026-12-17T17:00:00Z",
-     "temp": 4.5,
+     "temp": 4.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T18:00:00Z",
-     "temp": 4.5,
+     "temp": 5.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 4.3,
+     "temp": 4.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T20:00:00Z",
+     "temp": 4.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -59,16 +59,16 @@
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 8.2,
+     "max": 8.3,
      "min": 5.2,
-     "mm": 1.6
+     "mm": 1.5
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 6.8,
-     "min": 4.6,
-     "mm": 2.8
+     "max": 7.2,
+     "min": 4.8,
+     "mm": 2.9
     },
     {
      "date": "2026-12-20",
@@ -99,50 +99,50 @@
    "now": {
     "temp": 4.5,
     "sym": "cloudy",
-    "wind": 1.1,
-    "dir": 231.0,
+    "wind": 1.3,
+    "dir": 196.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T13:00:00Z",
-     "temp": 4.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T14:00:00Z",
-     "temp": 3.8,
+     "temp": 4.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T15:00:00Z",
-     "temp": 3.2,
-     "sym": "cloudy",
-     "mm": 0
+     "temp": 4.0,
+     "sym": "lightrain",
+     "mm": 0.2
     },
     {
      "t": "2026-12-17T16:00:00Z",
-     "temp": 3.8,
+     "temp": 4.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T17:00:00Z",
-     "temp": 4.3,
+     "temp": 3.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T18:00:00Z",
-     "temp": 4.0,
+     "temp": 4.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T19:00:00Z",
      "temp": 4.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T20:00:00Z",
+     "temp": 4.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -152,15 +152,15 @@
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 5.8,
-     "min": 4.9,
-     "mm": 2.0
+     "min": 4.7,
+     "mm": 1.9
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 5.8,
-     "min": 4.4,
-     "mm": 2.8
+     "max": 6.0,
+     "min": 5.0,
+     "mm": 2.9
     },
     {
      "date": "2026-12-20",
@@ -190,51 +190,51 @@
    "role": "",
    "now": {
     "temp": 6.7,
-    "sym": "lightrain",
-    "wind": 5.8,
-    "dir": 151.0,
-    "mm": 0.2
+    "sym": "lightrainshowers_day",
+    "wind": 6.8,
+    "dir": 154.0,
+    "mm": 0.3
    },
    "hours": [
     {
-     "t": "2026-12-17T13:00:00Z",
-     "temp": 6.7,
-     "sym": "rainshowers_day",
-     "mm": 0.5
+     "t": "2026-12-17T14:00:00Z",
+     "temp": 6.9,
+     "sym": "lightrain",
+     "mm": 0.3
     },
     {
-     "t": "2026-12-17T14:00:00Z",
-     "temp": 6.6,
+     "t": "2026-12-17T15:00:00Z",
+     "temp": 6.7,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
-     "t": "2026-12-17T15:00:00Z",
-     "temp": 6.6,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-17T16:00:00Z",
-     "temp": 6.5,
+     "temp": 6.7,
      "sym": "lightrain",
-     "mm": 0.2
+     "mm": 0.3
     },
     {
      "t": "2026-12-17T17:00:00Z",
      "temp": 6.4,
-     "sym": "cloudy",
-     "mm": 0
+     "sym": "lightrain",
+     "mm": 0.1
     },
     {
      "t": "2026-12-17T18:00:00Z",
-     "temp": 6.3,
+     "temp": 6.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": 6.4,
+     "temp": 6.6,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T20:00:00Z",
+     "temp": 6.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -244,15 +244,15 @@
      "date": "2026-12-18",
      "sym": "cloudy",
      "max": 8.3,
-     "min": 6.8,
+     "min": 7.0,
      "mm": 1.7
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 8.4,
-     "min": 7.4,
-     "mm": 4.7
+     "max": 8.6,
+     "min": 7.5,
+     "mm": 4.6
     },
     {
      "date": "2026-12-20",
@@ -283,69 +283,69 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 12.9,
-   "dir": 204.0,
-   "gust": 16.6,
+   "wind": 12.0,
+   "dir": 206.0,
+   "gust": 16.0,
    "wave": 3.7,
-   "wmax": 6.6
+   "wmax": 7.1
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 12.8,
-   "dir": 197.0,
-   "gust": 16.3,
+   "wind": 12.6,
+   "dir": 201.0,
+   "gust": 16.4,
    "wave": 3.1,
-   "wmax": 6.2
+   "wmax": 6.8
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 12.7,
-   "dir": 208.0,
-   "gust": 16.2,
-   "wave": 3.0,
-   "wmax": 5.8
+   "wind": 12.2,
+   "dir": 205.0,
+   "gust": 16.1,
+   "wave": 3.1,
+   "wmax": 6.0
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 12.4,
-   "dir": 207.0,
-   "gust": 15.9,
+   "wind": 12.1,
+   "dir": 204.0,
+   "gust": 15.7,
    "wave": 2.9,
-   "wmax": 5.6
+   "wmax": 5.7
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 12.4,
-   "dir": 206.0,
-   "gust": 16.3,
+   "wind": 12.1,
+   "dir": 200.0,
+   "gust": 15.6,
    "wave": 2.7,
-   "wmax": 5.4
+   "wmax": 5.6
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 11.5,
-   "dir": 205.0,
-   "gust": 14.4,
-   "wave": 2.1,
-   "wmax": 3.8
+   "wind": 11.8,
+   "dir": 206.0,
+   "gust": 14.8,
+   "wave": 2.2,
+   "wmax": 3.9
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 9.7,
-   "dir": 211.0,
-   "gust": 12.7,
+   "wind": 10.6,
+   "dir": 210.0,
+   "gust": 13.4,
    "wave": 2.3,
    "wmax": 4.2
   },
@@ -353,50 +353,50 @@
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 13.1,
-   "dir": 213.0,
-   "gust": 18.2,
+   "wind": 12.6,
+   "dir": 209.0,
+   "gust": 19.6,
    "wave": 4.3,
-   "wmax": 5.0
+   "wmax": 5.3
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 15.6,
-   "dir": 214.0,
-   "gust": 20.9,
-   "wave": 4.1,
-   "wmax": 4.8
+   "wind": 12.9,
+   "dir": 200.0,
+   "gust": 20.5,
+   "wave": 4.3,
+   "wmax": 5.1
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 10.3,
-   "dir": 200.0,
-   "gust": 13.9,
+   "wind": 10.6,
+   "dir": 207.0,
+   "gust": 14.3,
    "wave": 3.3,
-   "wmax": 4.2
+   "wmax": 5.2
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 6.4,
-   "dir": 175.0,
-   "gust": 8.3,
-   "wave": 3.2,
-   "wmax": 3.3
+   "wind": 6.5,
+   "dir": 167.0,
+   "gust": 8.4,
+   "wave": 3.1,
+   "wmax": 3.4
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 10.9,
-   "dir": 207.8,
+   "wind": 11.1,
+   "dir": 196.4,
    "wave": 3.9,
-   "wmax": 4.9
+   "wmax": 5.0
   }
  ],
  "news": [
@@ -413,22 +413,22 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Pusset opp utleiebolig for fem millioner"
+   "text": "Mattilsynet: Fryste tyttebær kan være årsak til norovirusutbrudd"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Trosser NFF-råd: Fortsetter å spille på «doping-granulat»"
+   "text": "FHI tror influensatoppen kan være nådd"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Erik Follestad tar pause fra «Spårtsklubben»"
+   "text": "Napoli-stjernen beklager etter håndgemeng: – Uprofesjonelt"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Avslører egen graviditetsklausul: – Det er forferdelig"
+   "text": "Spesialenheten henlegger fire saker etter påstander om at politiet ikke grep inn overfor Høiby"
   }
  ]
 }
