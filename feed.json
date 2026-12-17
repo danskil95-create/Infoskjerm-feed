@@ -1,44 +1,38 @@
 {
- "updated": "2026-12-17T13:15:29Z",
+ "updated": "2026-12-17T14:12:07Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.4,
-    "sym": "cloudy",
-    "wind": 1.9,
-    "dir": 96.0,
-    "mm": 0
+    "temp": 5.0,
+    "sym": "lightrain",
+    "wind": 1.1,
+    "dir": 64.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-17T14:00:00Z",
-     "temp": 5.3,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-17T15:00:00Z",
-     "temp": 4.9,
+     "temp": 4.7,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-17T16:00:00Z",
-     "temp": 5.0,
+     "temp": 4.7,
      "sym": "lightrain",
      "mm": 0
     },
     {
      "t": "2026-12-17T17:00:00Z",
-     "temp": 4.7,
+     "temp": 4.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-17T18:00:00Z",
-     "temp": 5.1,
+     "temp": 5.0,
      "sym": "cloudy",
      "mm": 0
     },
@@ -53,21 +47,27 @@
      "temp": 4.6,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-17T21:00:00Z",
+     "temp": 4.9,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 8.3,
-     "min": 5.2,
+     "max": 8.2,
+     "min": 5.1,
      "mm": 1.5
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 7.2,
-     "min": 4.8,
+     "max": 7.1,
+     "min": 4.7,
      "mm": 2.9
     },
     {
@@ -99,50 +99,50 @@
    "now": {
     "temp": 4.5,
     "sym": "cloudy",
-    "wind": 1.3,
-    "dir": 196.0,
+    "wind": 0.8,
+    "dir": 186.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T14:00:00Z",
-     "temp": 4.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T15:00:00Z",
-     "temp": 4.0,
+     "temp": 4.4,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-17T16:00:00Z",
-     "temp": 4.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-17T17:00:00Z",
-     "temp": 3.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-17T18:00:00Z",
-     "temp": 4.5,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-17T19:00:00Z",
      "temp": 4.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-17T17:00:00Z",
+     "temp": 3.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T18:00:00Z",
+     "temp": 4.8,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T19:00:00Z",
+     "temp": 4.7,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-17T20:00:00Z",
-     "temp": 4.6,
+     "temp": 4.9,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T21:00:00Z",
+     "temp": 4.8,
      "sym": "cloudy",
      "mm": 0
     }
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-18",
      "sym": "cloudy",
-     "max": 5.8,
-     "min": 4.7,
+     "max": 6.1,
+     "min": 4.9,
      "mm": 1.9
     },
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 6.0,
-     "min": 5.0,
+     "max": 6.2,
+     "min": 5.1,
      "mm": 2.9
     },
     {
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -0.9,
+    "temp": -0.8,
     "sym": "fog",
-    "wind": 0.6,
-    "dir": 184.0,
+    "wind": 0.5,
+    "dir": 118.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T14:00:00Z",
+     "t": "2026-12-17T15:00:00Z",
      "temp": -1.0,
      "sym": "fog",
      "mm": 0
     },
     {
-     "t": "2026-12-17T15:00:00Z",
-     "temp": -1.1,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T16:00:00Z",
-     "temp": -1.1,
+     "temp": -0.8,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T17:00:00Z",
-     "temp": -1.2,
+     "temp": -0.8,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T18:00:00Z",
-     "temp": -1.3,
+     "temp": -1.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-17T19:00:00Z",
-     "temp": -1.4,
+     "temp": -1.2,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": -1.3,
+     "temp": -1.2,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T21:00:00Z",
+     "temp": -1.1,
      "sym": "fog",
      "mm": 0
     }
@@ -243,15 +243,15 @@
     {
      "date": "2026-12-18",
      "sym": "lightrain",
-     "max": 3.5,
-     "min": -1.0,
+     "max": 3.4,
+     "min": -0.9,
      "mm": 10.2
     },
     {
      "date": "2026-12-19",
      "sym": "lightrain",
      "max": 4.3,
-     "min": 2.1,
+     "min": 2.0,
      "mm": 8.6
     },
     {
@@ -281,22 +281,16 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 2.8,
+    "temp": 2.2,
     "sym": "cloudy",
-    "wind": 0.4,
-    "dir": 111.0,
+    "wind": 0.6,
+    "dir": 138.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-17T14:00:00Z",
-     "temp": 2.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-17T15:00:00Z",
-     "temp": 1.8,
+     "temp": 1.7,
      "sym": "cloudy",
      "mm": 0
     },
@@ -326,7 +320,13 @@
     },
     {
      "t": "2026-12-17T20:00:00Z",
-     "temp": 2.1,
+     "temp": 2.0,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-17T21:00:00Z",
+     "temp": 2.2,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,7 +335,7 @@
     {
      "date": "2026-12-18",
      "sym": "partlycloudy_day",
-     "max": 7.0,
+     "max": 6.9,
      "min": 2.6,
      "mm": 1.5
     },
@@ -379,22 +379,22 @@
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Mattilsynet: Fryste tyttebær kan være årsak til norovirusutbrudd"
+   "text": "Politiet: Alvorlig ulykke i Tvedestrand"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "FHI tror influensatoppen kan være nådd"
+   "text": "Barnehagestreiken trappes opp på nyåret"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Eirik Bakke blir ny sportssjef i Sogndal"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Jørn Eggum forsøkte comeback: Trekte seg etter dramatisk Ap-møte"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Inga må planlegge kvar einaste reise for å unngå parfyme"
   }
  ]
 }
