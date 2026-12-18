@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-18T04:59:41Z",
+ "updated": "2026-12-18T05:55:09Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 8.2,
+    "temp": 8.5,
     "sym": "cloudy",
-    "wind": 2.0,
-    "dir": 135.0,
+    "wind": 1.6,
+    "dir": 140.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-18T06:00:00Z",
-     "temp": 8.5,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-18T07:00:00Z",
      "temp": 8.2,
@@ -51,6 +45,12 @@
     {
      "t": "2026-12-18T12:00:00Z",
      "temp": 8.4,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T13:00:00Z",
+     "temp": 8.0,
      "sym": "partlycloudy_day",
      "mm": 0
     }
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 6.3,
+    "temp": 6.4,
     "sym": "cloudy",
-    "wind": 4.0,
-    "dir": 169.0,
+    "wind": 5.1,
+    "dir": 164.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-18T06:00:00Z",
-     "temp": 6.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-18T07:00:00Z",
      "temp": 6.3,
@@ -143,6 +137,12 @@
     {
      "t": "2026-12-18T12:00:00Z",
      "temp": 6.2,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T13:00:00Z",
+     "temp": 5.7,
      "sym": "partlycloudy_day",
      "mm": 0
     }
@@ -189,40 +189,34 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": -0.5,
+    "temp": -0.1,
     "sym": "cloudy",
-    "wind": 0.8,
-    "dir": 335.0,
+    "wind": 0.5,
+    "dir": 104.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-18T06:00:00Z",
-     "temp": 0.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-18T07:00:00Z",
-     "temp": 0.1,
+     "temp": -0.1,
      "sym": "lightsleet",
      "mm": 0.1
     },
     {
      "t": "2026-12-18T08:00:00Z",
-     "temp": 0.5,
+     "temp": 0.4,
      "sym": "lightsleet",
      "mm": 0.1
     },
     {
      "t": "2026-12-18T09:00:00Z",
-     "temp": 1.1,
+     "temp": 1.0,
      "sym": "lightsleet",
      "mm": 0.2
     },
     {
      "t": "2026-12-18T10:00:00Z",
-     "temp": 1.6,
+     "temp": 1.4,
      "sym": "lightsleet",
      "mm": 0.4
     },
@@ -234,9 +228,15 @@
     },
     {
      "t": "2026-12-18T12:00:00Z",
-     "temp": 2.5,
+     "temp": 2.6,
      "sym": "lightrain",
      "mm": 0.3
+    },
+    {
+     "t": "2026-12-18T13:00:00Z",
+     "temp": 2.7,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 2.5,
+    "temp": 2.3,
     "sym": "cloudy",
-    "wind": 0.2,
-    "dir": 23.0,
+    "wind": 0.8,
+    "dir": 151.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-18T06:00:00Z",
-     "temp": 2.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-18T07:00:00Z",
-     "temp": 2.6,
+     "temp": 2.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T08:00:00Z",
-     "temp": 2.7,
+     "temp": 2.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-18T09:00:00Z",
-     "temp": 2.9,
+     "temp": 3.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T10:00:00Z",
-     "temp": 3.4,
+     "temp": 3.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T11:00:00Z",
-     "temp": 3.9,
+     "temp": 4.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T12:00:00Z",
-     "temp": 4.3,
+     "temp": 4.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T13:00:00Z",
+     "temp": 4.5,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,15 +335,15 @@
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 7.8,
-     "min": 5.2,
+     "max": 8.0,
+     "min": 5.4,
      "mm": 0.6
     },
     {
      "date": "2026-12-20",
      "sym": "lightrain",
      "max": 6.9,
-     "min": 3.1,
+     "min": 3.5,
      "mm": 2.3
     },
     {
@@ -374,27 +374,27 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Vestre-kritikk: – Tal han har snikra saman sjølv"
+   "text": "Mann alvorlig skadet etter arbeidsulykke i Vestby"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Theranos-gründer vil ha bedrageridom opphevet"
+   "text": "Fredag 18. desember: Dette har skjedd i natt"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Iran: Tankskip gikk på sjøminer i Hormuzstredet"
+   "text": "Mann alvorlig skadet i arbeidsulykke i Vestby"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
-   "text": "Mista mål etter fire minutt lang VAR-sjekk: – Det er uakseptabelt"
+   "text": "Kampen i det iskalde mørket"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
-   "text": "PST vil utvise mann de mener kan begå terror"
+   "text": "Dømd for ulovleg handel med freda fugleegg"
   }
  ]
 }
