@@ -1,38 +1,26 @@
 {
- "updated": "2026-12-18T09:59:51Z",
+ "updated": "2026-12-18T11:53:48Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 9.2,
-    "sym": "cloudy",
-    "wind": 2.4,
-    "dir": 136.0,
+    "temp": 9.3,
+    "sym": "partlycloudy_day",
+    "wind": 3.1,
+    "dir": 127.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-18T11:00:00Z",
-     "temp": 9.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-18T12:00:00Z",
-     "temp": 9.6,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
-    {
      "t": "2026-12-18T13:00:00Z",
-     "temp": 9.2,
+     "temp": 9.0,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-18T14:00:00Z",
-     "temp": 8.5,
+     "temp": 8.4,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -44,12 +32,24 @@
     },
     {
      "t": "2026-12-18T16:00:00Z",
-     "temp": 8.7,
+     "temp": 8.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T17:00:00Z",
+     "temp": 8.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T18:00:00Z",
+     "temp": 8.8,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-18T19:00:00Z",
      "temp": 8.6,
      "sym": "cloudy",
      "mm": 0
@@ -59,8 +59,8 @@
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 8.0,
-     "min": 5.4,
+     "max": 7.9,
+     "min": 5.3,
      "mm": 1.0
     },
     {
@@ -98,24 +98,12 @@
    "role": "Prosjektavdelingen",
    "now": {
     "temp": 6.1,
-    "sym": "cloudy",
-    "wind": 5.4,
-    "dir": 151.0,
+    "sym": "partlycloudy_day",
+    "wind": 5.6,
+    "dir": 145.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-18T11:00:00Z",
-     "temp": 6.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-18T12:00:00Z",
-     "temp": 6.1,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
     {
      "t": "2026-12-18T13:00:00Z",
      "temp": 5.7,
@@ -130,7 +118,7 @@
     },
     {
      "t": "2026-12-18T15:00:00Z",
-     "temp": 5.5,
+     "temp": 5.4,
      "sym": "cloudy",
      "mm": 0
     },
@@ -142,9 +130,21 @@
     },
     {
      "t": "2026-12-18T17:00:00Z",
-     "temp": 5.9,
+     "temp": 5.8,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-18T18:00:00Z",
+     "temp": 6.0,
+     "sym": "lightrain",
+     "mm": 0.3
+    },
+    {
+     "t": "2026-12-18T19:00:00Z",
+     "temp": 5.4,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
@@ -158,8 +158,8 @@
     {
      "date": "2026-12-20",
      "sym": "cloudy",
-     "max": 6.2,
-     "min": 4.9,
+     "max": 6.1,
+     "min": 4.8,
      "mm": 2.1
     },
     {
@@ -189,69 +189,69 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 0.9,
-    "sym": "lightsleet",
-    "wind": 0.4,
-    "dir": 26.0,
-    "mm": 0.4
+    "temp": 2.9,
+    "sym": "cloudy",
+    "wind": 2.3,
+    "dir": 149.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-18T11:00:00Z",
-     "temp": 1.5,
-     "sym": "lightsleet",
-     "mm": 0.2
-    },
-    {
-     "t": "2026-12-18T12:00:00Z",
-     "temp": 2.2,
-     "sym": "cloudy",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-18T13:00:00Z",
-     "temp": 2.4,
+     "temp": 3.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T14:00:00Z",
-     "temp": 2.7,
+     "temp": 3.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T15:00:00Z",
-     "temp": 2.7,
+     "temp": 3.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T16:00:00Z",
-     "temp": 2.6,
+     "temp": 3.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T17:00:00Z",
-     "temp": 2.6,
+     "temp": 3.0,
      "sym": "cloudy",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-18T18:00:00Z",
+     "temp": 2.7,
+     "sym": "rain",
+     "mm": 0.5
+    },
+    {
+     "t": "2026-12-18T19:00:00Z",
+     "temp": 2.5,
+     "sym": "heavyrain",
+     "mm": 1.8
     }
    ],
    "days": [
     {
      "date": "2026-12-19",
      "sym": "lightrain",
-     "max": 4.1,
-     "min": 1.3,
+     "max": 4.3,
+     "min": 1.6,
      "mm": 13.6
     },
     {
      "date": "2026-12-20",
      "sym": "lightrain",
-     "max": 3.0,
-     "min": 2.2,
+     "max": 3.1,
+     "min": 2.3,
      "mm": 7.0
     },
     {
@@ -281,62 +281,62 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 5.4,
+    "temp": 6.8,
     "sym": "cloudy",
-    "wind": 2.1,
-    "dir": 81.0,
+    "wind": 2.5,
+    "dir": 34.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-18T11:00:00Z",
-     "temp": 5.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-18T12:00:00Z",
-     "temp": 6.2,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-18T13:00:00Z",
-     "temp": 6.0,
+     "temp": 6.7,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-18T14:00:00Z",
-     "temp": 5.5,
+     "temp": 6.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-18T15:00:00Z",
-     "temp": 5.4,
+     "temp": 6.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-18T16:00:00Z",
-     "temp": 6.1,
+     "temp": 6.7,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-18T17:00:00Z",
-     "temp": 6.3,
+     "temp": 6.8,
      "sym": "lightrain",
      "mm": 0.2
+    },
+    {
+     "t": "2026-12-18T18:00:00Z",
+     "temp": 7.0,
+     "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-18T19:00:00Z",
+     "temp": 6.9,
+     "sym": "lightrain",
+     "mm": 0.3
     }
    ],
    "days": [
     {
      "date": "2026-12-19",
      "sym": "cloudy",
-     "max": 8.5,
-     "min": 6.3,
+     "max": 8.6,
+     "min": 6.5,
      "mm": 1.2
     },
     {
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Cassandra ville bli fin til 30-årsdagen"
+   "text": "EU slakter dyre særløsninger på jernbanen – nå vurderes enklere anlegg i Norge"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Trondheim Spektrum frigis av politiet – brann­årsaken fortsatt ukjent"
+   "text": "Tiësto klar for Stavernfestivalen"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "NRK om «Skimmer»-pappaen: – Voksne må la barn være barn"
+   "text": "Lanserer lokalt forslag: Vil holde reinen på Fosen"
   },
   {
    "cat": "Vestland",
