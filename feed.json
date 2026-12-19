@@ -1,26 +1,20 @@
 {
- "updated": "2026-12-19T07:07:08Z",
+ "updated": "2026-12-19T07:56:49Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 8.1,
-    "sym": "partlycloudy_night",
-    "wind": 1.7,
-    "dir": 112.0,
+    "temp": 7.4,
+    "sym": "fair_night",
+    "wind": 1.6,
+    "dir": 107.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-19T08:00:00Z",
-     "temp": 7.3,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-19T09:00:00Z",
-     "temp": 6.2,
+     "temp": 6.3,
      "sym": "fair_day",
      "mm": 0
     },
@@ -32,7 +26,7 @@
     },
     {
      "t": "2026-12-19T11:00:00Z",
-     "temp": 6.8,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
@@ -44,13 +38,19 @@
     },
     {
      "t": "2026-12-19T13:00:00Z",
-     "temp": 6.6,
+     "temp": 6.7,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-19T14:00:00Z",
-     "temp": 6.1,
+     "temp": 6.2,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-19T15:00:00Z",
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -59,7 +59,7 @@
     {
      "date": "2026-12-20",
      "sym": "rain",
-     "max": 5.3,
+     "max": 5.4,
      "min": 3.3,
      "mm": 9.3
     },
@@ -97,53 +97,53 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 5.8,
-    "sym": "partlycloudy_night",
-    "wind": 2.8,
-    "dir": 142.0,
+    "temp": 5.4,
+    "sym": "fair_night",
+    "wind": 1.0,
+    "dir": 154.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-19T08:00:00Z",
-     "temp": 5.2,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-19T09:00:00Z",
-     "temp": 4.5,
+     "temp": 4.7,
      "sym": "fair_day",
      "mm": 0
     },
     {
      "t": "2026-12-19T10:00:00Z",
-     "temp": 5.0,
+     "temp": 5.2,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-19T11:00:00Z",
-     "temp": 6.7,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T12:00:00Z",
-     "temp": 7.1,
+     "temp": 7.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T13:00:00Z",
-     "temp": 7.3,
+     "temp": 7.5,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-19T14:00:00Z",
-     "temp": 6.9,
+     "temp": 7.1,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-19T15:00:00Z",
+     "temp": 6.8,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-20",
      "sym": "lightrain",
-     "max": 6.5,
-     "min": 3.8,
+     "max": 6.6,
+     "min": 3.7,
      "mm": 5.4
     },
     {
      "date": "2026-12-21",
      "sym": "cloudy",
      "max": 4.4,
-     "min": 2.2,
+     "min": 2.3,
      "mm": 3.3
     },
     {
@@ -189,54 +189,54 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 4.3,
-    "sym": "heavyrain",
-    "wind": 2.2,
-    "dir": 98.0,
-    "mm": 1.3
+    "temp": 4.7,
+    "sym": "rain",
+    "wind": 2.8,
+    "dir": 100.0,
+    "mm": 0.8
    },
    "hours": [
     {
-     "t": "2026-12-19T08:00:00Z",
-     "temp": 4.6,
-     "sym": "rain",
-     "mm": 0.8
-    },
-    {
      "t": "2026-12-19T09:00:00Z",
-     "temp": 4.6,
+     "temp": 4.8,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-19T10:00:00Z",
-     "temp": 4.6,
+     "temp": 4.7,
      "sym": "rain",
      "mm": 0.6
     },
     {
      "t": "2026-12-19T11:00:00Z",
-     "temp": 4.3,
+     "temp": 4.4,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-19T12:00:00Z",
-     "temp": 4.2,
+     "temp": 4.3,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-19T13:00:00Z",
-     "temp": 4.2,
+     "temp": 4.3,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-19T14:00:00Z",
-     "temp": 4.0,
+     "temp": 4.1,
      "sym": "lightrain",
      "mm": 0.2
+    },
+    {
+     "t": "2026-12-19T15:00:00Z",
+     "temp": 3.9,
+     "sym": "lightrain",
+     "mm": 0.1
     }
    ],
    "days": [
@@ -244,7 +244,7 @@
      "date": "2026-12-20",
      "sym": "rain",
      "max": 3.3,
-     "min": 1.9,
+     "min": 2.0,
      "mm": 10.5
     },
     {
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 7.7,
+    "temp": 6.9,
     "sym": "lightrain",
     "wind": 1.4,
-    "dir": 42.0,
+    "dir": 44.0,
     "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-19T08:00:00Z",
-     "temp": 7.8,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-19T09:00:00Z",
-     "temp": 7.8,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T10:00:00Z",
-     "temp": 8.2,
+     "temp": 7.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T11:00:00Z",
-     "temp": 8.4,
+     "temp": 7.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T12:00:00Z",
-     "temp": 8.6,
+     "temp": 7.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T13:00:00Z",
-     "temp": 8.6,
+     "temp": 7.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T14:00:00Z",
-     "temp": 8.5,
+     "temp": 7.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-19T15:00:00Z",
+     "temp": 7.4,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,14 +335,14 @@
     {
      "date": "2026-12-20",
      "sym": "lightrain",
-     "max": 8.1,
-     "min": 5.1,
+     "max": 7.7,
+     "min": 4.6,
      "mm": 2.2
     },
     {
      "date": "2026-12-21",
      "sym": "cloudy",
-     "max": 6.0,
+     "max": 5.8,
      "min": 3.1,
      "mm": 1.0
     },
@@ -373,28 +373,13 @@
  "news": [
   {
    "cat": "Nyheter",
-   "src": "NRK",
-   "text": "Luigi Mangione dømt til over 35 års fengsel"
+   "src": "VG",
+   "text": "Skien: Mann alvorlig skadet etter arbeidsulykke"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Martin Ødegaard: – Det er fort meg som har fått flest slag i trynet"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Selvkritisk Mørk fikk trøst av kjæresten: – Oppgitt og lei meg"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Mann tiltalt for hatefulle ytringar og drapstruslar"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Fryktar for beredskapen etter ambulansekutt: – Heilt forferdeleg"
+   "text": "Solberg og Anaheim i nytt NHL-tap mot Minnesota"
   }
  ]
 }
