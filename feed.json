@@ -1,56 +1,56 @@
 {
- "updated": "2026-12-19T16:51:52Z",
+ "updated": "2026-12-19T17:43:38Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 7.2,
+    "temp": 7.0,
     "sym": "cloudy",
-    "wind": 0.9,
+    "wind": 0.5,
     "dir": 107.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-19T18:00:00Z",
-     "temp": 6.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-19T19:00:00Z",
-     "temp": 6.5,
+     "temp": 6.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T20:00:00Z",
-     "temp": 6.5,
+     "temp": 6.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T21:00:00Z",
-     "temp": 6.1,
+     "temp": 6.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T22:00:00Z",
-     "temp": 5.4,
+     "temp": 5.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-19T23:00:00Z",
-     "temp": 5.2,
+     "temp": 5.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-20T00:00:00Z",
-     "temp": 4.5,
+     "temp": 4.9,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-20T01:00:00Z",
+     "temp": 4.4,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-20",
      "sym": "rain",
-     "max": 5.2,
-     "min": 2.7,
+     "max": 5.6,
+     "min": 2.8,
      "mm": 11.9
     },
     {
      "date": "2026-12-21",
      "sym": "partlycloudy_day",
-     "max": 4.7,
-     "min": 1.9,
+     "max": 4.8,
+     "min": 2.0,
      "mm": 0.8
     },
     {
@@ -98,51 +98,51 @@
    "role": "Prosjektavdelingen",
    "now": {
     "temp": 7.2,
-    "sym": "partlycloudy_night",
-    "wind": 2.0,
-    "dir": 144.0,
+    "sym": "cloudy",
+    "wind": 1.1,
+    "dir": 146.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-19T18:00:00Z",
-     "temp": 6.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-19T19:00:00Z",
-     "temp": 6.0,
+     "temp": 6.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T20:00:00Z",
-     "temp": 6.5,
+     "temp": 7.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T21:00:00Z",
-     "temp": 6.2,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T22:00:00Z",
-     "temp": 5.3,
+     "temp": 5.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-19T23:00:00Z",
-     "temp": 4.6,
+     "temp": 5.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-20T00:00:00Z",
-     "temp": 4.2,
+     "temp": 4.6,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-20T01:00:00Z",
+     "temp": 4.3,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -151,15 +151,15 @@
     {
      "date": "2026-12-20",
      "sym": "lightrain",
-     "max": 6.3,
-     "min": 3.4,
+     "max": 6.6,
+     "min": 3.6,
      "mm": 7.4
     },
     {
      "date": "2026-12-21",
      "sym": "partlycloudy_day",
-     "max": 4.4,
-     "min": 1.5,
+     "max": 4.7,
+     "min": 1.7,
      "mm": 2.4
     },
     {
@@ -189,19 +189,13 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 4.2,
-    "sym": "cloudy",
-    "wind": 2.8,
-    "dir": 60.0,
+    "temp": 4.0,
+    "sym": "lightrain",
+    "wind": 3.1,
+    "dir": 61.0,
     "mm": 0.1
    },
    "hours": [
-    {
-     "t": "2026-12-19T18:00:00Z",
-     "temp": 4.0,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
     {
      "t": "2026-12-19T19:00:00Z",
      "temp": 3.9,
@@ -228,7 +222,7 @@
     },
     {
      "t": "2026-12-19T23:00:00Z",
-     "temp": 3.5,
+     "temp": 3.6,
      "sym": "cloudy",
      "mm": 0
     },
@@ -237,13 +231,19 @@
      "temp": 3.5,
      "sym": "cloudy",
      "mm": 0.2
+    },
+    {
+     "t": "2026-12-20T01:00:00Z",
+     "temp": 3.4,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-20",
      "sym": "lightrain",
-     "max": 3.5,
+     "max": 3.6,
      "min": 2.1,
      "mm": 6.7
     },
@@ -281,53 +281,53 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 7.1,
+    "temp": 7.3,
     "sym": "cloudy",
-    "wind": 1.6,
+    "wind": 1.4,
     "dir": 37.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-19T18:00:00Z",
-     "temp": 7.1,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-19T19:00:00Z",
-     "temp": 7.0,
+     "temp": 7.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T20:00:00Z",
-     "temp": 6.9,
+     "temp": 7.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T21:00:00Z",
-     "temp": 6.9,
+     "temp": 7.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-19T22:00:00Z",
-     "temp": 6.7,
+     "temp": 7.0,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-19T23:00:00Z",
-     "temp": 6.4,
+     "temp": 6.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-20T00:00:00Z",
-     "temp": 6.2,
+     "temp": 6.4,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-20T01:00:00Z",
+     "temp": 6.3,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -336,14 +336,14 @@
      "date": "2026-12-20",
      "sym": "lightrain",
      "max": 7.6,
-     "min": 4.9,
+     "min": 5.0,
      "mm": 2.8
     },
     {
      "date": "2026-12-21",
      "sym": "partlycloudy_day",
-     "max": 5.2,
-     "min": 2.9,
+     "max": 5.3,
+     "min": 3.2,
      "mm": 1.6
     },
     {
@@ -374,27 +374,27 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Ønsker å bygge giga-datasenter – får ikke strøm før etter 2040"
+   "text": "Kunster Odd Nerdrum (82) siktet for overgrep"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Norsk biskop utnevnt til sentralt verv i Vatikanet"
+   "text": "Nerdrums advokat: – Stor belastning for ham og familien hans"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Dårlig nyheter for juleværet – regn i vente"
+   "text": "Skaper reaksjoner: – Bisarr"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Mann pågripen i Bergen: Fryktar «tvangsgifting» i heimlandet"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Stoppar laksekutt på Vestlandet: – Gigantisk angrep på villaksen"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Mann tiltalt for hatefulle ytringar og drapstruslar"
   }
  ]
 }
