@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-20T13:05:20Z",
+ "updated": "2026-12-20T14:03:04Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 8.0,
+    "temp": 7.8,
     "sym": "cloudy",
-    "wind": 0.2,
-    "dir": 110.0,
+    "wind": 0.4,
+    "dir": 165.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-20T14:00:00Z",
-     "temp": 7.5,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 7.1,
+     "temp": 7.3,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 6.4,
+     "temp": 6.7,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-20T17:00:00Z",
-     "temp": 6.0,
+     "temp": 6.3,
      "sym": "rain",
      "mm": 0.8
     },
     {
      "t": "2026-12-20T18:00:00Z",
-     "temp": 5.7,
+     "temp": 5.9,
      "sym": "heavyrain",
      "mm": 1.2
     },
     {
      "t": "2026-12-20T19:00:00Z",
-     "temp": 5.5,
+     "temp": 5.6,
      "sym": "heavyrain",
      "mm": 1.2
     },
     {
      "t": "2026-12-20T20:00:00Z",
-     "temp": 5.3,
+     "temp": 5.5,
      "sym": "heavyrain",
      "mm": 1.6
+    },
+    {
+     "t": "2026-12-20T21:00:00Z",
+     "temp": 5.1,
+     "sym": "heavyrain",
+     "mm": 1.8
     }
    ],
    "days": [
     {
      "date": "2026-12-21",
      "sym": "partlycloudy_day",
-     "max": 4.3,
-     "min": 1.1,
+     "max": 4.4,
+     "min": 1.2,
      "mm": 4.1
     },
     {
      "date": "2026-12-22",
      "sym": "lightrain",
      "max": 6.0,
-     "min": 0.8,
+     "min": 0.9,
      "mm": 4.5
     },
     {
@@ -97,68 +97,68 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 7.0,
+    "temp": 6.9,
     "sym": "cloudy",
-    "wind": 0.9,
-    "dir": 142.0,
+    "wind": 1.1,
+    "dir": 156.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-20T14:00:00Z",
-     "temp": 7.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 6.6,
+     "temp": 6.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 6.3,
+     "temp": 6.2,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T17:00:00Z",
-     "temp": 5.8,
+     "temp": 5.7,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-20T18:00:00Z",
-     "temp": 5.1,
+     "temp": 5.0,
      "sym": "rain",
      "mm": 0.7
     },
     {
      "t": "2026-12-20T19:00:00Z",
-     "temp": 4.7,
+     "temp": 4.6,
      "sym": "rain",
      "mm": 0.9
     },
     {
      "t": "2026-12-20T20:00:00Z",
-     "temp": 4.5,
+     "temp": 4.4,
      "sym": "rain",
      "mm": 0.7
+    },
+    {
+     "t": "2026-12-20T21:00:00Z",
+     "temp": 4.3,
+     "sym": "rain",
+     "mm": 0.9
     }
    ],
    "days": [
     {
      "date": "2026-12-21",
      "sym": "fair_day",
-     "max": 4.1,
-     "min": 1.0,
+     "max": 4.0,
+     "min": 1.1,
      "mm": 5.6
     },
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 5.9,
+     "max": 5.8,
      "min": 1.8,
      "mm": 4.2
     },
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 2.6,
+    "temp": 2.5,
     "sym": "lightrain",
-    "wind": 2.1,
-    "dir": 43.0,
-    "mm": 0.3
+    "wind": 2.0,
+    "dir": 45.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-20T14:00:00Z",
-     "temp": 2.6,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 2.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-20T16:00:00Z",
-     "temp": 2.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-20T17:00:00Z",
      "temp": 2.5,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-20T16:00:00Z",
+     "temp": 2.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-20T17:00:00Z",
+     "temp": 2.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-20T18:00:00Z",
-     "temp": 2.3,
+     "temp": 2.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-20T19:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-20T20:00:00Z",
-     "temp": 2.2,
+     "temp": 2.1,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-20T21:00:00Z",
+     "temp": 2.0,
      "sym": "cloudy",
      "mm": 0
     }
@@ -243,8 +243,8 @@
     {
      "date": "2026-12-21",
      "sym": "cloudy",
-     "max": 2.2,
-     "min": 1.6,
+     "max": 2.1,
+     "min": 1.4,
      "mm": 0.0
     },
     {
@@ -283,32 +283,26 @@
    "now": {
     "temp": 7.1,
     "sym": "lightrain",
-    "wind": 1.0,
-    "dir": 41.0,
-    "mm": 0.1
+    "wind": 0.6,
+    "dir": 46.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-20T14:00:00Z",
-     "temp": 7.0,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 6.7,
+     "temp": 6.8,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 6.5,
+     "temp": 6.6,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-20T17:00:00Z",
-     "temp": 6.2,
+     "temp": 6.3,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -329,20 +323,26 @@
      "temp": 5.2,
      "sym": "rain",
      "mm": 0.5
+    },
+    {
+     "t": "2026-12-20T21:00:00Z",
+     "temp": 5.1,
+     "sym": "rain",
+     "mm": 0.4
     }
    ],
    "days": [
     {
      "date": "2026-12-21",
      "sym": "fair_day",
-     "max": 6.0,
+     "max": 6.1,
      "min": 2.5,
      "mm": 1.7
     },
     {
      "date": "2026-12-22",
      "sym": "cloudy",
-     "max": 5.7,
+     "max": 5.8,
      "min": 2.3,
      "mm": 0.0
     },
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Rykker ut til mulig dykkerulykke i Fosen"
+   "text": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Han er årets målkonge i toppligaene"
+   "text": "Cor Dekker vant igjen i dart-VM – én seier unna mulig Littler-kamp"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Ni henrettet i Jordan"
+   "text": "Braathen-festen fortsetter: Sesongens sjette seier"
   },
   {
    "cat": "Vestland",
