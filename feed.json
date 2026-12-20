@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-20T10:48:07Z",
+ "updated": "2026-12-20T11:46:33Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 7.3,
+    "temp": 8.0,
     "sym": "cloudy",
-    "wind": 0.3,
-    "dir": 147.0,
+    "wind": 0.4,
+    "dir": 130.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-20T12:00:00Z",
-     "temp": 7.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-20T13:00:00Z",
-     "temp": 7.3,
+     "temp": 7.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-20T14:00:00Z",
-     "temp": 6.9,
+     "temp": 7.4,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 6.3,
+     "temp": 6.7,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 5.9,
+     "temp": 6.3,
      "sym": "rain",
      "mm": 0.4
     },
     {
      "t": "2026-12-20T17:00:00Z",
-     "temp": 5.5,
+     "temp": 5.8,
      "sym": "rain",
      "mm": 0.8
     },
     {
      "t": "2026-12-20T18:00:00Z",
-     "temp": 5.3,
+     "temp": 5.6,
      "sym": "heavyrain",
      "mm": 1.1
+    },
+    {
+     "t": "2026-12-20T19:00:00Z",
+     "temp": 5.4,
+     "sym": "heavyrain",
+     "mm": 1.5
     }
    ],
    "days": [
     {
      "date": "2026-12-21",
      "sym": "fair_day",
-     "max": 4.3,
-     "min": 1.3,
+     "max": 4.6,
+     "min": 1.4,
      "mm": 2.5
     },
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 5.0,
-     "min": 1.1,
+     "max": 5.3,
+     "min": 1.2,
      "mm": 4.6
     },
     {
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 7.5,
+    "temp": 7.6,
     "sym": "cloudy",
-    "wind": 2.0,
-    "dir": 130.0,
+    "wind": 0.5,
+    "dir": 123.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-20T12:00:00Z",
-     "temp": 7.5,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-20T13:00:00Z",
-     "temp": 7.4,
+     "temp": 7.5,
      "sym": "cloudy",
      "mm": 0
     },
@@ -130,7 +124,7 @@
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 6.3,
+     "temp": 6.4,
      "sym": "lightrain",
      "mm": 0.2
     },
@@ -145,6 +139,12 @@
      "temp": 5.2,
      "sym": "rain",
      "mm": 0.6
+    },
+    {
+     "t": "2026-12-20T19:00:00Z",
+     "temp": 4.9,
+     "sym": "rain",
+     "mm": 0.8
     }
    ],
    "days": [
@@ -152,7 +152,7 @@
      "date": "2026-12-21",
      "sym": "fair_day",
      "max": 4.4,
-     "min": 1.4,
+     "min": 1.3,
      "mm": 4.3
     },
     {
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 3.0,
+    "temp": 2.8,
     "sym": "rain",
-    "wind": 2.3,
-    "dir": 48.0,
-    "mm": 0.7
+    "wind": 2.0,
+    "dir": 41.0,
+    "mm": 0.5
    },
    "hours": [
     {
-     "t": "2026-12-20T12:00:00Z",
-     "temp": 2.9,
-     "sym": "rain",
-     "mm": 0.5
-    },
-    {
      "t": "2026-12-20T13:00:00Z",
-     "temp": 2.9,
+     "temp": 2.8,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T14:00:00Z",
-     "temp": 2.9,
+     "temp": 2.7,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 2.8,
+     "temp": 2.7,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 2.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-20T17:00:00Z",
      "temp": 2.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-20T17:00:00Z",
+     "temp": 2.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-20T18:00:00Z",
-     "temp": 2.4,
+     "temp": 2.3,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-20T19:00:00Z",
+     "temp": 2.2,
      "sym": "fog",
      "mm": 0
     }
@@ -243,14 +243,14 @@
     {
      "date": "2026-12-21",
      "sym": "cloudy",
-     "max": 2.2,
+     "max": 2.1,
      "min": 1.7,
      "mm": 0.0
     },
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 3.5,
+     "max": 3.4,
      "min": 1.7,
      "mm": 4.6
     },
@@ -283,67 +283,67 @@
    "now": {
     "temp": 7.4,
     "sym": "lightrain",
-    "wind": 1.4,
-    "dir": 34.0,
+    "wind": 1.2,
+    "dir": 28.0,
     "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-20T12:00:00Z",
-     "temp": 7.2,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
-    {
      "t": "2026-12-20T13:00:00Z",
-     "temp": 7.0,
+     "temp": 7.3,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T14:00:00Z",
-     "temp": 6.8,
+     "temp": 7.1,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T15:00:00Z",
-     "temp": 6.5,
+     "temp": 6.8,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T16:00:00Z",
-     "temp": 6.3,
+     "temp": 6.5,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T17:00:00Z",
-     "temp": 5.9,
+     "temp": 6.2,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-20T18:00:00Z",
-     "temp": 5.5,
+     "temp": 5.7,
      "sym": "lightrain",
      "mm": 0.3
+    },
+    {
+     "t": "2026-12-20T19:00:00Z",
+     "temp": 5.6,
+     "sym": "lightrain",
+     "mm": 0.4
     }
    ],
    "days": [
     {
      "date": "2026-12-21",
      "sym": "fair_day",
-     "max": 5.8,
-     "min": 2.5,
+     "max": 6.0,
+     "min": 2.6,
      "mm": 2.1
     },
     {
      "date": "2026-12-22",
      "sym": "cloudy",
-     "max": 5.5,
-     "min": 2.5,
+     "max": 5.7,
+     "min": 2.6,
      "mm": 0.0
     },
     {
@@ -374,27 +374,27 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Kommentar: Jul i rød, hvit og blåfjell"
+   "text": "Den glatte Sherpatrappa blir kalla livsfarleg – turistinformasjonen vil ha vakter på staden"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Hevder Justin Timberlake ville klippe bort deler av dokumentaren"
+   "text": "Ni henrettet i Jordan"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Braathen i tet etter thrilleromgang – Kristoffersen sjanseløs"
+   "text": "To biler truffet av hjul fra samme lastebil på E39 i Rogaland"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Éin pågripen etter mogleg personran i Sandviken"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "To personar til sjukehus: Bil traff trafikklys og køyrde inn i bygning"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga"
   }
  ]
 }
