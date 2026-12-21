@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-21T15:05:05Z",
+ "updated": "2026-12-21T16:00:13Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 2.6,
-    "sym": "partlycloudy_night",
+    "temp": 1.9,
+    "sym": "fair_night",
     "wind": 0.9,
-    "dir": 142.0,
+    "dir": 145.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T16:00:00Z",
-     "temp": 2.3,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T17:00:00Z",
-     "temp": 1.9,
-     "sym": "fair_night",
+     "temp": 1.5,
+     "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "temp": 1.5,
-     "sym": "fair_night",
+     "temp": 1.1,
+     "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 1.5,
+     "temp": 1.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 1.4,
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T21:00:00Z",
-     "temp": 1.6,
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T22:00:00Z",
-     "temp": 1.8,
-     "sym": "cloudy",
+     "temp": 1.7,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T23:00:00Z",
+     "temp": 1.9,
+     "sym": "partlycloudy_night",
      "mm": 0
     }
    ],
@@ -59,21 +59,21 @@
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 6.6,
+     "max": 6.3,
      "min": 1.8,
-     "mm": 2.4
+     "mm": 3.1
     },
     {
      "date": "2026-12-23",
      "sym": "lightrain",
-     "max": 6.8,
-     "min": 4.8,
-     "mm": 6.2
+     "max": 5.8,
+     "min": 4.7,
+     "mm": 3.4
     },
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 5.8,
+     "max": 6.6,
      "min": 4.4,
      "mm": 8.4
     },
@@ -97,53 +97,53 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 1.0,
-    "sym": "partlycloudy_night",
-    "wind": 0.4,
-    "dir": 14.0,
+    "temp": 0.7,
+    "sym": "fair_night",
+    "wind": 0.6,
+    "dir": 310.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T16:00:00Z",
-     "temp": 0.9,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T17:00:00Z",
-     "temp": 1.0,
+     "temp": 0.7,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "temp": 1.0,
+     "temp": 0.8,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 1.1,
+     "temp": 0.9,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 1.3,
+     "temp": 1.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T21:00:00Z",
-     "temp": 1.3,
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T22:00:00Z",
-     "temp": 1.2,
+     "temp": 1.1,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T23:00:00Z",
+     "temp": 1.1,
+     "sym": "fair_night",
      "mm": 0
     }
    ],
@@ -151,21 +151,21 @@
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 5.6,
-     "min": 1.2,
-     "mm": 3.4
+     "max": 5.9,
+     "min": 1.1,
+     "mm": 3.6
     },
     {
      "date": "2026-12-23",
-     "sym": "lightrain",
-     "max": 5.7,
-     "min": 3.5,
-     "mm": 5.4
+     "sym": "rain",
+     "max": 5.6,
+     "min": 4.1,
+     "mm": 4.8
     },
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 4.6,
+     "max": 5.6,
      "min": 3.4,
      "mm": 7.3
     },
@@ -189,53 +189,53 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 2.4,
+    "temp": 2.2,
     "sym": "fog",
     "wind": 0.4,
-    "dir": 121.0,
+    "dir": 113.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T16:00:00Z",
-     "temp": 2.4,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T17:00:00Z",
-     "temp": 2.4,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-21T18:00:00Z",
      "temp": 2.2,
      "sym": "fog",
      "mm": 0
     },
     {
-     "t": "2026-12-21T19:00:00Z",
+     "t": "2026-12-21T18:00:00Z",
      "temp": 2.1,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T19:00:00Z",
+     "temp": 1.9,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 2.1,
+     "temp": 1.8,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-21T21:00:00Z",
-     "temp": 2.0,
-     "sym": "fog",
+     "temp": 1.5,
+     "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-21T22:00:00Z",
-     "temp": 1.9,
-     "sym": "fog",
+     "temp": 1.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T23:00:00Z",
+     "temp": 1.6,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -243,21 +243,21 @@
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 3.3,
-     "min": 1.9,
-     "mm": 2.2
+     "max": 3.4,
+     "min": 1.6,
+     "mm": 4.8
     },
     {
      "date": "2026-12-23",
      "sym": "rain",
-     "max": 4.0,
-     "min": 3.0,
-     "mm": 9.7
+     "max": 4.2,
+     "min": 3.1,
+     "mm": 7.7
     },
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 4.0,
+     "max": 3.6,
      "min": 1.9,
      "mm": 2.0
     },
@@ -281,51 +281,51 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 3.9,
+    "temp": 3.8,
     "sym": "fair_night",
-    "wind": 0.6,
-    "dir": 178.0,
+    "wind": 0.5,
+    "dir": 162.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T16:00:00Z",
-     "temp": 3.7,
+     "t": "2026-12-21T17:00:00Z",
+     "temp": 3.2,
      "sym": "fair_night",
      "mm": 0
     },
     {
-     "t": "2026-12-21T17:00:00Z",
-     "temp": 3.1,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T18:00:00Z",
-     "temp": 2.8,
+     "temp": 2.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 2.7,
+     "temp": 2.5,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 2.7,
+     "temp": 2.5,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T21:00:00Z",
-     "temp": 2.7,
+     "temp": 2.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T22:00:00Z",
+     "temp": 2.8,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T23:00:00Z",
      "temp": 2.8,
      "sym": "clearsky_night",
      "mm": 0
@@ -336,20 +336,20 @@
      "date": "2026-12-22",
      "sym": "cloudy",
      "max": 7.6,
-     "min": 2.1,
-     "mm": 1.4
+     "min": 2.2,
+     "mm": 0.0
     },
     {
      "date": "2026-12-23",
      "sym": "lightrain",
-     "max": 7.8,
-     "min": 5.0,
-     "mm": 3.4
+     "max": 7.2,
+     "min": 5.3,
+     "mm": 2.6
     },
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 5.4,
+     "max": 6.8,
      "min": 4.1,
      "mm": 7.0
     },
@@ -374,27 +374,27 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Britisk mann dømt til livstid i fengsel for å ha dopet ned kona som ble voldtatt av fremmede"
+   "text": "E24: Petter Stordalen vant over Skatteetaten i Høyesterett"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Dopet ned og voldtatt i 13 år: Eksmann dømmes til livstidsstraff"
+   "text": "Nye hormonregler: – Vil nok skuffe mange"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Helseminister Jan Christian Vestre har blitt far"
+   "text": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Inger (62) får hjemmetjeneste på skjerm"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
    "text": "Feil person slapp truleg inn – kan avgjere heile lista"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Kaller justisministeren inn på teppet etter at jente (16) ble lovet bort til voksen mann"
   }
  ]
 }
