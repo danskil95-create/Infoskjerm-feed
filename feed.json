@@ -1,38 +1,32 @@
 {
- "updated": "2026-12-21T05:14:11Z",
+ "updated": "2026-12-21T06:16:30Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
     "temp": 2.1,
-    "sym": "lightrain",
-    "wind": 0.5,
-    "dir": 191.0,
-    "mm": 0.2
+    "sym": "cloudy",
+    "wind": 0.8,
+    "dir": 167.0,
+    "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T06:00:00Z",
-     "temp": 2.0,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T07:00:00Z",
-     "temp": 2.0,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-21T08:00:00Z",
-     "temp": 2.0,
+     "temp": 2.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-21T09:00:00Z",
-     "temp": 1.9,
+     "temp": 2.0,
      "sym": "cloudy",
      "mm": 0
     },
@@ -53,13 +47,19 @@
      "temp": 1.7,
      "sym": "partlycloudy_day",
      "mm": 0
+    },
+    {
+     "t": "2026-12-21T13:00:00Z",
+     "temp": 1.7,
+     "sym": "partlycloudy_day",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 5.3,
+     "max": 5.4,
      "min": 0.4,
      "mm": 3.0
     },
@@ -67,7 +67,7 @@
      "date": "2026-12-23",
      "sym": "cloudy",
      "max": 6.4,
-     "min": 4.1,
+     "min": 4.2,
      "mm": 3.3
     },
     {
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 2.1,
-    "sym": "rain",
+    "temp": 2.0,
+    "sym": "lightrain",
     "wind": 0.6,
-    "dir": 29.0,
-    "mm": 0.5
+    "dir": 27.0,
+    "mm": 0.3
    },
    "hours": [
     {
-     "t": "2026-12-21T06:00:00Z",
-     "temp": 2.1,
-     "sym": "lightrain",
-     "mm": 0.3
-    },
-    {
      "t": "2026-12-21T07:00:00Z",
-     "temp": 2.0,
+     "temp": 1.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-21T08:00:00Z",
-     "temp": 1.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-21T09:00:00Z",
-     "temp": 1.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-21T10:00:00Z",
      "temp": 1.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-21T09:00:00Z",
+     "temp": 1.7,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T10:00:00Z",
+     "temp": 1.7,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-21T11:00:00Z",
-     "temp": 1.9,
+     "temp": 1.8,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-21T12:00:00Z",
-     "temp": 1.9,
+     "temp": 1.8,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T13:00:00Z",
+     "temp": 1.7,
      "sym": "partlycloudy_day",
      "mm": 0
     }
@@ -152,7 +152,7 @@
      "date": "2026-12-22",
      "sym": "lightrain",
      "max": 5.2,
-     "min": 0.8,
+     "min": 0.7,
      "mm": 3.8
     },
     {
@@ -189,51 +189,51 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 2.2,
+    "temp": 2.4,
     "sym": "fog",
     "wind": 0.5,
-    "dir": 176.0,
+    "dir": 331.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T06:00:00Z",
-     "temp": 2.3,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T07:00:00Z",
-     "temp": 2.3,
+     "temp": 2.4,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-21T08:00:00Z",
-     "temp": 2.2,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-21T09:00:00Z",
-     "temp": 2.2,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-21T10:00:00Z",
      "temp": 2.3,
      "sym": "fog",
      "mm": 0
     },
     {
+     "t": "2026-12-21T09:00:00Z",
+     "temp": 2.3,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T10:00:00Z",
+     "temp": 2.4,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
      "t": "2026-12-21T11:00:00Z",
-     "temp": 2.2,
+     "temp": 2.3,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-21T12:00:00Z",
+     "temp": 2.2,
+     "sym": "fog",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T13:00:00Z",
      "temp": 2.1,
      "sym": "fog",
      "mm": 0
@@ -281,22 +281,16 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 3.9,
+    "temp": 3.6,
     "sym": "lightrain",
-    "wind": 0.7,
-    "dir": 176.0,
+    "wind": 0.4,
+    "dir": 158.0,
     "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-21T06:00:00Z",
-     "temp": 3.8,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
-    {
      "t": "2026-12-21T07:00:00Z",
-     "temp": 3.7,
+     "temp": 3.5,
      "sym": "cloudy",
      "mm": 0
     },
@@ -314,7 +308,7 @@
     },
     {
      "t": "2026-12-21T10:00:00Z",
-     "temp": 4.0,
+     "temp": 3.9,
      "sym": "partlycloudy_day",
      "mm": 0
     },
@@ -326,7 +320,13 @@
     },
     {
      "t": "2026-12-21T12:00:00Z",
-     "temp": 4.5,
+     "temp": 4.4,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-21T13:00:00Z",
+     "temp": 4.4,
      "sym": "partlycloudy_day",
      "mm": 0
     }
@@ -336,13 +336,13 @@
      "date": "2026-12-22",
      "sym": "cloudy",
      "max": 6.0,
-     "min": 1.0,
+     "min": 0.7,
      "mm": 3.2
     },
     {
      "date": "2026-12-23",
      "sym": "lightrain",
-     "max": 7.3,
+     "max": 7.2,
      "min": 4.4,
      "mm": 3.4
     },
@@ -374,22 +374,22 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Advarer før ny skredsesong"
+   "text": "Vogntog køyrde utfor E134 Haukelivegen – vegen stengt i lang tid"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Mandag 21. desember: Dette har skjedd i natt"
+   "text": "Lance Henriksen er død"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "To isbjørner skutt på Island"
+   "text": "Løpeekspert avliver populær 180-regel"
   },
   {
    "cat": "Vestland",
    "src": "NRK Vestland",
-   "text": "Vogntog køyrde utfor E134 Haukelivegen – vegen stengt i lang tid"
+   "text": "Bombegruppa til Bergen"
   },
   {
    "cat": "Vestland",
