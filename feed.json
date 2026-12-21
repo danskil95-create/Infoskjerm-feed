@@ -1,23 +1,17 @@
 {
- "updated": "2026-12-21T16:00:13Z",
+ "updated": "2026-12-21T16:59:57Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 1.9,
-    "sym": "fair_night",
-    "wind": 0.9,
-    "dir": 145.0,
+    "temp": 1.4,
+    "sym": "clearsky_night",
+    "wind": 0.4,
+    "dir": 163.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-21T17:00:00Z",
-     "temp": 1.5,
-     "sym": "clearsky_night",
-     "mm": 0
-    },
     {
      "t": "2026-12-21T18:00:00Z",
      "temp": 1.1,
@@ -26,13 +20,13 @@
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 1.1,
+     "temp": 1.0,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 1.2,
+     "temp": 1.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -50,6 +44,12 @@
     },
     {
      "t": "2026-12-21T23:00:00Z",
+     "temp": 2.0,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-22T00:00:00Z",
      "temp": 1.9,
      "sym": "partlycloudy_night",
      "mm": 0
@@ -59,8 +59,8 @@
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 6.3,
-     "min": 1.8,
+     "max": 6.2,
+     "min": 1.9,
      "mm": 3.1
     },
     {
@@ -73,7 +73,7 @@
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 6.6,
+     "max": 6.4,
      "min": 4.4,
      "mm": 8.4
     },
@@ -99,17 +99,11 @@
    "now": {
     "temp": 0.7,
     "sym": "fair_night",
-    "wind": 0.6,
-    "dir": 310.0,
+    "wind": 0.2,
+    "dir": 307.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-21T17:00:00Z",
-     "temp": 0.7,
-     "sym": "fair_night",
-     "mm": 0
-    },
     {
      "t": "2026-12-21T18:00:00Z",
      "temp": 0.8,
@@ -118,7 +112,7 @@
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 0.9,
+     "temp": 1.0,
      "sym": "fair_night",
      "mm": 0
     },
@@ -136,13 +130,19 @@
     },
     {
      "t": "2026-12-21T22:00:00Z",
-     "temp": 1.1,
+     "temp": 1.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T23:00:00Z",
-     "temp": 1.1,
+     "temp": 1.2,
+     "sym": "fair_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-22T00:00:00Z",
+     "temp": 1.2,
      "sym": "fair_night",
      "mm": 0
     }
@@ -151,8 +151,8 @@
     {
      "date": "2026-12-22",
      "sym": "lightrain",
-     "max": 5.9,
-     "min": 1.1,
+     "max": 5.8,
+     "min": 1.2,
      "mm": 3.6
     },
     {
@@ -191,32 +191,26 @@
    "now": {
     "temp": 2.2,
     "sym": "fog",
-    "wind": 0.4,
-    "dir": 113.0,
+    "wind": 0.6,
+    "dir": 351.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T17:00:00Z",
-     "temp": 2.2,
-     "sym": "fog",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T18:00:00Z",
-     "temp": 2.1,
+     "temp": 2.0,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 1.9,
+     "temp": 1.8,
      "sym": "fog",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 1.8,
+     "temp": 1.7,
      "sym": "fog",
      "mm": 0
     },
@@ -237,6 +231,12 @@
      "temp": 1.6,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-22T00:00:00Z",
+     "temp": 1.7,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
@@ -250,7 +250,7 @@
     {
      "date": "2026-12-23",
      "sym": "rain",
-     "max": 4.2,
+     "max": 4.1,
      "min": 3.1,
      "mm": 7.7
     },
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 3.8,
+    "temp": 3.0,
     "sym": "fair_night",
-    "wind": 0.5,
-    "dir": 162.0,
+    "wind": 0.7,
+    "dir": 158.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-21T17:00:00Z",
-     "temp": 3.2,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-21T18:00:00Z",
-     "temp": 2.6,
+     "temp": 2.4,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T19:00:00Z",
-     "temp": 2.5,
+     "temp": 2.3,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T20:00:00Z",
-     "temp": 2.5,
+     "temp": 2.2,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T21:00:00Z",
-     "temp": 2.6,
+     "temp": 2.4,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T22:00:00Z",
-     "temp": 2.8,
+     "temp": 2.6,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-21T23:00:00Z",
-     "temp": 2.8,
+     "temp": 2.5,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-22T00:00:00Z",
+     "temp": 2.3,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -335,21 +335,21 @@
     {
      "date": "2026-12-22",
      "sym": "cloudy",
-     "max": 7.6,
-     "min": 2.2,
+     "max": 7.5,
+     "min": 2.1,
      "mm": 0.0
     },
     {
      "date": "2026-12-23",
      "sym": "lightrain",
      "max": 7.2,
-     "min": 5.3,
+     "min": 5.1,
      "mm": 2.6
     },
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 6.8,
+     "max": 6.9,
      "min": 4.1,
      "mm": 7.0
     },
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "E24: Petter Stordalen vant over Skatteetaten i Høyesterett"
+   "text": "– Eg skal berre liggje på koia og fyre i omnen og drikke god kaffi"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Nye hormonregler: – Vil nok skuffe mange"
+   "text": "Formel 1-yndlingen hyllet av pave og statsminister"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff"
+   "text": "Norsk hjerteflimmer-studie: – Jeg får helt gåsehud"
   },
   {
    "cat": "Vestland",
