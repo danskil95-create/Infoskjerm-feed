@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-23T10:02:51Z",
+ "updated": "2026-12-23T10:59:20Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.0,
+    "temp": 5.9,
     "sym": "lightrain",
-    "wind": 0.7,
+    "wind": 1.6,
     "dir": 130.0,
     "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-23T11:00:00Z",
-     "temp": 5.7,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-23T12:00:00Z",
-     "temp": 5.3,
+     "temp": 5.5,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-23T13:00:00Z",
-     "temp": 5.2,
+     "temp": 5.4,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-23T14:00:00Z",
-     "temp": 5.0,
+     "temp": 5.2,
      "sym": "lightrain",
      "mm": 0.4
     },
     {
      "t": "2026-12-23T15:00:00Z",
-     "temp": 5.2,
+     "temp": 5.3,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-23T16:00:00Z",
-     "temp": 5.2,
+     "temp": 5.5,
      "sym": "rain",
      "mm": 0.4
     },
     {
      "t": "2026-12-23T17:00:00Z",
-     "temp": 5.1,
+     "temp": 5.3,
      "sym": "lightrain",
      "mm": 0.4
+    },
+    {
+     "t": "2026-12-23T18:00:00Z",
+     "temp": 5.2,
+     "sym": "rain",
+     "mm": 0.5
     }
    ],
    "days": [
@@ -60,13 +60,13 @@
      "date": "2026-12-24",
      "sym": "partlycloudy_day",
      "max": 5.3,
-     "min": 3.1,
+     "min": 3.2,
      "mm": 3.2
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 7.9,
+     "max": 8.0,
      "min": 5.6,
      "mm": 7.9
     },
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 5.3,
+    "temp": 5.2,
     "sym": "lightrain",
-    "wind": 2.5,
-    "dir": 161.0,
+    "wind": 1.5,
+    "dir": 163.0,
     "mm": 0.1
    },
    "hours": [
     {
-     "t": "2026-12-23T11:00:00Z",
-     "temp": 5.1,
-     "sym": "lightrain",
-     "mm": 0.1
-    },
-    {
      "t": "2026-12-23T12:00:00Z",
-     "temp": 4.9,
+     "temp": 5.0,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -124,13 +118,13 @@
     },
     {
      "t": "2026-12-23T14:00:00Z",
-     "temp": 4.9,
+     "temp": 5.0,
      "sym": "rain",
      "mm": 0.4
     },
     {
      "t": "2026-12-23T15:00:00Z",
-     "temp": 5.0,
+     "temp": 5.1,
      "sym": "lightrain",
      "mm": 0.3
     },
@@ -145,6 +139,12 @@
      "temp": 5.8,
      "sym": "lightrain",
      "mm": 0.2
+    },
+    {
+     "t": "2026-12-23T18:00:00Z",
+     "temp": 5.9,
+     "sym": "lightrain",
+     "mm": 0.3
     }
    ],
    "days": [
@@ -189,34 +189,28 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 4.6,
+    "temp": 4.8,
     "sym": "rain",
-    "wind": 3.8,
-    "dir": 149.0,
-    "mm": 0.7
+    "wind": 3.6,
+    "dir": 156.0,
+    "mm": 0.6
    },
    "hours": [
     {
-     "t": "2026-12-23T11:00:00Z",
-     "temp": 4.7,
-     "sym": "rain",
-     "mm": 0.6
-    },
-    {
      "t": "2026-12-23T12:00:00Z",
-     "temp": 4.6,
+     "temp": 4.7,
      "sym": "rain",
      "mm": 0.5
     },
     {
      "t": "2026-12-23T13:00:00Z",
-     "temp": 4.6,
+     "temp": 4.7,
      "sym": "rain",
      "mm": 0.7
     },
     {
      "t": "2026-12-23T14:00:00Z",
-     "temp": 4.6,
+     "temp": 4.7,
      "sym": "rain",
      "mm": 0.4
     },
@@ -228,13 +222,19 @@
     },
     {
      "t": "2026-12-23T16:00:00Z",
-     "temp": 4.8,
+     "temp": 4.9,
      "sym": "rain",
      "mm": 0.6
     },
     {
      "t": "2026-12-23T17:00:00Z",
-     "temp": 4.8,
+     "temp": 4.9,
+     "sym": "heavyrain",
+     "mm": 1.1
+    },
+    {
+     "t": "2026-12-23T18:00:00Z",
+     "temp": 4.7,
      "sym": "heavyrain",
      "mm": 1.1
     }
@@ -244,13 +244,13 @@
      "date": "2026-12-24",
      "sym": "cloudy",
      "max": 4.2,
-     "min": 2.8,
+     "min": 2.9,
      "mm": 4.6
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 5.1,
+     "max": 5.2,
      "min": 2.6,
      "mm": 2.9
     },
@@ -281,69 +281,69 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 5.7,
+    "temp": 6.0,
     "sym": "cloudy",
-    "wind": 0.6,
-    "dir": 19.0,
+    "wind": 0.7,
+    "dir": 26.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T11:00:00Z",
-     "temp": 6.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-23T12:00:00Z",
-     "temp": 6.9,
+     "temp": 6.4,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-23T13:00:00Z",
-     "temp": 7.0,
+     "temp": 6.7,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T14:00:00Z",
-     "temp": 6.9,
+     "temp": 6.6,
      "sym": "lightrain",
      "mm": 0.4
     },
     {
      "t": "2026-12-23T15:00:00Z",
-     "temp": 6.6,
+     "temp": 6.3,
      "sym": "rain",
      "mm": 0.4
     },
     {
      "t": "2026-12-23T16:00:00Z",
-     "temp": 6.6,
+     "temp": 6.3,
      "sym": "lightrain",
      "mm": 0.4
     },
     {
      "t": "2026-12-23T17:00:00Z",
-     "temp": 6.8,
+     "temp": 6.5,
      "sym": "lightrain",
      "mm": 0.1
+    },
+    {
+     "t": "2026-12-23T18:00:00Z",
+     "temp": 7.0,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
     {
      "date": "2026-12-24",
      "sym": "fair_day",
-     "max": 7.6,
+     "max": 7.4,
      "min": 3.5,
      "mm": 0.8
     },
     {
      "date": "2026-12-25",
      "sym": "rain",
-     "max": 7.8,
-     "min": 5.8,
+     "max": 7.7,
+     "min": 5.5,
      "mm": 11.8
     },
     {
@@ -373,28 +373,13 @@
  "news": [
   {
    "cat": "Nyheter",
-   "src": "NRK",
-   "text": "Dansk bonde om miljøkrav: – Føles som et overgrep"
+   "src": "VG",
+   "text": "Varslet om KI-versjoner av «Snekker Andersen»: – Respektløst"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "TV 2 tapte ankesak – må utlevere skjulte opptak"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Ruud klar for Saudi-turnering: – Gjort egne vurderinger av sikkerhetssituasjonen"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Justisministeren om «smutthullet» for barneekteskap: – Ingen barn skal tvinges til å gifte seg"
-  },
-  {
-   "cat": "Vestland",
-   "src": "NRK Vestland",
-   "text": "Vogntog velta ved Vintertun i Ullensvang"
+   "text": "TV 2 tapte ankesak – anker til Høyesterett"
   }
  ]
 }
