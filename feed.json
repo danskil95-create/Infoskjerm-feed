@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:53:39Z",
+ "updated": "2026-12-23T22:53:32Z",
  "places": [
   {
    "name": "Førde",
@@ -7,49 +7,49 @@
    "now": {
     "temp": 6.5,
     "sym": "cloudy",
-    "wind": 0.8,
-    "dir": 105.0,
+    "wind": 0.4,
+    "dir": 95.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T23:00:00Z",
-     "temp": 6.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T00:00:00Z",
-     "temp": 6.2,
+     "temp": 6.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T01:00:00Z",
-     "temp": 6.0,
+     "temp": 6.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T02:00:00Z",
-     "temp": 5.7,
+     "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T03:00:00Z",
-     "temp": 5.6,
+     "temp": 5.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T04:00:00Z",
-     "temp": 5.5,
+     "temp": 5.6,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-24T05:00:00Z",
+     "temp": 5.5,
+     "sym": "lightrain",
+     "mm": 0.1
+    },
+    {
+     "t": "2026-12-24T06:00:00Z",
      "temp": 5.3,
      "sym": "lightrain",
      "mm": 0.1
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-24",
      "sym": "partlycloudy_day",
-     "max": 6.3,
-     "min": 3.5,
+     "max": 6.5,
+     "min": 3.6,
      "mm": 3.9
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
      "max": 8.5,
-     "min": 6.3,
+     "min": 6.4,
      "mm": 8.9
     },
     {
@@ -99,38 +99,32 @@
    "now": {
     "temp": 6.3,
     "sym": "cloudy",
-    "wind": 2.7,
-    "dir": 147.0,
+    "wind": 1.7,
+    "dir": 151.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T23:00:00Z",
-     "temp": 6.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T00:00:00Z",
-     "temp": 6.5,
+     "temp": 6.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T01:00:00Z",
-     "temp": 6.5,
+     "temp": 6.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T02:00:00Z",
-     "temp": 6.3,
+     "temp": 6.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T03:00:00Z",
-     "temp": 5.9,
+     "temp": 6.0,
      "sym": "cloudy",
      "mm": 0
     },
@@ -145,20 +139,26 @@
      "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-24T06:00:00Z",
+     "temp": 5.0,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-24",
      "sym": "partlycloudy_day",
-     "max": 6.5,
-     "min": 2.7,
+     "max": 6.6,
+     "min": 2.8,
      "mm": 1.7
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 7.7,
+     "max": 7.6,
      "min": 5.2,
      "mm": 12.7
     },
@@ -189,19 +189,13 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 3.9,
+    "temp": 4.0,
     "sym": "lightrain",
-    "wind": 3.1,
-    "dir": 131.0,
+    "wind": 2.8,
+    "dir": 122.0,
     "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-23T23:00:00Z",
-     "temp": 4.0,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-24T00:00:00Z",
      "temp": 4.0,
@@ -237,6 +231,12 @@
      "temp": 3.6,
      "sym": "lightrain",
      "mm": 0.4
+    },
+    {
+     "t": "2026-12-24T06:00:00Z",
+     "temp": 3.6,
+     "sym": "lightrain",
+     "mm": 0.2
     }
    ],
    "days": [
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 6.6,
+    "temp": 7.2,
     "sym": "cloudy",
     "wind": 1.2,
-    "dir": 35.0,
+    "dir": 65.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T23:00:00Z",
-     "temp": 6.8,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T00:00:00Z",
-     "temp": 7.0,
+     "temp": 7.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T01:00:00Z",
-     "temp": 6.9,
+     "temp": 7.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T02:00:00Z",
-     "temp": 6.8,
+     "temp": 7.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T03:00:00Z",
-     "temp": 6.5,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T04:00:00Z",
-     "temp": 6.2,
+     "temp": 6.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T05:00:00Z",
-     "temp": 6.1,
+     "temp": 6.5,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T06:00:00Z",
+     "temp": 6.4,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,21 +335,21 @@
     {
      "date": "2026-12-24",
      "sym": "fair_day",
-     "max": 7.0,
-     "min": 3.0,
+     "max": 7.4,
+     "min": 3.1,
      "mm": 0.0
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 7.7,
-     "min": 5.5,
+     "max": 7.8,
+     "min": 5.7,
      "mm": 5.1
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 7.8,
+     "max": 7.9,
      "min": 5.5,
      "mm": 14.4
     },
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Barn alvorlig skadd etter påkjørsel i Hallingdal"
+   "text": "Ti år med blålys og juleglede på sykehuset"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Barn på akebrett påkjørt av bil i Hallingdal"
+   "text": "Reagerer på kvinnevraking: – Herrene backer herrene"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Braathen tok annenplass – ingen norske på pallen"
+   "text": "Mindreårig gutt siktet for drapsbestilling i Oslo"
   },
   {
    "cat": "Vestland",
