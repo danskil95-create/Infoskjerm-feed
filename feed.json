@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:02:11Z",
+ "updated": "2026-12-23T17:56:58Z",
  "places": [
   {
    "name": "Førde",
@@ -7,17 +7,11 @@
    "now": {
     "temp": 6.4,
     "sym": "lightrain",
-    "wind": 1.0,
-    "dir": 78.0,
+    "wind": 1.3,
+    "dir": 87.0,
     "mm": 0.2
    },
    "hours": [
-    {
-     "t": "2026-12-23T18:00:00Z",
-     "temp": 6.4,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
     {
      "t": "2026-12-23T19:00:00Z",
      "temp": 6.1,
@@ -51,6 +45,12 @@
     {
      "t": "2026-12-24T00:00:00Z",
      "temp": 5.3,
+     "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-24T01:00:00Z",
+     "temp": 5.2,
      "sym": "lightrain",
      "mm": 0.2
     }
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 5.4,
+    "temp": 6.0,
     "sym": "lightrain",
-    "wind": 3.5,
-    "dir": 147.0,
+    "wind": 3.8,
+    "dir": 142.0,
     "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-23T18:00:00Z",
-     "temp": 5.8,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-23T19:00:00Z",
-     "temp": 5.8,
+     "temp": 5.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T20:00:00Z",
-     "temp": 5.5,
+     "temp": 5.7,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T21:00:00Z",
-     "temp": 5.7,
+     "temp": 5.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T22:00:00Z",
-     "temp": 5.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-23T23:00:00Z",
      "temp": 5.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-23T23:00:00Z",
+     "temp": 6.1,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-24T00:00:00Z",
-     "temp": 5.8,
+     "temp": 6.0,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T01:00:00Z",
+     "temp": 5.9,
      "sym": "cloudy",
      "mm": 0
     }
@@ -151,21 +151,21 @@
     {
      "date": "2026-12-24",
      "sym": "fair_day",
-     "max": 5.9,
-     "min": 2.7,
+     "max": 6.1,
+     "min": 2.6,
      "mm": 1.8
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 7.4,
+     "max": 7.5,
      "min": 4.9,
      "mm": 13.2
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
-     "max": 6.3,
+     "max": 6.4,
      "min": 3.9,
      "mm": 20.0
     },
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 4.6,
+    "temp": 4.2,
     "sym": "rain",
-    "wind": 3.5,
-    "dir": 158.0,
-    "mm": 0.9
+    "wind": 3.2,
+    "dir": 155.0,
+    "mm": 0.5
    },
    "hours": [
     {
-     "t": "2026-12-23T18:00:00Z",
-     "temp": 4.4,
-     "sym": "rain",
-     "mm": 0.5
-    },
-    {
      "t": "2026-12-23T19:00:00Z",
-     "temp": 4.3,
+     "temp": 4.1,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-23T20:00:00Z",
-     "temp": 4.2,
+     "temp": 4.0,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T21:00:00Z",
-     "temp": 4.0,
+     "temp": 3.8,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-23T22:00:00Z",
-     "temp": 4.0,
+     "temp": 3.8,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-23T23:00:00Z",
-     "temp": 4.0,
+     "temp": 3.9,
      "sym": "lightrain",
      "mm": 0.4
     },
     {
      "t": "2026-12-24T00:00:00Z",
-     "temp": 4.0,
+     "temp": 3.9,
+     "sym": "rain",
+     "mm": 0.6
+    },
+    {
+     "t": "2026-12-24T01:00:00Z",
+     "temp": 3.9,
      "sym": "rain",
      "mm": 0.6
     }
@@ -243,14 +243,14 @@
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 4.0,
+     "max": 3.9,
      "min": 2.8,
      "mm": 6.3
     },
     {
      "date": "2026-12-25",
      "sym": "fog",
-     "max": 5.0,
+     "max": 4.9,
      "min": 2.5,
      "mm": 0.5
     },
@@ -281,52 +281,52 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 6.9,
+    "temp": 6.5,
     "sym": "lightrain",
-    "wind": 0.2,
-    "dir": 24.0,
-    "mm": 0.1
+    "wind": 0.7,
+    "dir": 26.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-23T18:00:00Z",
-     "temp": 7.1,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-23T19:00:00Z",
-     "temp": 7.5,
+     "temp": 6.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T20:00:00Z",
-     "temp": 7.6,
+     "temp": 7.0,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-23T21:00:00Z",
-     "temp": 7.5,
+     "temp": 6.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T22:00:00Z",
-     "temp": 7.4,
+     "temp": 6.9,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-23T23:00:00Z",
-     "temp": 7.6,
+     "temp": 7.2,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-24T00:00:00Z",
-     "temp": 7.7,
+     "temp": 7.3,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T01:00:00Z",
+     "temp": 7.3,
      "sym": "cloudy",
      "mm": 0
     }
@@ -335,21 +335,21 @@
     {
      "date": "2026-12-24",
      "sym": "fair_day",
-     "max": 7.7,
-     "min": 3.5,
+     "max": 7.3,
+     "min": 3.2,
      "mm": 0.6
     },
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 8.1,
-     "min": 6.7,
+     "max": 7.9,
+     "min": 6.6,
      "mm": 7.5
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 7.3,
+     "max": 7.1,
      "min": 4.2,
      "mm": 11.9
     },
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Lekre juleoppskrifter fra «Kvelden før kvelden»"
+   "text": "Drone eller missil skutt ned over Finland"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Haaland overrasket med julegaver: – Det var helt sjokk"
+   "text": "Norsk 22-åring overrasket - Rassat leder slalåm i Madonna"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Supermåne på julaften: – Du skal være heldig om du ser den"
+   "text": "Minst 16 drept før våpenhvilen: – Viser sin tåpelige ondskap"
   },
   {
    "cat": "Vestland",
