@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-23T04:05:32Z",
+ "updated": "2026-12-23T05:05:30Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 6.1,
-    "sym": "cloudy",
-    "wind": 0.2,
-    "dir": 218.0,
+    "temp": 5.9,
+    "sym": "rain",
+    "wind": 0.4,
+    "dir": 155.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T05:00:00Z",
-     "temp": 5.8,
-     "sym": "rain",
-     "mm": 0
-    },
-    {
      "t": "2026-12-23T06:00:00Z",
-     "temp": 5.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
-     "t": "2026-12-23T07:00:00Z",
      "temp": 6.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
+     "t": "2026-12-23T07:00:00Z",
+     "temp": 6.3,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
      "t": "2026-12-23T08:00:00Z",
-     "temp": 5.6,
+     "temp": 5.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-23T09:00:00Z",
-     "temp": 5.6,
+     "temp": 5.9,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T10:00:00Z",
-     "temp": 5.5,
+     "temp": 5.8,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T11:00:00Z",
-     "temp": 5.8,
+     "temp": 6.1,
      "sym": "lightrain",
      "mm": 0.2
+    },
+    {
+     "t": "2026-12-23T12:00:00Z",
+     "temp": 6.0,
+     "sym": "lightrain",
+     "mm": 0.3
     }
    ],
    "days": [
@@ -66,7 +66,7 @@
     {
      "date": "2026-12-25",
      "sym": "rain",
-     "max": 8.4,
+     "max": 8.5,
      "min": 6.6,
      "mm": 16.4
     },
@@ -97,52 +97,52 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 6.7,
+    "temp": 6.2,
     "sym": "cloudy",
-    "wind": 4.0,
-    "dir": 177.0,
+    "wind": 3.6,
+    "dir": 170.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T05:00:00Z",
-     "temp": 6.3,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-23T06:00:00Z",
-     "temp": 5.7,
+     "temp": 5.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-23T07:00:00Z",
-     "temp": 5.2,
+     "temp": 5.1,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-23T08:00:00Z",
-     "temp": 5.3,
+     "temp": 5.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-23T09:00:00Z",
-     "temp": 5.4,
+     "temp": 5.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-23T10:00:00Z",
-     "temp": 5.4,
+     "temp": 5.3,
      "sym": "lightrain",
      "mm": 0.2
     },
     {
      "t": "2026-12-23T11:00:00Z",
-     "temp": 5.3,
+     "temp": 5.2,
+     "sym": "lightrain",
+     "mm": 0.2
+    },
+    {
+     "t": "2026-12-23T12:00:00Z",
+     "temp": 4.8,
      "sym": "lightrain",
      "mm": 0.2
     }
@@ -151,8 +151,8 @@
     {
      "date": "2026-12-24",
      "sym": "partlycloudy_day",
-     "max": 5.8,
-     "min": 3.1,
+     "max": 5.7,
+     "min": 2.9,
      "mm": 2.0
     },
     {
@@ -189,22 +189,16 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 4.1,
+    "temp": 4.2,
     "sym": "lightrain",
-    "wind": 3.4,
-    "dir": 154.0,
-    "mm": 0.3
+    "wind": 3.3,
+    "dir": 156.0,
+    "mm": 0.2
    },
    "hours": [
     {
-     "t": "2026-12-23T05:00:00Z",
-     "temp": 4.1,
-     "sym": "lightrain",
-     "mm": 0.2
-    },
-    {
      "t": "2026-12-23T06:00:00Z",
-     "temp": 4.3,
+     "temp": 4.4,
      "sym": "lightrain",
      "mm": 0.2
     },
@@ -216,13 +210,13 @@
     },
     {
      "t": "2026-12-23T08:00:00Z",
-     "temp": 4.2,
+     "temp": 4.3,
      "sym": "lightrain",
      "mm": 0.3
     },
     {
      "t": "2026-12-23T09:00:00Z",
-     "temp": 4.3,
+     "temp": 4.4,
      "sym": "rain",
      "mm": 0.5
     },
@@ -234,24 +228,30 @@
     },
     {
      "t": "2026-12-23T11:00:00Z",
-     "temp": 4.4,
+     "temp": 4.5,
      "sym": "rain",
      "mm": 0.7
+    },
+    {
+     "t": "2026-12-23T12:00:00Z",
+     "temp": 4.4,
+     "sym": "rain",
+     "mm": 0.8
     }
    ],
    "days": [
     {
      "date": "2026-12-24",
      "sym": "cloudy",
-     "max": 4.0,
+     "max": 3.9,
      "min": 2.2,
      "mm": 3.8
     },
     {
      "date": "2026-12-25",
      "sym": "cloudy",
-     "max": 4.7,
-     "min": 2.4,
+     "max": 4.8,
+     "min": 2.5,
      "mm": 1.9
     },
     {
@@ -281,62 +281,62 @@
    "name": "Øvre Årdal",
    "role": "",
    "now": {
-    "temp": 5.0,
-    "sym": "partlycloudy_night",
+    "temp": 4.3,
+    "sym": "cloudy",
     "wind": 0.4,
-    "dir": 0,
+    "dir": 11.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-23T05:00:00Z",
-     "temp": 4.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-23T06:00:00Z",
-     "temp": 4.9,
+     "temp": 4.5,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-23T07:00:00Z",
-     "temp": 5.0,
+     "temp": 4.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-23T08:00:00Z",
-     "temp": 5.0,
+     "temp": 4.5,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-23T09:00:00Z",
-     "temp": 4.9,
+     "temp": 4.6,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-23T10:00:00Z",
-     "temp": 5.6,
+     "temp": 5.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-23T11:00:00Z",
-     "temp": 6.5,
+     "temp": 6.2,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-23T12:00:00Z",
+     "temp": 6.6,
+     "sym": "lightrain",
+     "mm": 0.1
     }
    ],
    "days": [
     {
      "date": "2026-12-24",
      "sym": "partlycloudy_day",
-     "max": 7.6,
-     "min": 3.5,
+     "max": 7.5,
+     "min": 3.4,
      "mm": 0.0
     },
     {
@@ -373,13 +373,28 @@
  "news": [
   {
    "cat": "Nyheter",
-   "src": "VG",
-   "text": "Hus overtent i Sarpsborg"
+   "src": "NRK",
+   "text": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "50 Cent benådet etter gamle narkotikadommer"
+   "text": "Svenskene reagerer på Kollen-grep: – Fysj"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Hus overtent i Sarpsborg"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "To til sjukehus etter frontkollisjon"
+  },
+  {
+   "cat": "Vestland",
+   "src": "NRK Vestland",
+   "text": "Marius (45) skal få fart på Sogndal-toget"
   }
  ]
 }
