@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-24T13:19:13Z",
+ "updated": "2026-12-24T14:13:37Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 6.0,
-    "sym": "partlycloudy_day",
-    "wind": 0.5,
-    "dir": 146.0,
+    "temp": 5.8,
+    "sym": "partlycloudy_night",
+    "wind": 0.3,
+    "dir": 186.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T14:00:00Z",
+     "t": "2026-12-24T15:00:00Z",
      "temp": 5.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
-     "t": "2026-12-24T15:00:00Z",
-     "temp": 5.4,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 5.1,
+     "temp": 5.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 4.5,
+     "temp": 4.8,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 4.0,
+     "temp": 4.2,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 3.8,
+     "temp": 4.0,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T20:00:00Z",
-     "temp": 4.2,
+     "temp": 4.3,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T21:00:00Z",
+     "temp": 4.7,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -59,15 +59,15 @@
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 8.2,
-     "min": 6.1,
+     "max": 8.3,
+     "min": 6.2,
      "mm": 12.3
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
      "max": 8.8,
-     "min": 7.1,
+     "min": 7.2,
      "mm": 19.8
     },
     {
@@ -97,22 +97,16 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 4.7,
-    "sym": "partlycloudy_day",
-    "wind": 0.4,
-    "dir": 320.0,
+    "temp": 4.3,
+    "sym": "fair_night",
+    "wind": 0.5,
+    "dir": 313.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T14:00:00Z",
-     "temp": 4.3,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 3.9,
+     "temp": 3.8,
      "sym": "partlycloudy_night",
      "mm": 0
     },
@@ -142,7 +136,13 @@
     },
     {
      "t": "2026-12-24T20:00:00Z",
-     "temp": 3.6,
+     "temp": 3.5,
+     "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T21:00:00Z",
+     "temp": 3.8,
      "sym": "partlycloudy_night",
      "mm": 0
     }
@@ -189,69 +189,69 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": 7.5,
+    "temp": 6.9,
     "sym": "cloudy",
-    "wind": 3.7,
-    "dir": 140.0,
+    "wind": 3.8,
+    "dir": 143.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T14:00:00Z",
-     "temp": 7.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 7.4,
+     "temp": 6.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 7.6,
-     "sym": "cloudy",
+     "temp": 7.1,
+     "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 7.4,
+     "temp": 7.0,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 7.3,
+     "temp": 7.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 7.3,
+     "temp": 7.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T20:00:00Z",
-     "temp": 7.6,
+     "temp": 7.4,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-24T21:00:00Z",
+     "temp": 7.5,
+     "sym": "rain",
+     "mm": 0.4
     }
    ],
    "days": [
     {
      "date": "2026-12-25",
      "sym": "cloudy",
-     "max": 8.9,
-     "min": 7.3,
+     "max": 8.8,
+     "min": 7.1,
      "mm": 6.6
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 9.4,
-     "min": 8.1,
+     "max": 9.3,
+     "min": 7.9,
      "mm": 11.4
     },
     {
@@ -283,9 +283,9 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 5.6,
-   "dir": 205.0,
-   "gust": 7.1,
+   "wind": 6.2,
+   "dir": 206.0,
+   "gust": 7.8,
    "wave": 4.2,
    "wmax": 4.6
   },
@@ -293,9 +293,9 @@
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 5.4,
-   "dir": 219.0,
-   "gust": 6.7,
+   "wind": 5.9,
+   "dir": 208.0,
+   "gust": 7.4,
    "wave": 3.3,
    "wmax": 3.9
   },
@@ -303,99 +303,99 @@
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 4.7,
-   "dir": 247.0,
-   "gust": 7.7,
-   "wave": 3.1,
-   "wmax": 3.1
+   "wind": 5.8,
+   "dir": 223.0,
+   "gust": 7.0,
+   "wave": 3.0,
+   "wmax": 3.0
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 6.6,
-   "dir": 241.0,
-   "gust": 8.1,
-   "wave": 3.0,
-   "wmax": 3.0
+   "wind": 5.8,
+   "dir": 230.0,
+   "gust": 8.0,
+   "wave": 2.8,
+   "wmax": 2.8
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 7.2,
-   "dir": 242.0,
-   "gust": 8.9,
-   "wave": 2.6,
-   "wmax": 2.6
+   "wind": 6.5,
+   "dir": 223.0,
+   "gust": 8.8,
+   "wave": 2.4,
+   "wmax": 2.4
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 6.1,
-   "dir": 244.0,
-   "gust": 8.2,
-   "wave": 2.5,
-   "wmax": 2.5
+   "wind": 4.3,
+   "dir": 219.0,
+   "gust": 7.3,
+   "wave": 2.4,
+   "wmax": 2.4
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 7.9,
-   "dir": 276.0,
-   "gust": 12.7,
-   "wave": 3.0,
-   "wmax": 3.0
+   "wind": 7.2,
+   "dir": 266.0,
+   "gust": 9.6,
+   "wave": 2.9,
+   "wmax": 2.9
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 9.8,
-   "dir": 207.0,
-   "gust": 12.8,
-   "wave": 3.2,
+   "wind": 9.1,
+   "dir": 197.0,
+   "gust": 12.2,
+   "wave": 3.4,
    "wmax": 5.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 9.2,
-   "dir": 184.0,
-   "gust": 11.3,
-   "wave": 2.9,
+   "wind": 10.4,
+   "dir": 193.0,
+   "gust": 12.8,
+   "wave": 3.1,
    "wmax": 5.1
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 9.2,
-   "dir": 185.0,
-   "gust": 12.3,
-   "wave": 2.9,
+   "wind": 7.2,
+   "dir": 182.0,
+   "gust": 11.3,
+   "wave": 3.0,
    "wmax": 5.5
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 11.8,
-   "dir": 110.0,
-   "gust": 17.5,
-   "wave": 2.8,
+   "wind": 11.7,
+   "dir": 122.0,
+   "gust": 15.8,
+   "wave": 2.7,
    "wmax": 2.8
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 12.5,
-   "dir": 158.8,
-   "wave": 6.2,
+   "wind": 14.6,
+   "dir": 155.4,
+   "wave": 6.0,
    "wmax": 7.0
   }
  ],
