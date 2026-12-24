@@ -1,32 +1,26 @@
 {
- "updated": "2026-12-24T05:08:56Z",
+ "updated": "2026-12-24T06:03:10Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 6.4,
+    "temp": 6.1,
     "sym": "cloudy",
-    "wind": 0.1,
-    "dir": 110.0,
+    "wind": 0.2,
+    "dir": 135.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T06:00:00Z",
-     "temp": 6.4,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T07:00:00Z",
-     "temp": 6.1,
+     "temp": 5.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T08:00:00Z",
-     "temp": 5.8,
+     "temp": 5.7,
      "sym": "cloudy",
      "mm": 0
     },
@@ -44,14 +38,20 @@
     },
     {
      "t": "2026-12-24T11:00:00Z",
-     "temp": 4.9,
+     "temp": 5.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T12:00:00Z",
-     "temp": 4.9,
+     "temp": 5.0,
      "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T13:00:00Z",
+     "temp": 4.7,
+     "sym": "partlycloudy_day",
      "mm": 0
     }
    ],
@@ -59,14 +59,14 @@
     {
      "date": "2026-12-25",
      "sym": "lightrainshowers_day",
-     "max": 8.4,
-     "min": 5.2,
+     "max": 8.3,
+     "min": 5.1,
      "mm": 9.8
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 8.6,
+     "max": 8.5,
      "min": 5.6,
      "mm": 15.7
     },
@@ -97,19 +97,13 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 5.8,
+    "temp": 5.7,
     "sym": "cloudy",
     "wind": 0.8,
-    "dir": 154.0,
+    "dir": 168.0,
     "mm": 0
    },
    "hours": [
-    {
-     "t": "2026-12-24T06:00:00Z",
-     "temp": 5.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
     {
      "t": "2026-12-24T07:00:00Z",
      "temp": 5.6,
@@ -145,6 +139,12 @@
      "temp": 4.7,
      "sym": "partlycloudy_day",
      "mm": 0
+    },
+    {
+     "t": "2026-12-24T13:00:00Z",
+     "temp": 4.5,
+     "sym": "partlycloudy_day",
+     "mm": 0
     }
    ],
    "days": [
@@ -152,7 +152,7 @@
      "date": "2026-12-25",
      "sym": "lightrain",
      "max": 7.3,
-     "min": 4.6,
+     "min": 4.5,
      "mm": 13.4
     },
     {
@@ -191,38 +191,32 @@
    "now": {
     "temp": 6.7,
     "sym": "rain",
-    "wind": 4.6,
-    "dir": 139.0,
-    "mm": 0.5
+    "wind": 4.8,
+    "dir": 136.0,
+    "mm": 1.0
    },
    "hours": [
     {
-     "t": "2026-12-24T06:00:00Z",
-     "temp": 6.8,
-     "sym": "rain",
-     "mm": 1.0
-    },
-    {
      "t": "2026-12-24T07:00:00Z",
-     "temp": 6.8,
+     "temp": 6.6,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-24T08:00:00Z",
-     "temp": 7.0,
+     "temp": 6.9,
      "sym": "lightrain",
      "mm": 0.1
     },
     {
      "t": "2026-12-24T09:00:00Z",
-     "temp": 7.1,
+     "temp": 7.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T10:00:00Z",
-     "temp": 7.2,
+     "temp": 7.1,
      "sym": "cloudy",
      "mm": 0
     },
@@ -237,6 +231,12 @@
      "temp": 7.4,
      "sym": "cloudy",
      "mm": 0
+    },
+    {
+     "t": "2026-12-24T13:00:00Z",
+     "temp": 7.2,
+     "sym": "cloudy",
+     "mm": 0
     }
    ],
    "days": [
@@ -244,13 +244,13 @@
      "date": "2026-12-25",
      "sym": "lightrain",
      "max": 8.7,
-     "min": 7.2,
+     "min": 7.1,
      "mm": 7.8
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 9.6,
+     "max": 9.5,
      "min": 7.4,
      "mm": 10.2
     },
@@ -283,39 +283,39 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 6.0,
-   "dir": 274.0,
-   "gust": 10.3,
-   "wave": 2.7,
+   "wind": 7.2,
+   "dir": 295.0,
+   "gust": 9.0,
+   "wave": 2.9,
    "wmax": 4.6
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 5.3,
-   "dir": 291.0,
-   "gust": 6.9,
-   "wave": 2.4,
+   "wind": 4.9,
+   "dir": 287.0,
+   "gust": 6.5,
+   "wave": 2.5,
    "wmax": 3.9
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 11.3,
-   "dir": 286.0,
-   "gust": 14.1,
-   "wave": 3.6,
+   "wind": 11.9,
+   "dir": 292.0,
+   "gust": 15.0,
+   "wave": 3.8,
    "wmax": 3.8
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 12.7,
-   "dir": 290.0,
-   "gust": 15.9,
+   "wind": 12.6,
+   "dir": 296.0,
+   "gust": 16.1,
    "wave": 4.0,
    "wmax": 4.0
   },
@@ -323,29 +323,29 @@
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 15.2,
-   "dir": 292.0,
-   "gust": 19.8,
-   "wave": 4.3,
-   "wmax": 4.3
+   "wind": 13.4,
+   "dir": 293.0,
+   "gust": 19.4,
+   "wave": 4.2,
+   "wmax": 4.2
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 12.0,
-   "dir": 286.0,
-   "gust": 15.0,
-   "wave": 3.3,
+   "wind": 10.9,
+   "dir": 284.0,
+   "gust": 14.8,
+   "wave": 3.4,
    "wmax": 3.4
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 11.3,
-   "dir": 284.0,
-   "gust": 14.5,
+   "wind": 12.3,
+   "dir": 277.0,
+   "gust": 15.4,
    "wave": 3.5,
    "wmax": 3.8
   },
@@ -353,39 +353,39 @@
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 9.6,
-   "dir": 189.0,
-   "gust": 12.2,
-   "wave": 2.9,
+   "wind": 8.8,
+   "dir": 195.0,
+   "gust": 11.9,
+   "wave": 2.8,
    "wmax": 5.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 6.6,
-   "dir": 152.0,
-   "gust": 8.2,
-   "wave": 2.5,
+   "wind": 8.1,
+   "dir": 155.0,
+   "gust": 10.1,
+   "wave": 2.6,
    "wmax": 5.0
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 8.6,
+   "wind": 8.4,
    "dir": 142.0,
    "gust": 10.8,
-   "wave": 2.4,
+   "wave": 2.5,
    "wmax": 5.5
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 12.5,
-   "dir": 103.0,
-   "gust": 16.2,
+   "wind": 12.7,
+   "dir": 105.0,
+   "gust": 17.0,
    "wave": 3.1,
    "wmax": 3.1
   },
@@ -393,9 +393,9 @@
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 11.8,
-   "dir": 271.4,
-   "wave": 7.4,
+   "wind": 10.1,
+   "dir": 268.3,
+   "wave": 7.5,
    "wmax": 7.5
   }
  ],
