@@ -1,33 +1,27 @@
 {
- "updated": "2026-12-24T11:57:40Z",
+ "updated": "2026-12-24T13:19:13Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": 5.9,
-    "sym": "cloudy",
+    "temp": 6.0,
+    "sym": "partlycloudy_day",
     "wind": 0.5,
-    "dir": 150.0,
+    "dir": 146.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T13:00:00Z",
-     "temp": 5.8,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T14:00:00Z",
-     "temp": 5.7,
+     "temp": 5.6,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 5.3,
-     "sym": "cloudy",
+     "temp": 5.4,
+     "sym": "partlycloudy_night",
      "mm": 0
     },
     {
@@ -38,20 +32,26 @@
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 4.1,
-     "sym": "fair_night",
+     "temp": 4.5,
+     "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 3.4,
+     "temp": 4.0,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 3.5,
+     "temp": 3.8,
      "sym": "fair_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T20:00:00Z",
+     "temp": 4.2,
+     "sym": "partlycloudy_night",
      "mm": 0
     }
    ],
@@ -59,16 +59,16 @@
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 8.0,
+     "max": 8.2,
      "min": 6.1,
-     "mm": 12.5
+     "mm": 12.3
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
-     "max": 8.7,
-     "min": 6.9,
-     "mm": 20.0
+     "max": 8.8,
+     "min": 7.1,
+     "mm": 19.8
     },
     {
      "date": "2026-12-27",
@@ -97,40 +97,34 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": 4.8,
+    "temp": 4.7,
     "sym": "partlycloudy_day",
-    "wind": 0.2,
-    "dir": 305.0,
+    "wind": 0.4,
+    "dir": 320.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T13:00:00Z",
-     "temp": 4.6,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T14:00:00Z",
-     "temp": 4.2,
+     "temp": 4.3,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 3.7,
+     "temp": 3.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 3.7,
+     "temp": 4.0,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 3.5,
+     "temp": 3.7,
      "sym": "fair_night",
      "mm": 0
     },
@@ -145,21 +139,27 @@
      "temp": 3.3,
      "sym": "clearsky_night",
      "mm": 0
+    },
+    {
+     "t": "2026-12-24T20:00:00Z",
+     "temp": 3.6,
+     "sym": "partlycloudy_night",
+     "mm": 0
     }
    ],
    "days": [
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 7.2,
-     "min": 4.6,
-     "mm": 15.3
+     "max": 7.4,
+     "min": 4.4,
+     "mm": 15.4
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
      "max": 7.2,
-     "min": 4.6,
+     "min": 4.7,
      "mm": 22.9
     },
     {
@@ -191,26 +191,20 @@
    "now": {
     "temp": 7.5,
     "sym": "cloudy",
-    "wind": 3.9,
-    "dir": 134.0,
+    "wind": 3.7,
+    "dir": 140.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T13:00:00Z",
-     "temp": 7.6,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T14:00:00Z",
-     "temp": 7.6,
+     "temp": 7.4,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 7.6,
+     "temp": 7.4,
      "sym": "cloudy",
      "mm": 0
     },
@@ -228,13 +222,19 @@
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 7.1,
+     "temp": 7.3,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 7.1,
+     "temp": 7.3,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T20:00:00Z",
+     "temp": 7.6,
      "sym": "cloudy",
      "mm": 0
     }
@@ -244,15 +244,15 @@
      "date": "2026-12-25",
      "sym": "cloudy",
      "max": 8.9,
-     "min": 7.2,
-     "mm": 6.4
+     "min": 7.3,
+     "mm": 6.6
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 9.5,
+     "max": 9.4,
      "min": 8.1,
-     "mm": 11.3
+     "mm": 11.4
     },
     {
      "date": "2026-12-27",
@@ -283,9 +283,9 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 4.2,
-   "dir": 214.0,
-   "gust": 5.5,
+   "wind": 5.6,
+   "dir": 205.0,
+   "gust": 7.1,
    "wave": 4.2,
    "wmax": 4.6
   },
@@ -293,110 +293,110 @@
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 3.6,
-   "dir": 222.0,
-   "gust": 4.6,
-   "wave": 3.2,
+   "wind": 5.4,
+   "dir": 219.0,
+   "gust": 6.7,
+   "wave": 3.3,
    "wmax": 3.9
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 6.1,
-   "dir": 263.0,
-   "gust": 8.9,
-   "wave": 3.3,
-   "wmax": 3.3
+   "wind": 4.7,
+   "dir": 247.0,
+   "gust": 7.7,
+   "wave": 3.1,
+   "wmax": 3.1
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 6.5,
-   "dir": 253.0,
-   "gust": 8.0,
-   "wave": 3.1,
-   "wmax": 3.1
+   "wind": 6.6,
+   "dir": 241.0,
+   "gust": 8.1,
+   "wave": 3.0,
+   "wmax": 3.0
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 6.0,
-   "dir": 246.0,
-   "gust": 8.6,
-   "wave": 2.7,
-   "wmax": 2.7
+   "wind": 7.2,
+   "dir": 242.0,
+   "gust": 8.9,
+   "wave": 2.6,
+   "wmax": 2.6
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 6.2,
-   "dir": 254.0,
-   "gust": 9.0,
-   "wave": 2.7,
-   "wmax": 2.7
+   "wind": 6.1,
+   "dir": 244.0,
+   "gust": 8.2,
+   "wave": 2.5,
+   "wmax": 2.5
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 9.2,
+   "wind": 7.9,
    "dir": 276.0,
-   "gust": 11.3,
-   "wave": 3.1,
-   "wmax": 3.1
+   "gust": 12.7,
+   "wave": 3.0,
+   "wmax": 3.0
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 10.5,
-   "dir": 202.0,
-   "gust": 13.2,
-   "wave": 3.0,
-   "wmax": 5.0
+   "wind": 9.8,
+   "dir": 207.0,
+   "gust": 12.8,
+   "wave": 3.2,
+   "wmax": 5.1
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
    "wind": 9.2,
-   "dir": 187.0,
-   "gust": 12.1,
+   "dir": 184.0,
+   "gust": 11.3,
    "wave": 2.9,
-   "wmax": 5.0
+   "wmax": 5.1
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 8.7,
-   "dir": 183.0,
-   "gust": 10.6,
-   "wave": 2.7,
+   "wind": 9.2,
+   "dir": 185.0,
+   "gust": 12.3,
+   "wave": 2.9,
    "wmax": 5.5
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 11.7,
-   "dir": 118.0,
-   "gust": 15.0,
-   "wave": 2.7,
+   "wind": 11.8,
+   "dir": 110.0,
+   "gust": 17.5,
+   "wave": 2.8,
    "wmax": 2.8
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 9.4,
-   "dir": 166.7,
-   "wave": 6.4,
-   "wmax": 7.1
+   "wind": 12.5,
+   "dir": 158.8,
+   "wave": 6.2,
+   "wmax": 7.0
   }
  ],
  "news": [
@@ -406,29 +406,29 @@
    "text": "Oljeprisen opp 10 dollar på én uke"
   },
   {
-   "cat": "Energi",
-   "src": "E24",
-   "text": "Gassdrevne datasentre: – Interessant løsning"
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Jul med Strömstads «Elvis»: – Mamma var norsk"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Meta må stanse salget av smart­briller i Nederland"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Tottenham-stjerne kom på kant med ledelsen – solgt til Tyrkia"
+  },
+  {
+   "cat": "Nyheter",
+   "src": "VG",
+   "text": "Downdetector: Spotify hadde problemer"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
    "text": "Fifa-bråket: Uavhengig aktør varsler gransking – starter på nyåret"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Han startet Sp-opprøret: – Helt nødvendig at Vedum trakk seg"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Slovenia dropper neste års Eurovision"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "«Skimmer»-flørten engasjerer: – Vi var veldig spente"
   }
  ]
 }
