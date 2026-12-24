@@ -1,50 +1,44 @@
 {
- "updated": "2026-12-24T16:00:04Z",
+ "updated": "2026-12-24T17:00:26Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.8,
-    "sym": "partlycloudy_night",
-    "wind": 1.3,
-    "dir": 107.0,
+    "temp": 4.4,
+    "sym": "fair_night",
+    "wind": 0.7,
+    "dir": 136.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T17:00:00Z",
-     "temp": 4.8,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 4.4,
+     "temp": 4.0,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 4.3,
+     "temp": 3.9,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T20:00:00Z",
-     "temp": 4.7,
+     "temp": 4.4,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T21:00:00Z",
-     "temp": 5.1,
+     "temp": 5.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T22:00:00Z",
-     "temp": 6.1,
+     "temp": 5.9,
      "sym": "rain",
      "mm": 0.4
     },
@@ -53,21 +47,27 @@
      "temp": 6.4,
      "sym": "rain",
      "mm": 0.7
+    },
+    {
+     "t": "2026-12-25T00:00:00Z",
+     "temp": 6.7,
+     "sym": "rain",
+     "mm": 0.8
     }
    ],
    "days": [
     {
      "date": "2026-12-25",
      "sym": "rain",
-     "max": 8.7,
-     "min": 6.4,
+     "max": 8.6,
+     "min": 6.3,
      "mm": 16.1
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
      "max": 8.7,
-     "min": 5.6,
+     "min": 5.5,
      "mm": 18.5
     },
     {
@@ -97,28 +97,22 @@
    "name": "Skei",
    "role": "Prosjektavdelingen",
    "now": {
-    "temp": 4.1,
-    "sym": "partlycloudy_night",
-    "wind": 0.5,
-    "dir": 92.0,
+    "temp": 3.6,
+    "sym": "fair_night",
+    "wind": 0.2,
+    "dir": 151.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T17:00:00Z",
-     "temp": 3.7,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 3.5,
+     "temp": 3.4,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 3.5,
+     "temp": 3.4,
      "sym": "fair_night",
      "mm": 0
     },
@@ -130,21 +124,27 @@
     },
     {
      "t": "2026-12-24T21:00:00Z",
-     "temp": 4.2,
+     "temp": 4.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T22:00:00Z",
-     "temp": 4.9,
+     "temp": 4.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T23:00:00Z",
-     "temp": 5.9,
+     "temp": 5.8,
      "sym": "rain",
      "mm": 0.5
+    },
+    {
+     "t": "2026-12-25T00:00:00Z",
+     "temp": 5.8,
+     "sym": "rain",
+     "mm": 0.7
     }
    ],
    "days": [
@@ -159,7 +159,7 @@
      "date": "2026-12-26",
      "sym": "heavyrain",
      "max": 7.2,
-     "min": 4.4,
+     "min": 4.3,
      "mm": 19.0
     },
     {
@@ -189,22 +189,16 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 3.8,
+    "temp": 3.6,
     "sym": "cloudy",
     "wind": 1.7,
-    "dir": 36.0,
+    "dir": 34.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T17:00:00Z",
-     "temp": 3.7,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 3.5,
+     "temp": 3.4,
      "sym": "cloudy",
      "mm": 0
     },
@@ -216,7 +210,7 @@
     },
     {
      "t": "2026-12-24T20:00:00Z",
-     "temp": 3.4,
+     "temp": 3.3,
      "sym": "cloudy",
      "mm": 0
     },
@@ -228,13 +222,19 @@
     },
     {
      "t": "2026-12-24T22:00:00Z",
-     "temp": 3.3,
+     "temp": 3.2,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T23:00:00Z",
-     "temp": 3.3,
+     "temp": 3.2,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-25T00:00:00Z",
+     "temp": 3.1,
      "sym": "cloudy",
      "mm": 0
     }
@@ -244,13 +244,13 @@
      "date": "2026-12-25",
      "sym": "lightrain",
      "max": 5.5,
-     "min": 3.1,
+     "min": 3.0,
      "mm": 2.0
     },
     {
      "date": "2026-12-26",
      "sym": "lightrain",
-     "max": 6.8,
+     "max": 6.7,
      "min": 5.0,
      "mm": 8.6
     },
@@ -283,51 +283,51 @@
    "now": {
     "temp": 4.2,
     "sym": "fair_night",
-    "wind": 1.5,
-    "dir": 77.0,
+    "wind": 1.6,
+    "dir": 71.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T17:00:00Z",
-     "temp": 4.1,
-     "sym": "fair_night",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 4.2,
+     "temp": 4.3,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T19:00:00Z",
-     "temp": 4.5,
+     "temp": 4.7,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T20:00:00Z",
-     "temp": 4.8,
+     "temp": 5.0,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T21:00:00Z",
-     "temp": 5.3,
+     "temp": 5.6,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T22:00:00Z",
-     "temp": 5.3,
+     "temp": 5.4,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T23:00:00Z",
-     "temp": 5.7,
+     "temp": 5.9,
      "sym": "partlycloudy_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-25T00:00:00Z",
+     "temp": 6.7,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -335,15 +335,15 @@
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 8.5,
-     "min": 5.7,
+     "max": 8.7,
+     "min": 5.9,
      "mm": 7.5
     },
     {
      "date": "2026-12-26",
      "sym": "rain",
-     "max": 7.8,
-     "min": 6.4,
+     "max": 7.9,
+     "min": 6.5,
      "mm": 18.2
     },
     {
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Her helsar Haakon på presten etter si første julegudsteneste som konge"
+   "text": "Opplysninger til NRK: Stort narkotyveri del av etterforskningen etter drapet på Betew"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "«Salsa Tequila»-Anders er blitt pappa"
+   "text": "Så mye tjente Casper Ruud i 2026 – se stor oversikt"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Ønsker seg trygg is til jul"
+   "text": "United-krisen: Må bryte marerittaktig julestatistikk"
   },
   {
    "cat": "Vestland",
