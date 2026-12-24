@@ -1,33 +1,27 @@
 {
- "updated": "2026-12-24T11:05:07Z",
+ "updated": "2026-12-24T11:57:28Z",
  "places": [
   {
    "name": "Førde",
    "role": "Verkstedet",
    "now": {
-    "temp": 5.6,
+    "temp": 5.9,
     "sym": "cloudy",
-    "wind": 0.4,
-    "dir": 180.0,
+    "wind": 0.5,
+    "dir": 150.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T12:00:00Z",
-     "temp": 5.9,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T13:00:00Z",
      "temp": 5.8,
-     "sym": "cloudy",
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-24T14:00:00Z",
      "temp": 5.7,
-     "sym": "cloudy",
+     "sym": "partlycloudy_night",
      "mm": 0
     },
     {
@@ -38,19 +32,25 @@
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 4.9,
+     "temp": 5.1,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 3.9,
+     "temp": 4.1,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 3.3,
+     "temp": 3.4,
+     "sym": "fair_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T19:00:00Z",
+     "temp": 3.5,
      "sym": "fair_night",
      "mm": 0
     }
@@ -59,14 +59,14 @@
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 8.1,
+     "max": 8.0,
      "min": 6.1,
      "mm": 12.5
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
-     "max": 8.6,
+     "max": 8.7,
      "min": 6.9,
      "mm": 20.0
     },
@@ -99,50 +99,50 @@
    "now": {
     "temp": 4.8,
     "sym": "partlycloudy_day",
-    "wind": 0.5,
-    "dir": 322.0,
+    "wind": 0.2,
+    "dir": 305.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T12:00:00Z",
-     "temp": 4.7,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T13:00:00Z",
-     "temp": 4.5,
+     "temp": 4.6,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-24T14:00:00Z",
-     "temp": 4.1,
+     "temp": 4.2,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 3.6,
+     "temp": 3.7,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 3.5,
+     "temp": 3.7,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 3.4,
+     "temp": 3.5,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 3.1,
+     "temp": 3.3,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T19:00:00Z",
+     "temp": 3.3,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -151,14 +151,14 @@
     {
      "date": "2026-12-25",
      "sym": "lightrain",
-     "max": 7.1,
-     "min": 4.4,
+     "max": 7.2,
+     "min": 4.6,
      "mm": 15.3
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
-     "max": 7.1,
+     "max": 7.2,
      "min": 4.6,
      "mm": 22.9
     },
@@ -189,52 +189,52 @@
    "name": "Majorstuen",
    "role": "Hytta",
    "now": {
-    "temp": 3.8,
+    "temp": 4.0,
     "sym": "cloudy",
     "wind": 2.7,
-    "dir": 25.0,
+    "dir": 30.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T12:00:00Z",
-     "temp": 3.8,
-     "sym": "cloudy",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T13:00:00Z",
-     "temp": 3.8,
+     "temp": 3.9,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T14:00:00Z",
-     "temp": 3.7,
+     "temp": 3.8,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 3.6,
+     "temp": 3.7,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 3.5,
+     "temp": 3.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 3.4,
+     "temp": 3.6,
      "sym": "cloudy",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
-     "temp": 3.2,
+     "temp": 3.4,
+     "sym": "cloudy",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T19:00:00Z",
+     "temp": 3.3,
      "sym": "cloudy",
      "mm": 0
     }
@@ -283,50 +283,50 @@
    "now": {
     "temp": 5.6,
     "sym": "partlycloudy_day",
-    "wind": 0.8,
-    "dir": 41.0,
+    "wind": 0.7,
+    "dir": 47.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2026-12-24T12:00:00Z",
-     "temp": 5.8,
-     "sym": "partlycloudy_day",
-     "mm": 0
-    },
-    {
      "t": "2026-12-24T13:00:00Z",
-     "temp": 5.6,
+     "temp": 5.5,
      "sym": "partlycloudy_day",
      "mm": 0
     },
     {
      "t": "2026-12-24T14:00:00Z",
-     "temp": 5.0,
+     "temp": 4.8,
      "sym": "fair_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T15:00:00Z",
-     "temp": 4.4,
+     "temp": 4.2,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "temp": 4.1,
+     "temp": 4.0,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T17:00:00Z",
-     "temp": 4.0,
+     "temp": 3.9,
      "sym": "clearsky_night",
      "mm": 0
     },
     {
      "t": "2026-12-24T18:00:00Z",
      "temp": 3.9,
+     "sym": "clearsky_night",
+     "mm": 0
+    },
+    {
+     "t": "2026-12-24T19:00:00Z",
+     "temp": 4.0,
      "sym": "clearsky_night",
      "mm": 0
     }
@@ -336,14 +336,14 @@
      "date": "2026-12-25",
      "sym": "lightrainshowers_day",
      "max": 8.0,
-     "min": 5.0,
+     "min": 4.9,
      "mm": 8.0
     },
     {
      "date": "2026-12-26",
      "sym": "heavyrain",
-     "max": 8.0,
-     "min": 6.7,
+     "max": 7.8,
+     "min": 6.5,
      "mm": 19.2
     },
     {
@@ -374,17 +374,17 @@
   {
    "cat": "Nyheter",
    "src": "NRK",
-   "text": "Helge feirer jul ved fronten for fjerde år på rad"
+   "text": "Bruker 5000 kroner på julegåve per tilsett: – Eg «maksar»"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "«Skimmer»-flørten engasjerer: – Vi var veldig spente"
+   "text": "Fifa-bråket: Uavhengig aktør varsler gransking – starter på nyåret"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Erik Solér er død: – Nysgjerrigheten på å utvikle sporten var helt enorm"
+   "text": "Han startet Sp-opprøret: – Helt nødvendig at Vedum trakk seg"
   },
   {
    "cat": "Vestland",
