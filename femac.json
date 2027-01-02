@@ -1,73 +1,73 @@
 {
- "updated": "2027-01-01T23:47:59Z",
+ "updated": "2027-01-02T06:37:20Z",
  "places": [
   {
    "name": "Førde",
    "role": "",
    "now": {
-    "temp": -3.9,
-    "sym": "fair_night",
-    "wind": 0.8,
-    "dir": 165.0,
+    "temp": -5.0,
+    "sym": "partlycloudy_night",
+    "wind": 0.7,
+    "dir": 176.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2027-01-02T01:00:00Z",
-     "temp": -3.9,
+     "t": "2027-01-02T08:00:00Z",
+     "temp": -5.2,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
-     "t": "2027-01-02T02:00:00Z",
-     "temp": -3.7,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T09:00:00Z",
+     "temp": -5.4,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T03:00:00Z",
-     "temp": -3.7,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T10:00:00Z",
+     "temp": -5.3,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T04:00:00Z",
-     "temp": -3.9,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T11:00:00Z",
+     "temp": -4.5,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T05:00:00Z",
-     "temp": -3.9,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T12:00:00Z",
+     "temp": -3.5,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T06:00:00Z",
-     "temp": -3.8,
-     "sym": "fair_night",
+     "t": "2027-01-02T13:00:00Z",
+     "temp": -2.9,
+     "sym": "cloudy",
      "mm": 0
     },
     {
-     "t": "2027-01-02T07:00:00Z",
-     "temp": -3.9,
-     "sym": "fair_night",
+     "t": "2027-01-02T14:00:00Z",
+     "temp": -3.0,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
    "days": [
     {
      "date": "2027-01-03",
-     "sym": "cloudy",
-     "max": -1.2,
-     "min": -4.0,
+     "sym": "partlycloudy_day",
+     "max": -1.8,
+     "min": -4.7,
      "mm": 0.0
     },
     {
      "date": "2027-01-04",
      "sym": "partlycloudy_day",
-     "max": -3.5,
-     "min": -4.5,
+     "max": -3.0,
+     "min": -5.3,
      "mm": 0.0
     },
     {
@@ -97,53 +97,53 @@
    "name": "Skei",
    "role": "Jølster",
    "now": {
-    "temp": -2.1,
+    "temp": -3.1,
     "sym": "partlycloudy_night",
-    "wind": 1.1,
-    "dir": 348.0,
+    "wind": 0.8,
+    "dir": 3.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2027-01-02T01:00:00Z",
-     "temp": -2.0,
+     "t": "2027-01-02T08:00:00Z",
+     "temp": -3.3,
      "sym": "partlycloudy_night",
      "mm": 0
     },
     {
-     "t": "2027-01-02T02:00:00Z",
-     "temp": -2.2,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T09:00:00Z",
+     "temp": -3.3,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T03:00:00Z",
-     "temp": -2.8,
-     "sym": "partlycloudy_night",
-     "mm": 0
-    },
-    {
-     "t": "2027-01-02T04:00:00Z",
-     "temp": -3.1,
+     "t": "2027-01-02T10:00:00Z",
+     "temp": -3.0,
      "sym": "cloudy",
      "mm": 0
     },
     {
-     "t": "2027-01-02T05:00:00Z",
-     "temp": -3.4,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T11:00:00Z",
+     "temp": -2.3,
+     "sym": "cloudy",
      "mm": 0
     },
     {
-     "t": "2027-01-02T06:00:00Z",
-     "temp": -3.7,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T12:00:00Z",
+     "temp": -1.6,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T07:00:00Z",
-     "temp": -4.2,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T13:00:00Z",
+     "temp": -1.4,
+     "sym": "partlycloudy_day",
+     "mm": 0
+    },
+    {
+     "t": "2027-01-02T14:00:00Z",
+     "temp": -1.6,
+     "sym": "cloudy",
      "mm": 0
     }
    ],
@@ -152,14 +152,14 @@
      "date": "2027-01-03",
      "sym": "cloudy",
      "max": -3.2,
-     "min": -5.5,
+     "min": -6.6,
      "mm": 0.0
     },
     {
      "date": "2027-01-04",
      "sym": "fair_day",
-     "max": -5.1,
-     "min": -7.0,
+     "max": -4.8,
+     "min": -7.1,
      "mm": 0.0
     },
     {
@@ -189,53 +189,53 @@
    "name": "Bergen",
    "role": "",
    "now": {
-    "temp": -0.4,
-    "sym": "cloudy",
-    "wind": 0.3,
-    "dir": 122.0,
+    "temp": -1.4,
+    "sym": "fair_night",
+    "wind": 0.8,
+    "dir": 78.0,
     "mm": 0
    },
    "hours": [
     {
-     "t": "2027-01-02T01:00:00Z",
-     "temp": -0.4,
-     "sym": "cloudy",
+     "t": "2027-01-02T08:00:00Z",
+     "temp": -1.9,
+     "sym": "clearsky_night",
      "mm": 0
     },
     {
-     "t": "2027-01-02T02:00:00Z",
-     "temp": -0.1,
-     "sym": "cloudy",
+     "t": "2027-01-02T09:00:00Z",
+     "temp": -2.1,
+     "sym": "clearsky_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T03:00:00Z",
-     "temp": 0.3,
-     "sym": "cloudy",
+     "t": "2027-01-02T10:00:00Z",
+     "temp": -1.7,
+     "sym": "clearsky_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T04:00:00Z",
-     "temp": 0.3,
-     "sym": "cloudy",
+     "t": "2027-01-02T11:00:00Z",
+     "temp": -0.9,
+     "sym": "fair_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T05:00:00Z",
-     "temp": 0.2,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T12:00:00Z",
+     "temp": -0.3,
+     "sym": "fair_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T06:00:00Z",
-     "temp": 0.1,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T13:00:00Z",
+     "temp": -0.2,
+     "sym": "partlycloudy_day",
      "mm": 0
     },
     {
-     "t": "2027-01-02T07:00:00Z",
-     "temp": -0.4,
-     "sym": "partlycloudy_night",
+     "t": "2027-01-02T14:00:00Z",
+     "temp": -0.5,
+     "sym": "partlycloudy_day",
      "mm": 0
     }
    ],
@@ -243,15 +243,15 @@
     {
      "date": "2027-01-03",
      "sym": "partlycloudy_day",
-     "max": 1.2,
-     "min": -1.7,
+     "max": 1.1,
+     "min": -2.7,
      "mm": 0.0
     },
     {
      "date": "2027-01-04",
      "sym": "fair_day",
-     "max": 0.5,
-     "min": -2.7,
+     "max": -0.1,
+     "min": -4.8,
      "mm": 0.0
     },
     {
@@ -283,152 +283,152 @@
    "name": "Tampen",
    "lat": 61.25,
    "lon": 2.1,
-   "wind": 5.0,
-   "dir": 65.0,
-   "gust": 8.8,
-   "wave": 2.4,
-   "wmax": 2.7
+   "wind": 5.4,
+   "dir": 351.0,
+   "gust": 7.3,
+   "wave": 2.5,
+   "wmax": 2.8
   },
   {
    "name": "Troll og Oseberg",
    "lat": 60.7,
    "lon": 3.3,
-   "wind": 2.0,
-   "dir": 159.0,
-   "gust": 3.9,
-   "wave": 2.0,
-   "wmax": 2.3
+   "wind": 2.6,
+   "dir": 166.0,
+   "gust": 4.1,
+   "wave": 2.2,
+   "wmax": 2.4
   },
   {
    "name": "Balder og Grane",
    "lat": 59.25,
    "lon": 2.4,
-   "wind": 5.5,
-   "dir": 5.0,
-   "gust": 8.3,
-   "wave": 2.1,
-   "wmax": 3.4
+   "wind": 2.0,
+   "dir": 209.0,
+   "gust": 3.5,
+   "wave": 2.2,
+   "wmax": 3.6
   },
   {
    "name": "Utsirahøgda",
    "lat": 58.85,
    "lon": 2.4,
-   "wind": 6.3,
-   "dir": 356.0,
-   "gust": 9.9,
-   "wave": 2.0,
-   "wmax": 3.6
+   "wind": 1.2,
+   "dir": 334.0,
+   "gust": 5.6,
+   "wave": 2.3,
+   "wmax": 3.7
   },
   {
    "name": "Sleipner",
    "lat": 58.4,
    "lon": 1.9,
-   "wind": 7.9,
-   "dir": 354.0,
-   "gust": 10.7,
-   "wave": 2.0,
-   "wmax": 4.0
+   "wind": 10.8,
+   "dir": 331.0,
+   "gust": 14.0,
+   "wave": 2.4,
+   "wmax": 4.3
   },
   {
    "name": "Ekofisk",
    "lat": 56.5,
    "lon": 3.2,
-   "wind": 8.4,
-   "dir": 316.0,
-   "gust": 12.6,
+   "wind": 8.2,
+   "dir": 326.0,
+   "gust": 10.6,
    "wave": 1.8,
-   "wmax": 4.1
+   "wmax": 4.6
   },
   {
    "name": "Yme",
    "lat": 57.8,
    "lon": 4.5,
-   "wind": 6.1,
-   "dir": 327.0,
-   "gust": 8.1,
-   "wave": 1.7,
-   "wmax": 2.5
+   "wind": 3.4,
+   "dir": 28.0,
+   "gust": 5.9,
+   "wave": 1.6,
+   "wmax": 3.4
   },
   {
    "name": "Haltenbanken",
    "lat": 65.1,
    "lon": 7.0,
-   "wind": 9.6,
-   "dir": 110.0,
-   "gust": 12.5,
-   "wave": 2.4,
-   "wmax": 2.4
+   "wind": 8.0,
+   "dir": 90.0,
+   "gust": 10.7,
+   "wave": 2.1,
+   "wmax": 2.3
   },
   {
    "name": "Norne og Skarv",
    "lat": 65.9,
    "lon": 7.9,
-   "wind": 10.0,
-   "dir": 120.0,
-   "gust": 13.2,
-   "wave": 2.4,
-   "wmax": 2.4
+   "wind": 5.3,
+   "dir": 84.0,
+   "gust": 8.2,
+   "wave": 2.1,
+   "wmax": 2.6
   },
   {
    "name": "Aasta Hansteen",
    "lat": 67.07,
    "lon": 7.0,
-   "wind": 9.3,
-   "dir": 99.0,
-   "gust": 12.4,
-   "wave": 2.5,
-   "wmax": 2.5
+   "wind": 7.9,
+   "dir": 66.0,
+   "gust": 10.5,
+   "wave": 2.4,
+   "wmax": 3.9
   },
   {
    "name": "Barentshavet",
    "lat": 71.8,
    "lon": 21.0,
-   "wind": 10.7,
-   "dir": 112.0,
-   "gust": 14.5,
-   "wave": 2.1,
-   "wmax": 3.8
+   "wind": 8.8,
+   "dir": 74.0,
+   "gust": 11.4,
+   "wave": 2.0,
+   "wmax": 4.6
   },
   {
    "name": "Vest av Shetland",
    "lat": 60.9,
    "lon": -3.9,
-   "wind": 14.0,
-   "dir": 345.1,
-   "wave": 4.0,
-   "wmax": 4.3
+   "wind": 12.4,
+   "dir": 339.5,
+   "wave": 3.9,
+   "wmax": 3.9
   }
  ],
  "news": [
   {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "USA og Israel angriper flere mål i Iran"
+   "cat": "Energi",
+   "src": "E24",
+   "text": "USA slapp megabombe over Iran"
+  },
+  {
+   "cat": "Energi",
+   "src": "E24",
+   "text": "Analytiker: Nye Iran-angrep kan løfte oljeprisen kraftig"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Dartfenomenet Littler suste videre i jakten på ny VM-tittel – klar for semifinale"
+   "text": "Soulja Boy narkosiktet – risikerer ti års fengsel"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Brukerdata på avveie fra norsk fertilitetsklinikk: – Kartlegger omfanget"
+   "text": "Brann i tankskip utenfor Hirtshals"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Pickford i ordkrig med hissige Everton-fans etter ydmykelse"
+   "text": "Tror Khamenei kan være drept"
   },
   {
    "cat": "Nyheter",
    "src": "VG",
-   "text": "Landsby begravet i snø – 17-åring funnet i live etter fem dager"
-  },
-  {
-   "cat": "Nyheter",
-   "src": "VG",
-   "text": "Nigel Farage giftet seg i hemmelighet på nyttårsaften"
+   "text": "Fly skled av rullebanen i Florida – Fem til sykehus"
   }
  ]
 }
